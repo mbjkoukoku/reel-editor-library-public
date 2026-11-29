@@ -14,6 +14,10 @@ from timeline_plan import caption_line_limit
 
 
 def prepare(plan, cue_key, text, font_path, font_number=0):
+    if (plan.get("executionRoute") == "silent_treatment_story"
+            or plan.get("pattern", plan.get("id")) == "A10"):
+        raise ValueError("A10 text revision must preserve story bands, footage, BGM and face mosaic; "
+                         "follow references/a10.md")
     if not isinstance(font_number, int) or isinstance(font_number, bool) or font_number < 0:
         raise ValueError("--font-number must be a nonnegative integer")
     revised = copy.deepcopy(plan)

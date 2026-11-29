@@ -1,0 +1,959 @@
+{
+  "id": "A10",
+  "version": "0.12.0",
+  "name": "サイレント施術ストーリー（白帯・明朝）",
+  "executionRoute": "silent_treatment_story",
+  "reference": {
+    "fileName": "サイレント膝　佐藤.mp4",
+    "sha256": "7c2ef5d66b885710b8e34b4045192a6e3751b4dcc19be6686e1d7e5cfce22e2f",
+    "sizeBytes": 72753595,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frameCount": 1690,
+    "durationSec": 56.311667,
+    "colorTransfer": "HLG / arib-std-b67",
+    "colorPrimaries": "bt2020",
+    "videoCodec": "HEVC Main 10",
+    "audioCodec": "AAC",
+    "audioRateHz": 48000,
+    "audioChannels": 2,
+    "kind": "original reference analysis, not production footage",
+    "preview": {
+      "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a10-reference.mp4",
+      "posterUrl": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a10-poster.jpg",
+      "width": 720,
+      "height": 1280,
+      "colorTransfer": "SDR",
+      "toneMapping": "HLG to SDR, hable",
+      "retainsCutsAndAudio": true,
+      "isOriginalFile": false
+    },
+    "frameConvention": "0-based; end exclusive; source timeline",
+    "lastFrame": {
+      "index": 1689,
+      "startSec": 56.3,
+      "durationSec": 0.011667
+    },
+    "durationNote": "1690 decoded frames include a shortened final frame. Source duration56.311667s differs from1690/30s."
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationFrames": 1690,
+    "sourceDurationSec": 56.311667,
+    "lastFramePartial": true
+  },
+  "workflow": {
+    "firstInput": "current clinic LP or verified clinic facts",
+    "firstOutput": "screen-caption script with required scenes; no voiceover script",
+    "nextInput": "current clinic treatment, examination and consultation footage after script review",
+    "resumeApprovedWork": true,
+    "registrationOnlyNeedsLP": false,
+    "scriptOnlyMustStopBeforeEditing": true,
+    "helperPolicy": "Do not use fixed-cue retiming, verbatim-speech or horizontal text-revision helpers."
+  },
+  "durationPolicy": {
+    "referenceOnly": true,
+    "adaptTo": "current natural movements and caption reading time",
+    "fixedCutCount": false,
+    "fixedCaptionCount": false,
+    "audioSilenceCutting": false
+  },
+  "composition": {
+    "storyOrder": [
+      "悩み",
+      "相談",
+      "施術",
+      "前向きな感情",
+      "院案内"
+    ],
+    "captionCutsIndependentOfBackground": true,
+    "mainBandAlwaysPresentInReference": true,
+    "backgroundWhiteDipsDoNotWhitenCaptionLayers": true,
+    "currentFootageRequired": true,
+    "a09SameFootagePolicyApplies": false
+  },
+  "captions": [
+    {
+      "id": 1,
+      "text": "「変形性膝関節症」\nと診断された",
+      "lines": [
+        "「変形性膝関節症」",
+        "と診断された"
+      ],
+      "start_frame": 0,
+      "end_frame_exclusive": 77,
+      "start_seconds": 0.0,
+      "end_seconds": 2.566667,
+      "last_visible_frame": 76,
+      "first_discernible_frame": 1,
+      "first_discernible_seconds": 0.033333,
+      "first_stable_frame_approx": 12,
+      "first_stable_seconds_approx": 0.4,
+      "fade_in_observed_frames": [
+        0,
+        12
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 90,
+      "stable_evidence_frame": 25
+    },
+    {
+      "id": 2,
+      "text": "サポーターしても",
+      "lines": [
+        "サポーターしても"
+      ],
+      "start_frame": 77,
+      "end_frame_exclusive": 130,
+      "start_seconds": 2.566667,
+      "end_seconds": 4.333333,
+      "last_visible_frame": 129,
+      "first_discernible_frame": 77,
+      "first_discernible_seconds": 2.566667,
+      "first_stable_frame_approx": 88,
+      "first_stable_seconds_approx": 2.933333,
+      "fade_in_observed_frames": [
+        77,
+        88
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 90,
+      "stable_evidence_frame": 102
+    },
+    {
+      "id": 3,
+      "text": "湿布を貼っても\n一向に治らず",
+      "lines": [
+        "湿布を貼っても",
+        "一向に治らず"
+      ],
+      "start_frame": 130,
+      "end_frame_exclusive": 212,
+      "start_seconds": 4.333333,
+      "end_seconds": 7.066667,
+      "last_visible_frame": 211,
+      "first_discernible_frame": 130,
+      "first_discernible_seconds": 4.333333,
+      "first_stable_frame_approx": 142,
+      "first_stable_seconds_approx": 4.733333,
+      "fade_in_observed_frames": [
+        130,
+        142
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 90,
+      "stable_evidence_frame": 155
+    },
+    {
+      "id": 4,
+      "text": "本当に辛かった",
+      "lines": [
+        "本当に辛かった"
+      ],
+      "start_frame": 212,
+      "end_frame_exclusive": 257,
+      "start_seconds": 7.066667,
+      "end_seconds": 8.566667,
+      "last_visible_frame": 256,
+      "first_discernible_frame": 213,
+      "first_discernible_seconds": 7.1,
+      "first_stable_frame_approx": 224,
+      "first_stable_seconds_approx": 7.466667,
+      "fade_in_observed_frames": [
+        212,
+        224
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 90,
+      "stable_evidence_frame": 237
+    },
+    {
+      "id": 5,
+      "text": "このまま歩けなく\nなるんじゃないか・・",
+      "lines": [
+        "このまま歩けなく",
+        "なるんじゃないか・・"
+      ],
+      "start_frame": 257,
+      "end_frame_exclusive": 345,
+      "start_seconds": 8.566667,
+      "end_seconds": 11.5,
+      "last_visible_frame": 344,
+      "first_discernible_frame": 258,
+      "first_discernible_seconds": 8.6,
+      "first_stable_frame_approx": 269,
+      "first_stable_seconds_approx": 8.966667,
+      "fade_in_observed_frames": [
+        257,
+        269
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 70,
+      "stable_evidence_frame": 282
+    },
+    {
+      "id": 6,
+      "text": "本当に不安だった",
+      "lines": [
+        "本当に不安だった"
+      ],
+      "start_frame": 345,
+      "end_frame_exclusive": 390,
+      "start_seconds": 11.5,
+      "end_seconds": 13.0,
+      "last_visible_frame": 389,
+      "first_discernible_frame": 345,
+      "first_discernible_seconds": 11.5,
+      "first_stable_frame_approx": 356,
+      "first_stable_seconds_approx": 11.866667,
+      "fade_in_observed_frames": [
+        345,
+        356
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 80,
+      "stable_evidence_frame": 370
+    },
+    {
+      "id": 7,
+      "text": "最後の望みだと\n思って連絡してみた",
+      "lines": [
+        "最後の望みだと",
+        "思って連絡してみた"
+      ],
+      "start_frame": 390,
+      "end_frame_exclusive": 471,
+      "start_seconds": 13.0,
+      "end_seconds": 15.7,
+      "last_visible_frame": 470,
+      "first_discernible_frame": 390,
+      "first_discernible_seconds": 13.0,
+      "first_stable_frame_approx": 401,
+      "first_stable_seconds_approx": 13.366667,
+      "fade_in_observed_frames": [
+        390,
+        401
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 90,
+      "stable_evidence_frame": 415
+    },
+    {
+      "id": 8,
+      "text": "私の膝の症状を\n親身になって聞いてくれた",
+      "lines": [
+        "私の膝の症状を",
+        "親身になって聞いてくれた"
+      ],
+      "start_frame": 471,
+      "end_frame_exclusive": 552,
+      "start_seconds": 15.7,
+      "end_seconds": 18.4,
+      "last_visible_frame": 551,
+      "first_discernible_frame": 471,
+      "first_discernible_seconds": 15.7,
+      "first_stable_frame_approx": 483,
+      "first_stable_seconds_approx": 16.1,
+      "fade_in_observed_frames": [
+        471,
+        483
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 80,
+      "stable_evidence_frame": 496
+    },
+    {
+      "id": 9,
+      "text": "説明が的確で\n分かりやすかった",
+      "lines": [
+        "説明が的確で",
+        "分かりやすかった"
+      ],
+      "start_frame": 552,
+      "end_frame_exclusive": 634,
+      "start_seconds": 18.4,
+      "end_seconds": 21.133333,
+      "last_visible_frame": 633,
+      "first_discernible_frame": 553,
+      "first_discernible_seconds": 18.433333,
+      "first_stable_frame_approx": 564,
+      "first_stable_seconds_approx": 18.8,
+      "fade_in_observed_frames": [
+        552,
+        564
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 80,
+      "stable_evidence_frame": 577
+    },
+    {
+      "id": 10,
+      "text": "寄り添ってもらえて\n嬉しかった",
+      "lines": [
+        "寄り添ってもらえて",
+        "嬉しかった"
+      ],
+      "start_frame": 634,
+      "end_frame_exclusive": 759,
+      "start_seconds": 21.133333,
+      "end_seconds": 25.3,
+      "last_visible_frame": 758,
+      "first_discernible_frame": 634,
+      "first_discernible_seconds": 21.133333,
+      "first_stable_frame_approx": 645,
+      "first_stable_seconds_approx": 21.5,
+      "fade_in_observed_frames": [
+        634,
+        645
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 80,
+      "stable_evidence_frame": 659
+    },
+    {
+      "id": 11,
+      "text": "1回の施術で\n「いつもと違う」と感じた",
+      "lines": [
+        "1回の施術で",
+        "「いつもと違う」と感じた"
+      ],
+      "start_frame": 759,
+      "end_frame_exclusive": 841,
+      "start_seconds": 25.3,
+      "end_seconds": 28.033333,
+      "last_visible_frame": 840,
+      "first_discernible_frame": 760,
+      "first_discernible_seconds": 25.333333,
+      "first_stable_frame_approx": 774,
+      "first_stable_seconds_approx": 25.8,
+      "fade_in_observed_frames": [
+        759,
+        774
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 80,
+      "stable_evidence_frame": 784
+    },
+    {
+      "id": 12,
+      "text": "終わったあとは・・",
+      "lines": [
+        "終わったあとは・・"
+      ],
+      "start_frame": 841,
+      "end_frame_exclusive": 876,
+      "start_seconds": 28.033333,
+      "end_seconds": 29.2,
+      "last_visible_frame": 875,
+      "first_discernible_frame": 841,
+      "first_discernible_seconds": 28.033333,
+      "first_stable_frame_approx": 855,
+      "first_stable_seconds_approx": 28.5,
+      "fade_in_observed_frames": [
+        841,
+        855
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 80,
+      "stable_evidence_frame": 866
+    },
+    {
+      "id": 13,
+      "text": "家でできる\nセルフケアも教えてくれた",
+      "lines": [
+        "家でできる",
+        "セルフケアも教えてくれた"
+      ],
+      "start_frame": 876,
+      "end_frame_exclusive": 941,
+      "start_seconds": 29.2,
+      "end_seconds": 31.366667,
+      "last_visible_frame": 940,
+      "first_discernible_frame": 877,
+      "first_discernible_seconds": 29.233333,
+      "first_stable_frame_approx": 891,
+      "first_stable_seconds_approx": 29.7,
+      "fade_in_observed_frames": [
+        876,
+        891
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 76,
+      "stable_evidence_frame": 901
+    },
+    {
+      "id": 14,
+      "text": "『ここなら良くなるかも！』",
+      "lines": [
+        "『ここなら良くなるかも！』"
+      ],
+      "start_frame": 941,
+      "end_frame_exclusive": 1022,
+      "start_seconds": 31.366667,
+      "end_seconds": 34.066667,
+      "last_visible_frame": 1021,
+      "first_discernible_frame": 941,
+      "first_discernible_seconds": 31.366667,
+      "first_stable_frame_approx": 955,
+      "first_stable_seconds_approx": 31.833333,
+      "fade_in_observed_frames": [
+        941,
+        955
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 76,
+      "stable_evidence_frame": 966
+    },
+    {
+      "id": 15,
+      "text": "『一筋の光が見えた』",
+      "lines": [
+        "『一筋の光が見えた』"
+      ],
+      "start_frame": 1022,
+      "end_frame_exclusive": 1103,
+      "start_seconds": 34.066667,
+      "end_seconds": 36.766667,
+      "last_visible_frame": 1102,
+      "first_discernible_frame": 1022,
+      "first_discernible_seconds": 34.066667,
+      "first_stable_frame_approx": 1036,
+      "first_stable_seconds_approx": 34.533333,
+      "fade_in_observed_frames": [
+        1022,
+        1036
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 76,
+      "stable_evidence_frame": 1047
+    },
+    {
+      "id": 16,
+      "text": "『もう一度頑張ってみよう』\nと思った",
+      "lines": [
+        "『もう一度頑張ってみよう』",
+        "と思った"
+      ],
+      "start_frame": 1103,
+      "end_frame_exclusive": 1238,
+      "start_seconds": 36.766667,
+      "end_seconds": 41.266667,
+      "last_visible_frame": 1237,
+      "first_discernible_frame": 1104,
+      "first_discernible_seconds": 36.8,
+      "first_stable_frame_approx": 1118,
+      "first_stable_seconds_approx": 37.266667,
+      "fade_in_observed_frames": [
+        1103,
+        1118
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 76,
+      "stable_evidence_frame": 1128
+    },
+    {
+      "id": 17,
+      "text": "いつかのあの頃のように",
+      "lines": [
+        "いつかのあの頃のように"
+      ],
+      "start_frame": 1238,
+      "end_frame_exclusive": 1343,
+      "start_seconds": 41.266667,
+      "end_seconds": 44.766667,
+      "last_visible_frame": 1342,
+      "first_discernible_frame": 1239,
+      "first_discernible_seconds": 41.3,
+      "first_stable_frame_approx": 1254,
+      "first_stable_seconds_approx": 41.8,
+      "fade_in_observed_frames": [
+        1238,
+        1254
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 76,
+      "stable_evidence_frame": 1263
+    },
+    {
+      "id": 18,
+      "text": "趣味や\nスポーツを楽しみたい",
+      "lines": [
+        "趣味や",
+        "スポーツを楽しみたい"
+      ],
+      "start_frame": 1343,
+      "end_frame_exclusive": 1437,
+      "start_seconds": 44.766667,
+      "end_seconds": 47.9,
+      "last_visible_frame": 1436,
+      "first_discernible_frame": 1343,
+      "first_discernible_seconds": 44.766667,
+      "first_stable_frame_approx": 1358,
+      "first_stable_seconds_approx": 45.266667,
+      "fade_in_observed_frames": [
+        1343,
+        1358
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 76,
+      "stable_evidence_frame": 1368
+    },
+    {
+      "id": 19,
+      "text": "辛いひざの痛み\n諦めずにご相談ください",
+      "lines": [
+        "辛いひざの痛み",
+        "諦めずにご相談ください"
+      ],
+      "start_frame": 1437,
+      "end_frame_exclusive": 1563,
+      "start_seconds": 47.9,
+      "end_seconds": 52.1,
+      "last_visible_frame": 1562,
+      "first_discernible_frame": 1437,
+      "first_discernible_seconds": 47.9,
+      "first_stable_frame_approx": 1451,
+      "first_stable_seconds_approx": 48.366667,
+      "fade_in_observed_frames": [
+        1437,
+        1451
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": 76,
+      "stable_evidence_frame": 1462
+    },
+    {
+      "id": 20,
+      "text": "富士山駅から徒歩1分\n整体院 ただす",
+      "lines": [
+        "富士山駅から徒歩1分",
+        "整体院 ただす"
+      ],
+      "start_frame": 1563,
+      "end_frame_exclusive": 1690,
+      "start_seconds": 52.1,
+      "end_seconds": 56.311667,
+      "last_visible_frame": 1689,
+      "first_discernible_frame": 1564,
+      "first_discernible_seconds": 52.133333,
+      "first_stable_frame_approx": 1578,
+      "first_stable_seconds_approx": 52.6,
+      "fade_in_observed_frames": [
+        1563,
+        1578
+      ],
+      "fade_out_observed": false,
+      "reproduction_font_size_px_estimate": [
+        60,
+        84
+      ],
+      "stable_evidence_frame": 1588
+    }
+  ],
+  "overlays": {
+    "main_band": {
+      "start_frame": 0,
+      "end_frame_exclusive": 1690,
+      "observed_bounds_px_approx": {
+        "x": 0,
+        "y": 960,
+        "width": 1080,
+        "height": 292
+      },
+      "color_observed": "translucent white",
+      "position": "full width, vertical 50.0–65.2%",
+      "opacity_original": "not identified",
+      "reproduction_opacity_starting_point": 0.55,
+      "note": "band stays during caption replacement and white dips; opacity is a reproduction estimate, not original setting"
+    },
+    "top_right_badge": {
+      "text": "富士山駅\n徒歩10分",
+      "start_frame": 0,
+      "last_visible_frame": 1563,
+      "end_frame_exclusive": 1564,
+      "end_seconds": 52.133333,
+      "observed_bounds_px_approx": {
+        "x": 719,
+        "y": 159,
+        "width": 361,
+        "height": 222
+      },
+      "typography_observed": "black bold Mincho/serif, two lines, no obvious stroke/shadow",
+      "font_name_original": "未同定",
+      "reproduction_font_size_px_estimate": 80,
+      "reproduction_line_height_px_estimate": 108,
+      "box_color_observed": "translucent white"
+    },
+    "bottom_disclaimer": {
+      "text": "※すべての方に同じ効果を保証するものではなく、結果には個人差があります。",
+      "start_frame": 0,
+      "last_visible_frame": 1136,
+      "end_frame_exclusive": 1137,
+      "end_seconds": 37.9,
+      "observed_bounds_px_approx": {
+        "x": 57,
+        "y": 1878,
+        "width": 922,
+        "height": 27
+      },
+      "typography_observed": "small white sans serif, single line",
+      "font_name_original": "未同定",
+      "reproduction_font_size_px_estimate": 26,
+      "note": "Not present after37.900s. Do not incorrectly classify it as persistent through CTA."
+    }
+  },
+  "typography": {
+    "main_font_name_original": "未同定",
+    "main_observed_family": "black, bold Mincho Japanese serif with strong vertical/horizontal contrast and triangular serifs",
+    "main_alignment_observed": "centered, usually 1–2 lines; glyph-group horizontal center about x520–540; vertical center about y1104",
+    "outline_shadow_observed": "no obvious colored outline, box-shadow or stroked text; text darkens by opacity fade",
+    "main_measured_glyph_ink_height_px": "most body lines64–84px; closing top line54px and bottom76px",
+    "line_pitch_observed_px": "about110–136 depending card",
+    "font_size_estimate_warning": "font-size estimates above are CSS-like reconstruction starting points. They are not original CapCut font sizes or verified font names.",
+    "animation_observed": "old card persists at full darkness through its last frame, then disappears; incoming card fades in. No slide, zoom, typewriter or per-character animation observed.",
+    "animation_reproduction_estimate": "first10 cards approx0.4s opacity ease-out; latter10 approx0.5s; infer easing only from observed luminance progression"
+  },
+  "backgroundScenes": [
+    {
+      "id": 1,
+      "start_frame_representative": 0,
+      "end_frame_representative_exclusive": 212,
+      "description": "横向きで寝た患者の腰周囲に施術。施術者の顔・上体とタオル越しの手元。",
+      "boundary_note": "white peak used as representative boundary except exact hard cut at frame1104"
+    },
+    {
+      "id": 2,
+      "start_frame_representative": 212,
+      "end_frame_representative_exclusive": 344,
+      "description": "女性が待合のベンチに座り、膝に手を当て、うつむく。",
+      "boundary_note": "white peak used as representative boundary except exact hard cut at frame1104"
+    },
+    {
+      "id": 3,
+      "start_frame_representative": 344,
+      "end_frame_representative_exclusive": 470,
+      "description": "施術者がクリップボードを持ち、座って説明。正面寄りの画角。",
+      "boundary_note": "white peak used as representative boundary except exact hard cut at frame1104"
+    },
+    {
+      "id": 4,
+      "start_frame_representative": 470,
+      "end_frame_representative_exclusive": 552,
+      "description": "クリップボードを持つ施術者を反対寄りの斜め画角から撮影。",
+      "boundary_note": "white peak used as representative boundary except exact hard cut at frame1104"
+    },
+    {
+      "id": 5,
+      "start_frame_representative": 552,
+      "end_frame_representative_exclusive": 759,
+      "description": "患者の肩越しに、施術者が資料を見せて説明。",
+      "boundary_note": "white peak used as representative boundary except exact hard cut at frame1104"
+    },
+    {
+      "id": 6,
+      "start_frame_representative": 759,
+      "end_frame_representative_exclusive": 941,
+      "description": "仰向けの患者の脚を持ち、膝・下腿に触れる施術。",
+      "boundary_note": "white peak used as representative boundary except exact hard cut at frame1104"
+    },
+    {
+      "id": 7,
+      "start_frame_representative": 941,
+      "end_frame_representative_exclusive": 1104,
+      "description": "横向きの患者の肩・上腕周囲を両手で支える寄り画。",
+      "boundary_note": "white peak used as representative boundary except exact hard cut at frame1104"
+    },
+    {
+      "id": 8,
+      "start_frame_representative": 1104,
+      "end_frame_representative_exclusive": 1238,
+      "description": "横向き患者の腰周囲の施術に切り替わる広い画角。",
+      "boundary_note": "white peak used as representative boundary except exact hard cut at frame1104"
+    },
+    {
+      "id": 9,
+      "start_frame_representative": 1238,
+      "end_frame_representative_exclusive": 1343,
+      "description": "施術者が両手を患者の背中・腰周囲に当てる近い画角。",
+      "boundary_note": "white peak used as representative boundary except exact hard cut at frame1104"
+    },
+    {
+      "id": 10,
+      "start_frame_representative": 1343,
+      "end_frame_representative_exclusive": 1690,
+      "description": "仰向けの患者への膝・下腿の施術。最後の院名表示まで継続。",
+      "boundary_note": "white peak used as representative boundary except exact hard cut at frame1104"
+    }
+  ],
+  "backgroundTransitions": [
+    {
+      "id": 1,
+      "type": "background-only white dip",
+      "peak_frame": 212,
+      "peak_seconds": 7.066667,
+      "visible_fade_range_approx_frames": [
+        189,
+        235
+      ],
+      "visible_fade_range_approx_seconds": [
+        6.3,
+        7.833333
+      ],
+      "timing_precision": "white peak confirmed by sequential source frames; start/end approx ±2 frames; hidden footage switch not recoverable from white peak"
+    },
+    {
+      "id": 2,
+      "type": "background-only white dip",
+      "peak_frame": 344,
+      "peak_seconds": 11.466667,
+      "visible_fade_range_approx_frames": [
+        321,
+        367
+      ],
+      "visible_fade_range_approx_seconds": [
+        10.7,
+        12.233333
+      ],
+      "timing_precision": "white peak confirmed by sequential source frames; start/end approx ±2 frames; hidden footage switch not recoverable from white peak"
+    },
+    {
+      "id": 3,
+      "type": "background-only white dip",
+      "peak_frame": 470,
+      "peak_seconds": 15.666667,
+      "visible_fade_range_approx_frames": [
+        447,
+        493
+      ],
+      "visible_fade_range_approx_seconds": [
+        14.9,
+        16.433333
+      ],
+      "timing_precision": "white peak confirmed by sequential source frames; start/end approx ±2 frames; hidden footage switch not recoverable from white peak"
+    },
+    {
+      "id": 4,
+      "type": "background-only white dip",
+      "peak_frame": 552,
+      "peak_seconds": 18.4,
+      "visible_fade_range_approx_frames": [
+        529,
+        575
+      ],
+      "visible_fade_range_approx_seconds": [
+        17.633333,
+        19.166667
+      ],
+      "timing_precision": "white peak confirmed by sequential source frames; start/end approx ±2 frames; hidden footage switch not recoverable from white peak"
+    },
+    {
+      "id": 5,
+      "type": "background-only white dip",
+      "peak_frame": 759,
+      "peak_seconds": 25.3,
+      "visible_fade_range_approx_frames": [
+        736,
+        782
+      ],
+      "visible_fade_range_approx_seconds": [
+        24.533333,
+        26.066667
+      ],
+      "timing_precision": "white peak confirmed by sequential source frames; start/end approx ±2 frames; hidden footage switch not recoverable from white peak"
+    },
+    {
+      "id": 6,
+      "type": "background-only white dip",
+      "peak_frame": 941,
+      "peak_seconds": 31.366667,
+      "visible_fade_range_approx_frames": [
+        918,
+        964
+      ],
+      "visible_fade_range_approx_seconds": [
+        30.6,
+        32.133333
+      ],
+      "timing_precision": "white peak confirmed by sequential source frames; start/end approx ±2 frames; hidden footage switch not recoverable from white peak"
+    },
+    {
+      "id": 7,
+      "type": "background-only white dip",
+      "peak_frame": 1238,
+      "peak_seconds": 41.266667,
+      "visible_fade_range_approx_frames": [
+        1215,
+        1261
+      ],
+      "visible_fade_range_approx_seconds": [
+        40.5,
+        42.033333
+      ],
+      "timing_precision": "white peak confirmed by sequential source frames; start/end approx ±2 frames; hidden footage switch not recoverable from white peak"
+    },
+    {
+      "id": 8,
+      "type": "background-only white dip",
+      "peak_frame": 1343,
+      "peak_seconds": 44.766667,
+      "visible_fade_range_approx_frames": [
+        1320,
+        1366
+      ],
+      "visible_fade_range_approx_seconds": [
+        44.0,
+        45.533333
+      ],
+      "timing_precision": "white peak confirmed by sequential source frames; start/end approx ±2 frames; hidden footage switch not recoverable from white peak"
+    }
+  ],
+  "hardCuts": [
+    {
+      "old_last_frame": 1103,
+      "new_first_frame": 1104,
+      "new_first_seconds": 36.8
+    }
+  ],
+  "finalFrame": {
+    "frame": 1689,
+    "source_time_seconds": 56.3,
+    "observed": "treatment footage and full central clinic caption; no badge/disclaimer, no fade to black"
+  },
+  "productionStartingPoints": {
+    "status": "unverified reconstruction estimates; not original editor settings or an approved production profile",
+    "mainBand": {
+      "x": 0,
+      "y": 960,
+      "width": 1080,
+      "height": 292,
+      "fill": "#FFFFFF",
+      "opacity": 0.55
+    },
+    "text": {
+      "family": "legally available bold Japanese Mincho, identify by composed comparison",
+      "originalFontIdentified": false,
+      "fill": "#000000",
+      "alignment": "center",
+      "maxLines": 2,
+      "fontSizePerCard": "captions[].reproduction_font_size_px_estimate",
+      "linePitchObservedPx": [
+        110,
+        136
+      ],
+      "outline": "none visibly identified",
+      "shadow": "none visibly identified",
+      "fontReductionForNewLongCopy": false,
+      "longCopyPolicy": "split meaningfully across captions; preserve readable time",
+      "a08EightCharacterRule": false
+    },
+    "captionMotion": {
+      "type": "opacity fade-in; previous card disappears at boundary",
+      "earlyDurationSecApprox": 0.4,
+      "lateDurationSecApprox": 0.5,
+      "easing": "ease-out candidate, unverified",
+      "slideZoomTypewriterObserved": false
+    },
+    "backgroundMotion": {
+      "type": "white dip on background only",
+      "whitePeakIndices": [
+        212,
+        344,
+        470,
+        552,
+        759,
+        941,
+        1238,
+        1343
+      ],
+      "rangeUncertaintyFramesApprox": 2,
+      "hiddenFootageSwitchKnown": false,
+      "exactHardCutNewFrame": 1104
+    }
+  },
+  "audio": {
+    "production": {
+      "useBGM": true,
+      "useFootageConversationByDefault": false,
+      "useNewNarrationByDefault": false,
+      "generateMusicByDefault": false,
+      "addSFXByDefault": false,
+      "respectExplicitCurrentAudioInstruction": true,
+      "selection": "Listen to the reference and prioritize its BGM only when currently usable. Otherwise compare free commercially usable SNS tracks, record official source and conditions.",
+      "mixPolicy": "Distinguish mixed audio from isolated music; avoid double playback and unverified conversation; adjust volume and natural end fade by audition."
+    },
+    "referenceObservations": {
+      "sourceDurationSec": 56.311667,
+      "timelineSound": {
+        "frames": 1689,
+        "fps": 30,
+        "durationSec": 56.3,
+        "integratedLUFS": -13.9,
+        "peakDbfs": -0.6,
+        "rmsDbfs": -16.6,
+        "detectedSoundStartFrameApprox": 7.7,
+        "endRmsLast50msDbfs": -12.5
+      },
+      "beatAnalysis": {
+        "beatCount": 76,
+        "medianIntervalSeconds": 0.74,
+        "bpmApprox": 81,
+        "basis": "ChatCut native beat tracking on original asset"
+      },
+      "limitations": [
+        "原曲名・アーティスト・元音源ライセンスは未同定",
+        "音量・拍検出は音色や声の有無の聴取証拠ではない",
+        "56.311667秒の原本と、最終部分フレームを切り捨てた56.3秒の音量測定を区別する"
+      ],
+      "reproduction": [
+        "原見本の音源を比較基準として保持する",
+        "使用可能な元BGMがある場合は優先し、提供動画の混合音声と分離BGMを区別する",
+        "新曲は約81BPMを出発点に見本を試聴して選定し、曲名・配布元・利用条件を記録する",
+        "素材の会話を逐語字幕化したり、新規ナレーション・派手なSFXを勝手に足さない",
+        "終端が強く残る原本の音量をそのまま強制せず、自然な短いフェードを最終試聴で調整"
+      ]
+    },
+    "originalTrackTitleIdentified": false,
+    "originalInstrumentsIdentified": false,
+    "originalLicenseIdentified": false,
+    "directListeningVerified": false,
+    "conversationPresenceEstablishedByMeasurements": false,
+    "measurementsAreProductionTargets": false
+  },
+  "factReplacement": {
+    "useCurrentVerifiedClinicFacts": true,
+    "doNotInventPatientHistoryOutcomeEmotion": true,
+    "stateLabelsRequireMatchingFootageOrRecords": true,
+    "disclaimerDoesNotSubstantiateClaims": true,
+    "referenceInconsistencies": [
+      {
+        "type": "walking_minutes",
+        "observed_badge": "富士山駅／徒歩10分",
+        "observed_final": "富士山駅から徒歩1分／整体院 ただす",
+        "note": "Reference contradicts itself. Both are transcribed as seen; actual address/travel time is not established by this analysis."
+      }
+    ],
+    "walkingTimePolicy": "Use one current LP-verified value in all layers; never resolve the source contradiction by guessing."
+  },
+  "verification": {
+    "referenceVisualOverviewObserved": true,
+    "everyCaptionBoundaryObserved": true,
+    "backgroundTransitionsAndFinalFrameObserved": true,
+    "originalEditorProjectIdentified": false,
+    "originalFontIdentified": false,
+    "referenceDirectAudioListening": false,
+    "newFootageChatCutComposition": false,
+    "audioIncludedFullPlayback": false,
+    "newProductionMp4Verified": false,
+    "anotherUserEndToEndVerified": false,
+    "visualMethod": {
+      "nativeColorInspection": "ChatCut native reference frames",
+      "exactFrameDecode": "ffmpeg source-frame indices,1690 decoded frames",
+      "localAnalyticalView": "HLG to SDR hable contact sheets; not recovered original color settings",
+      "stableFrameApproximation": "±2 frames; luminance progression and adjacent-frame inspection, not recovered keyframes"
+    },
+    "registrationIsNotProductionVerification": true
+  }
+}

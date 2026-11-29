@@ -1,0 +1,378 @@
+{
+  "id": "A10",
+  "version": "0.12.0",
+  "kind": "reference screen captions; not a speech transcript or claims approved for another clinic",
+  "reference": {
+    "fileName": "サイレント膝　佐藤.mp4",
+    "sha256": "7c2ef5d66b885710b8e34b4045192a6e3751b4dcc19be6686e1d7e5cfce22e2f",
+    "sizeBytes": 72753595,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frameCount": 1690,
+    "durationSec": 56.311667,
+    "colorTransfer": "HLG / arib-std-b67",
+    "colorPrimaries": "bt2020",
+    "videoCodec": "HEVC Main 10",
+    "audioCodec": "AAC",
+    "audioRateHz": 48000,
+    "audioChannels": 2,
+    "kind": "original reference analysis, not production footage",
+    "preview": {
+      "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a10-reference.mp4",
+      "posterUrl": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a10-poster.jpg",
+      "width": 720,
+      "height": 1280,
+      "colorTransfer": "SDR",
+      "toneMapping": "HLG to SDR, hable",
+      "retainsCutsAndAudio": true,
+      "isOriginalFile": false
+    },
+    "frameConvention": "0-based; end exclusive; source timeline",
+    "lastFrame": {
+      "index": 1689,
+      "startSec": 56.3,
+      "durationSec": 0.011667
+    },
+    "durationNote": "1690 decoded frames include a shortened final frame. Source duration56.311667s differs from1690/30s."
+  },
+  "notes": [
+    "原見本の画面原文。今回の店舗・患者の事実としてそのまま転用しない。",
+    "画面カードの切替時刻と背景カットは独立。旧カードの終了はexclusive。",
+    "新カードの開始と最初に判読できるフレームを区別し、定着は±2フレームの近似。",
+    "最終区間のendSecondsは実尺56.311667。endFrame1690を30fpsで割った秒数へ置換しない。",
+    "駅徒歩10分と終盤徒歩1分は原見本の不一致をそのまま記録。新制作では今回の正しい情報へ統一。"
+  ],
+  "cues": [
+    {
+      "key": "story01",
+      "startFrame": 0,
+      "endFrameExclusive": 77,
+      "startSeconds": 0.0,
+      "endSeconds": 2.566667,
+      "text": "「変形性膝関節症」\nと診断された",
+      "lines": [
+        "「変形性膝関節症」",
+        "と診断された"
+      ],
+      "firstDiscernibleFrame": 1,
+      "firstStableFrameApprox": 12,
+      "stableEvidenceFrame": 25
+    },
+    {
+      "key": "story02",
+      "startFrame": 77,
+      "endFrameExclusive": 130,
+      "startSeconds": 2.566667,
+      "endSeconds": 4.333333,
+      "text": "サポーターしても",
+      "lines": [
+        "サポーターしても"
+      ],
+      "firstDiscernibleFrame": 77,
+      "firstStableFrameApprox": 88,
+      "stableEvidenceFrame": 102
+    },
+    {
+      "key": "story03",
+      "startFrame": 130,
+      "endFrameExclusive": 212,
+      "startSeconds": 4.333333,
+      "endSeconds": 7.066667,
+      "text": "湿布を貼っても\n一向に治らず",
+      "lines": [
+        "湿布を貼っても",
+        "一向に治らず"
+      ],
+      "firstDiscernibleFrame": 130,
+      "firstStableFrameApprox": 142,
+      "stableEvidenceFrame": 155
+    },
+    {
+      "key": "story04",
+      "startFrame": 212,
+      "endFrameExclusive": 257,
+      "startSeconds": 7.066667,
+      "endSeconds": 8.566667,
+      "text": "本当に辛かった",
+      "lines": [
+        "本当に辛かった"
+      ],
+      "firstDiscernibleFrame": 213,
+      "firstStableFrameApprox": 224,
+      "stableEvidenceFrame": 237
+    },
+    {
+      "key": "story05",
+      "startFrame": 257,
+      "endFrameExclusive": 345,
+      "startSeconds": 8.566667,
+      "endSeconds": 11.5,
+      "text": "このまま歩けなく\nなるんじゃないか・・",
+      "lines": [
+        "このまま歩けなく",
+        "なるんじゃないか・・"
+      ],
+      "firstDiscernibleFrame": 258,
+      "firstStableFrameApprox": 269,
+      "stableEvidenceFrame": 282
+    },
+    {
+      "key": "story06",
+      "startFrame": 345,
+      "endFrameExclusive": 390,
+      "startSeconds": 11.5,
+      "endSeconds": 13.0,
+      "text": "本当に不安だった",
+      "lines": [
+        "本当に不安だった"
+      ],
+      "firstDiscernibleFrame": 345,
+      "firstStableFrameApprox": 356,
+      "stableEvidenceFrame": 370
+    },
+    {
+      "key": "story07",
+      "startFrame": 390,
+      "endFrameExclusive": 471,
+      "startSeconds": 13.0,
+      "endSeconds": 15.7,
+      "text": "最後の望みだと\n思って連絡してみた",
+      "lines": [
+        "最後の望みだと",
+        "思って連絡してみた"
+      ],
+      "firstDiscernibleFrame": 390,
+      "firstStableFrameApprox": 401,
+      "stableEvidenceFrame": 415
+    },
+    {
+      "key": "story08",
+      "startFrame": 471,
+      "endFrameExclusive": 552,
+      "startSeconds": 15.7,
+      "endSeconds": 18.4,
+      "text": "私の膝の症状を\n親身になって聞いてくれた",
+      "lines": [
+        "私の膝の症状を",
+        "親身になって聞いてくれた"
+      ],
+      "firstDiscernibleFrame": 471,
+      "firstStableFrameApprox": 483,
+      "stableEvidenceFrame": 496
+    },
+    {
+      "key": "story09",
+      "startFrame": 552,
+      "endFrameExclusive": 634,
+      "startSeconds": 18.4,
+      "endSeconds": 21.133333,
+      "text": "説明が的確で\n分かりやすかった",
+      "lines": [
+        "説明が的確で",
+        "分かりやすかった"
+      ],
+      "firstDiscernibleFrame": 553,
+      "firstStableFrameApprox": 564,
+      "stableEvidenceFrame": 577
+    },
+    {
+      "key": "story10",
+      "startFrame": 634,
+      "endFrameExclusive": 759,
+      "startSeconds": 21.133333,
+      "endSeconds": 25.3,
+      "text": "寄り添ってもらえて\n嬉しかった",
+      "lines": [
+        "寄り添ってもらえて",
+        "嬉しかった"
+      ],
+      "firstDiscernibleFrame": 634,
+      "firstStableFrameApprox": 645,
+      "stableEvidenceFrame": 659
+    },
+    {
+      "key": "story11",
+      "startFrame": 759,
+      "endFrameExclusive": 841,
+      "startSeconds": 25.3,
+      "endSeconds": 28.033333,
+      "text": "1回の施術で\n「いつもと違う」と感じた",
+      "lines": [
+        "1回の施術で",
+        "「いつもと違う」と感じた"
+      ],
+      "firstDiscernibleFrame": 760,
+      "firstStableFrameApprox": 774,
+      "stableEvidenceFrame": 784
+    },
+    {
+      "key": "story12",
+      "startFrame": 841,
+      "endFrameExclusive": 876,
+      "startSeconds": 28.033333,
+      "endSeconds": 29.2,
+      "text": "終わったあとは・・",
+      "lines": [
+        "終わったあとは・・"
+      ],
+      "firstDiscernibleFrame": 841,
+      "firstStableFrameApprox": 855,
+      "stableEvidenceFrame": 866
+    },
+    {
+      "key": "story13",
+      "startFrame": 876,
+      "endFrameExclusive": 941,
+      "startSeconds": 29.2,
+      "endSeconds": 31.366667,
+      "text": "家でできる\nセルフケアも教えてくれた",
+      "lines": [
+        "家でできる",
+        "セルフケアも教えてくれた"
+      ],
+      "firstDiscernibleFrame": 877,
+      "firstStableFrameApprox": 891,
+      "stableEvidenceFrame": 901
+    },
+    {
+      "key": "story14",
+      "startFrame": 941,
+      "endFrameExclusive": 1022,
+      "startSeconds": 31.366667,
+      "endSeconds": 34.066667,
+      "text": "『ここなら良くなるかも！』",
+      "lines": [
+        "『ここなら良くなるかも！』"
+      ],
+      "firstDiscernibleFrame": 941,
+      "firstStableFrameApprox": 955,
+      "stableEvidenceFrame": 966
+    },
+    {
+      "key": "story15",
+      "startFrame": 1022,
+      "endFrameExclusive": 1103,
+      "startSeconds": 34.066667,
+      "endSeconds": 36.766667,
+      "text": "『一筋の光が見えた』",
+      "lines": [
+        "『一筋の光が見えた』"
+      ],
+      "firstDiscernibleFrame": 1022,
+      "firstStableFrameApprox": 1036,
+      "stableEvidenceFrame": 1047
+    },
+    {
+      "key": "story16",
+      "startFrame": 1103,
+      "endFrameExclusive": 1238,
+      "startSeconds": 36.766667,
+      "endSeconds": 41.266667,
+      "text": "『もう一度頑張ってみよう』\nと思った",
+      "lines": [
+        "『もう一度頑張ってみよう』",
+        "と思った"
+      ],
+      "firstDiscernibleFrame": 1104,
+      "firstStableFrameApprox": 1118,
+      "stableEvidenceFrame": 1128
+    },
+    {
+      "key": "story17",
+      "startFrame": 1238,
+      "endFrameExclusive": 1343,
+      "startSeconds": 41.266667,
+      "endSeconds": 44.766667,
+      "text": "いつかのあの頃のように",
+      "lines": [
+        "いつかのあの頃のように"
+      ],
+      "firstDiscernibleFrame": 1239,
+      "firstStableFrameApprox": 1254,
+      "stableEvidenceFrame": 1263
+    },
+    {
+      "key": "story18",
+      "startFrame": 1343,
+      "endFrameExclusive": 1437,
+      "startSeconds": 44.766667,
+      "endSeconds": 47.9,
+      "text": "趣味や\nスポーツを楽しみたい",
+      "lines": [
+        "趣味や",
+        "スポーツを楽しみたい"
+      ],
+      "firstDiscernibleFrame": 1343,
+      "firstStableFrameApprox": 1358,
+      "stableEvidenceFrame": 1368
+    },
+    {
+      "key": "story19",
+      "startFrame": 1437,
+      "endFrameExclusive": 1563,
+      "startSeconds": 47.9,
+      "endSeconds": 52.1,
+      "text": "辛いひざの痛み\n諦めずにご相談ください",
+      "lines": [
+        "辛いひざの痛み",
+        "諦めずにご相談ください"
+      ],
+      "firstDiscernibleFrame": 1437,
+      "firstStableFrameApprox": 1451,
+      "stableEvidenceFrame": 1462
+    },
+    {
+      "key": "story20",
+      "startFrame": 1563,
+      "endFrameExclusive": 1690,
+      "startSeconds": 52.1,
+      "endSeconds": 56.311667,
+      "text": "富士山駅から徒歩1分\n整体院 ただす",
+      "lines": [
+        "富士山駅から徒歩1分",
+        "整体院 ただす"
+      ],
+      "firstDiscernibleFrame": 1564,
+      "firstStableFrameApprox": 1578,
+      "stableEvidenceFrame": 1588
+    }
+  ],
+  "otherOnscreenText": {
+    "accessBadge": {
+      "text": "富士山駅\n徒歩10分",
+      "start_frame": 0,
+      "last_visible_frame": 1563,
+      "end_frame_exclusive": 1564,
+      "end_seconds": 52.133333,
+      "observed_bounds_px_approx": {
+        "x": 719,
+        "y": 159,
+        "width": 361,
+        "height": 222
+      },
+      "typography_observed": "black bold Mincho/serif, two lines, no obvious stroke/shadow",
+      "font_name_original": "未同定",
+      "reproduction_font_size_px_estimate": 80,
+      "reproduction_line_height_px_estimate": 108,
+      "box_color_observed": "translucent white"
+    },
+    "disclaimer": {
+      "text": "※すべての方に同じ効果を保証するものではなく、結果には個人差があります。",
+      "start_frame": 0,
+      "last_visible_frame": 1136,
+      "end_frame_exclusive": 1137,
+      "end_seconds": 37.9,
+      "observed_bounds_px_approx": {
+        "x": 57,
+        "y": 1878,
+        "width": 922,
+        "height": 27
+      },
+      "typography_observed": "small white sans serif, single line",
+      "font_name_original": "未同定",
+      "reproduction_font_size_px_estimate": 26,
+      "note": "Not present after37.900s. Do not incorrectly classify it as persistent through CTA."
+    }
+  }
+}

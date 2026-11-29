@@ -1,5 +1,5 @@
 動画編集ライブラリの初回設定を手伝ってください。
-今回使うパターン：このチャットで選択したA01〜A09を引き継いでください。未選択なら導入だけ進めてください。
+今回使うパターン：このチャットで選択したA01〜A10を引き継いでください。未選択なら導入だけ進めてください。
 共有配布元：https://github.com/mbjkoukoku/reel-editor-library-public
 案内版：0.11.0
 見本・使い方：https://seitai-reel-library.ryo60129109.chatgpt.site/
