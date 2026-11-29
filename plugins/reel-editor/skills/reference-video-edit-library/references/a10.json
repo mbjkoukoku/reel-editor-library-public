@@ -1,6 +1,6 @@
 {
   "id": "A10",
-  "version": "0.12.0",
+  "version": "0.12.1",
   "name": "サイレント施術ストーリー（白帯・明朝）",
   "executionRoute": "silent_treatment_story",
   "reference": {
@@ -833,7 +833,7 @@
       "opacity": 0.55
     },
     "text": {
-      "family": "legally available bold Japanese Mincho, identify by composed comparison",
+      "family": "Noto Serif JP Black",
       "originalFontIdentified": false,
       "fill": "#000000",
       "alignment": "center",
@@ -847,7 +847,17 @@
       "shadow": "none visibly identified",
       "fontReductionForNewLongCopy": false,
       "longCopyPolicy": "split meaningfully across captions; preserve readable time",
-      "a08EightCharacterRule": false
+      "a08EightCharacterRule": false,
+      "weight": 900,
+      "fontAsset": "assets/a08-fonts/NotoSerifJP-Black.otf",
+      "fixedApproximationSince": "0.12.1",
+      "appliesTo": [
+        "main captions",
+        "access",
+        "closing"
+      ],
+      "fontSearchByDefault": false,
+      "reusePolicy": "Preserve saved A10 style; verify current glyphs, line breaks, clipping and overlap. Do not apply this Mincho to the small sans-serif disclaimer or import A08 layout."
     },
     "captionMotion": {
       "type": "opacity fade-in; previous card disappears at boundary",
@@ -881,8 +891,9 @@
       "generateMusicByDefault": false,
       "addSFXByDefault": false,
       "respectExplicitCurrentAudioInstruction": true,
-      "selection": "Listen to the reference and prioritize its BGM only when currently usable. Otherwise compare free commercially usable SNS tracks, record official source and conditions.",
-      "mixPolicy": "Distinguish mixed audio from isolated music; avoid double playback and unverified conversation; adjust volume and natural end fade by audition."
+      "selection": "Reuse the registered reference_audio_mix as-is; no track identification or candidate comparison. Current explicit audio instructions take priority. Confirm an alternative only when this audio cannot be used.",
+      "mixPolicy": "The registered asset is the complete source audio track, not isolated or verified voice-free music. Check mix content, double playback, volume and natural end fade by audition; do not infer blanket third-party permission.",
+      "registeredAudioManifest": "a10-defaults.json#/audio"
     },
     "referenceObservations": {
       "sourceDurationSec": 56.311667,
@@ -908,11 +919,11 @@
         "56.311667秒の原本と、最終部分フレームを切り捨てた56.3秒の音量測定を区別する"
       ],
       "reproduction": [
-        "原見本の音源を比較基準として保持する",
-        "使用可能な元BGMがある場合は優先し、提供動画の混合音声と分離BGMを区別する",
-        "新曲は約81BPMを出発点に見本を試聴して選定し、曲名・配布元・利用条件を記録する",
+        "a10-defaults.jsonに登録した元音源をそのまま再利用し、原曲名の同定や候補曲比較を繰り返さない",
+        "登録元音源は完成見本の全音声で、独立BGMや会話なしの確認済み音源とは扱わない",
+        "今回の指定曲を優先し、登録元音源を使えない場合だけ代替を確認する。約81BPMは観測値で選曲義務ではない",
         "素材の会話を逐語字幕化したり、新規ナレーション・派手なSFXを勝手に足さない",
-        "終端が強く残る原本の音量をそのまま強制せず、自然な短いフェードを最終試聴で調整"
+        "原本の測定音量を固定目標にせず、二重再生・混合音声・音量・自然な終端フェードを確認する"
       ]
     },
     "originalTrackTitleIdentified": false,
@@ -955,5 +966,11 @@
       "stableFrameApproximation": "±2 frames; luminance progression and adjacent-frame inspection, not recovered keyframes"
     },
     "registrationIsNotProductionVerification": true
+  },
+  "pinnedDefaults": {
+    "manifest": "a10-defaults.json",
+    "policy": "Reuse registered font, source audio mix and A10 layout; no recurring font search, track identification or candidate comparison.",
+    "originalFontIdentified": false,
+    "approvedProductionProfile": false
   }
 }

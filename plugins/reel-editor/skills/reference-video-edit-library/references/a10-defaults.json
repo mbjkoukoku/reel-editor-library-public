@@ -1,0 +1,74 @@
+{
+  "id": "A10",
+  "version": "0.12.1",
+  "executionRoute": "silent_treatment_story",
+  "purpose": "Reuse the registered font, audio and A10 layout; read detailed original analysis only when needed.",
+  "workflow": {
+    "first": "Current clinic LP or verified facts → screen-caption script and required scenes only.",
+    "next": "After script review, use current clinic footage; do not request approval again when script, footage and editing instruction are already present.",
+    "scriptReference": "a10-script-reference.json",
+    "details": "a10.md"
+  },
+  "font": {
+    "path": "assets/a08-fonts/NotoSerifJP-Black.otf",
+    "family": "Noto Serif JP Black",
+    "weight": 900,
+    "sha256": "a54d7409c7702b5aee0276d0179660271e3d8107db3d201de4536694edaf09e0",
+    "license": "SIL OFL 1.1",
+    "pathBase": "skill root",
+    "licensePath": "assets/a08-fonts/NotoSerifJP-Black-LICENSE.txt",
+    "appliesTo": [
+      "main captions",
+      "access",
+      "closing"
+    ],
+    "disclaimer": "Keep the existing small sans-serif style.",
+    "status": "fixed approximation; original A10 font unidentified"
+  },
+  "layout": {
+    "baseCanvas": [
+      1080,
+      1920
+    ],
+    "settings": "a10.json#/productionStartingPoints",
+    "captionSizes": "a10.json#/captions",
+    "overlays": "a10.json#/overlays",
+    "policy": "Reuse saved A10 layout. Split long copy meaningfully; do not import A08 sizes or eight-character rule.",
+    "approvedProductionProfile": false,
+    "captionSizeField": "reproduction_font_size_px_estimate"
+  },
+  "audio": {
+    "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a10-reference-audio.m4a",
+    "kind": "reference_audio_mix",
+    "extraction": "stream copy of complete first audio track; not isolated music",
+    "fileSha256": "ccdf81cd4ca4d27a67e9825eaa7b1d186e0214375233135a629de9980ce5d1db",
+    "fileSizeBytes": 1791537,
+    "packetHashMatches": true,
+    "trackTitleIdentified": false,
+    "directListeningVerified": false,
+    "instrumentalOnlyEstablished": false,
+    "thirdPartyLicenseIndependentlyVerified": false
+  },
+  "reuse": {
+    "fontSearchByDefault": false,
+    "trackIdentificationByDefault": false,
+    "candidateComparisonByDefault": false,
+    "audioPolicy": "Use the registered audio as-is. Current explicit audio instructions take priority. Confirm an alternative only if the registered audio cannot be used.",
+    "missingAssetPolicy": "Resolve only the missing font/audio file once, save its identity and settings, then reuse.",
+    "rightsScope": "Reuse instruction is not verification of third-party licensing or blanket permission for other projects.",
+    "paidGenerationByDefault": false
+  },
+  "perProductionChecks": [
+    "Current facts and supported patient statements",
+    "Current text glyphs, line breaks, clipping and overlap",
+    "Footage and readable duration, face mosaic, caption transitions and final frame",
+    "Audio mix content, double playback, volume and end fade; do not claim isolated or voice-free music"
+  ],
+  "verification": {
+    "referenceCaptionGlyphsMissing": [],
+    "referenceCaptionWidthMaxPx": 988.0,
+    "widthCheckCanvas": 1080,
+    "fontChecksAreVisualApproval": false,
+    "newFootageProductionVerified": false
+  }
+}
