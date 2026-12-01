@@ -1,0 +1,638 @@
+{
+  "id": "A11",
+  "version": "0.13.0",
+  "name": "日常の悩み・施術説明（音声固定）",
+  "executionRoute": "fixed_audio_semantic_treatment_swap",
+  "reference": {
+    "fileName": "広告動画　福岡ふっか.mov",
+    "sha256": "7d40d04e268f040741cb9454042571030504f6d4e6912e1eb84f7f09db70478b",
+    "bytes": 59488507,
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "frames": 2432,
+    "durationSec": 81.066667,
+    "audioSampleRate": 44100,
+    "colorTransfer": "bt709",
+    "frameConvention": "0-based, end exclusive; source timeline",
+    "previewUrl": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a11-reference.mp4",
+    "posterUrl": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a11-poster.jpg"
+  },
+  "sourceMaterials": {
+    "kind": "flattened finished reference video",
+    "originalEditableProjectAvailable": false,
+    "speechAndMusicIsolated": false,
+    "policy": "Do not describe burned-in captions as editable or a complete mix as isolated voice/music."
+  },
+  "reuse": {
+    "audio": "Complete reference audio, continuous and unchanged unless explicitly instructed.",
+    "footage": "Replace only male-practitioner sections; retain other reference sections unless instructed otherwise.",
+    "replacementComposition": "Remove original male, background, caption band and background blur together; rebuild using current footage plus independent captions and band.",
+    "retainedCaptions": "Avoid duplicate overlay captions on retained burned-in reference sections."
+  },
+  "reproduction": {
+    "baseCanvas": [
+      720,
+      1280
+    ],
+    "fontDefaults": "a11-defaults.json#/font",
+    "status": "visual approximation; not recovered source-editor settings",
+    "captionStyle": "Bold rounded pink/red text, white outline, dark translucent band",
+    "background": "Observed source of blur unidentified. For replacement sections create matching soft bright fill without retaining the old male.",
+    "captionBand": {
+      "x": 0,
+      "y": 861,
+      "width": 720,
+      "height": 298,
+      "fill": "#000000",
+      "opacity": 0.65,
+      "persistent": true
+    },
+    "text": {
+      "fontSizePx": 80,
+      "fill": "#ED2D5B",
+      "stroke": "#FFFFFF",
+      "strokeWidthPx": 4.5,
+      "centerX": 360,
+      "centerY": 1010,
+      "linePitchPx": 88,
+      "maxLines": 3,
+      "textAlign": "center",
+      "preserveReferenceLineBreaks": true,
+      "fontSearchByDefault": false
+    },
+    "imageWindows": "replacementActionMap[].window_observed_px; do not force all sources into a 16:9 window",
+    "transitions": {
+      "whiteIntroStartFrames": [
+        852,
+        960,
+        1115,
+        1433
+      ],
+      "whiteIntroDurationFramesApprox": 15,
+      "blackIntroStartFrame": 1279,
+      "blackIntroDurationFramesApprox": 36,
+      "policy": "Reference observation and reproduction start points; keep captions and band independent and inspect boundaries."
+    }
+  },
+  "semanticSelection": [
+    {
+      "role": "explanation",
+      "target": "資料・模型の説明、相談、対話",
+      "evidence": "Visible relationship between presenter, explanation materials and listener"
+    },
+    {
+      "role": "examination",
+      "target": "検査、体の使い方や動作の確認・実演",
+      "evidence": "Visible tested movement or demonstration, not idle waiting"
+    },
+    {
+      "role": "releaseOverusedArea",
+      "target": "対応部位への手技・施術",
+      "evidence": "Visible contact and continuous treatment action"
+    },
+    {
+      "role": "activateUnderusedArea",
+      "target": "患者の運動・誘導・動作練習",
+      "evidence": "Active movement or guided motion; massage-only footage is insufficient"
+    }
+  ],
+  "referenceAudioClinicMentions": [
+    {
+      "startSecApprox": 43,
+      "endSecApprox": 45.2,
+      "screenSupportedCandidate": "だから整痛院ふっかでは",
+      "basis": "Raw ASR has name error; screen caption spelling verified visually. Not manually auditioned.",
+      "screenCue": "C17"
+    },
+    {
+      "startSecApprox": 73.6,
+      "endSecApprox": 75.4,
+      "screenSupportedCandidate": "整痛院ふっか福岡院では",
+      "basis": "Raw ASR has name error; screen caption spelling verified visually. Not manually auditioned.",
+      "screenCue": "C30"
+    }
+  ],
+  "verification": {
+    "referenceAnalysisOnly": true,
+    "sourceFontIdentified": false,
+    "originalEditableProjectVerified": false,
+    "directListeningVerified": false,
+    "newFootageChatCutCompositeVerified": false,
+    "newFootageFullAudiovisualPlaybackVerified": false,
+    "newFootageMP4Verified": false,
+    "otherUserEndToEndVerified": false,
+    "extractedAudioPacketMatches": true,
+    "extractedAudioDecodedPcmMatches": true,
+    "sourceMetadataVerified": true,
+    "sourceFrameCountDecoded": 2432,
+    "screenCueCount": 33,
+    "maleReplacementBoundsAdjacentFramesVerified": true,
+    "maleSourceContainsStaticPhotos": true
+  },
+  "audio": {
+    "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a11-reference-audio.m4a",
+    "kind": "reference_audio_mix",
+    "preserveVoiceAndBackgroundTogether": true,
+    "sha256": "9d7f72941cd044f7a8dc49f87bb3d385c53552d2b53d0920172cf66b1a0720b4",
+    "bytes": 1802243,
+    "sourceAudioPacketHash": "4a65443f9183ca8b046870ac77e32dfe97fb8c11ce5b65a6f000a7a6e66ffbff",
+    "extractedAudioPacketHash": "4a65443f9183ca8b046870ac77e32dfe97fb8c11ce5b65a6f000a7a6e66ffbff",
+    "decodedPcmMatches": true,
+    "sourceDecodedPcmHash": "0955355473194488f8501ae4b8d58cb52abe1f01d58d0d592e3c13b3f4c19d04",
+    "extractedDecodedPcmHash": "0955355473194488f8501ae4b8d58cb52abe1f01d58d0d592e3c13b3f4c19d04",
+    "originalSongIdentified": false,
+    "directListeningVerified": false,
+    "useSourceTiming": true,
+    "noNewTrackSelection": true,
+    "nativeMeasurements": {
+      "rangeFrames": [
+        0,
+        2432
+      ],
+      "fps": 30,
+      "integratedLufs": -18.6,
+      "peakDbfs": -5.2,
+      "rmsDbfs": -22.3
+    },
+    "defaultGain": 1.0
+  },
+  "sourceAnalysis": {
+    "time_domain": "source",
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "frame_count": 2432,
+    "duration_seconds": 81.06666666666666,
+    "color": "BT.709 SDR, tv range",
+    "codec": "HEVC Main"
+  },
+  "replaceRange": {
+    "start_frame": 852,
+    "end_frame_exclusive": 1727,
+    "start_seconds": 28.4,
+    "end_seconds_exclusive": 57.566667,
+    "duration_frames": 875,
+    "duration_seconds": 29.166666666666668,
+    "precision": "隣接フレーム851/852/853及び1726/1727を目視確認。f852は白開始、最初に男性が見えるのはf853。差替対象にはこの導入白フレームを含む。"
+  },
+  "preserveRanges": [
+    {
+      "start_frame": 0,
+      "end_frame_exclusive": 852
+    },
+    {
+      "start_frame": 1727,
+      "end_frame_exclusive": 2432
+    }
+  ],
+  "observedLayout": {
+    "canvas_px": [
+      720,
+      1280
+    ],
+    "background": "全画面の明るい強ぼかし画像。画面上端/下端に同じ淡いクリーム・灰色のぼけが継続して見える。背景素材の起源は未同定。",
+    "main_picture": "全幅720px。上端は約y215〜224、下端は各素材で異なる。16:9の横窓に一律固定されていない。",
+    "caption_band": {
+      "x": 0,
+      "y": 861,
+      "width": 720,
+      "height": 298,
+      "end_y_exclusive": 1159,
+      "color": "黒系",
+      "opacity_estimate": 0.65,
+      "opacity_status": "合成済画素の推定。元プロジェクト設定は未取得。",
+      "persistence": "全体に常設。字幕のない時間も帯は残る。"
+    },
+    "text": {
+      "font_identity": "未同定",
+      "classification": "丸みのある太いゴシック。赤〜ピンク塗り、白フチ。",
+      "fill_pixel_estimate": "#ED2D5B（圧縮映像の代表値）",
+      "stroke_color": "白",
+      "stroke_width_estimate_px": "約4〜5",
+      "nominal_font_size_estimate_px": "約80",
+      "alignment": "中央揃え",
+      "center_x_px": 360,
+      "center_y_px": 1010,
+      "line_step_estimate_px": 88,
+      "line_count": [
+        1,
+        2,
+        3
+      ],
+      "observed_bounds": "1行の塗りは概ねy977〜1044、2行y933〜1088、3行y889〜1132。白フチはさらに外側。",
+      "animation": "文字全体が切り替わる。計測範囲では単語の逐次着色やタイプライターは見られない。",
+      "original_content_preservation": "表記・改行は下記33cue。A08の文字数制限は適用しない。"
+    }
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "start_frame": 0,
+      "end_frame_exclusive": 63,
+      "start_seconds": 0.0,
+      "end_seconds_exclusive": 2.1,
+      "label": "起床前の女性",
+      "visual": "ベッドの端に座る女性。窓の方を見る。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C01"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 2,
+      "start_frame": 63,
+      "end_frame_exclusive": 122,
+      "start_seconds": 2.1,
+      "end_seconds_exclusive": 4.066667,
+      "label": "着替えの女性",
+      "visual": "寝室で屈み、ズボンの裾付近に手をかける女性。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C02"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 3,
+      "start_frame": 122,
+      "end_frame_exclusive": 178,
+      "start_seconds": 4.066667,
+      "end_seconds_exclusive": 5.933333,
+      "label": "洗面所の女性",
+      "visual": "鏡に向かい、洗面台に手を置いて身を乗り出す女性。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C03"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 4,
+      "start_frame": 178,
+      "end_frame_exclusive": 262,
+      "start_seconds": 5.933333,
+      "end_seconds_exclusive": 8.733333,
+      "label": "買い物への道",
+      "visual": "袋を持ち住宅街を歩く女性の後ろ姿。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C04"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 5,
+      "start_frame": 262,
+      "end_frame_exclusive": 423,
+      "start_seconds": 8.733333,
+      "end_seconds_exclusive": 14.1,
+      "label": "窓辺で座る女性",
+      "visual": "テーブルに腕を置き、窓外を見つめる。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C05",
+        "C06"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 6,
+      "start_frame": 423,
+      "end_frame_exclusive": 602,
+      "start_seconds": 14.1,
+      "end_seconds_exclusive": 20.066667,
+      "label": "不安を表す女性",
+      "visual": "室内で座り、目線を下げた女性の上半身。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C07",
+        "C08"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 7,
+      "start_frame": 602,
+      "end_frame_exclusive": 852,
+      "start_seconds": 20.066667,
+      "end_seconds_exclusive": 28.4,
+      "label": "窓辺に立つ女性",
+      "visual": "腕を組み窓外を見る女性。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C09",
+        "C10",
+        "C11"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 8,
+      "start_frame": 852,
+      "end_frame_exclusive": 960,
+      "start_seconds": 28.4,
+      "end_seconds_exclusive": 32.0,
+      "label": "男性がモニターで説明する静止写真",
+      "visual": "男性施術者が画面の骨格画像を指し、手元にタブレットを持つ。",
+      "replace_male_section": true,
+      "cue_ids": [
+        "C12"
+      ],
+      "transition_note": "f852/960/1115/1433では白から約15frameで写真が現れる。"
+    },
+    {
+      "scene": 9,
+      "start_frame": 960,
+      "end_frame_exclusive": 1115,
+      "start_seconds": 32.0,
+      "end_seconds_exclusive": 37.166667,
+      "label": "姿勢を確認する静止写真",
+      "visual": "立つ女性患者の背中へ男性施術者が手を当てる。",
+      "replace_male_section": true,
+      "cue_ids": [
+        "C13",
+        "C14"
+      ],
+      "transition_note": "f852/960/1115/1433では白から約15frameで写真が現れる。"
+    },
+    {
+      "scene": 10,
+      "start_frame": 1115,
+      "end_frame_exclusive": 1279,
+      "start_seconds": 37.166667,
+      "end_seconds_exclusive": 42.633333,
+      "label": "上肢の動きを確認する静止写真",
+      "visual": "座位らしい女性の片腕を頭側へ曲げ、男性が肘・体幹付近を支える。",
+      "replace_male_section": true,
+      "cue_ids": [
+        "C15",
+        "C16"
+      ],
+      "transition_note": "f852/960/1115/1433では白から約15frameで写真が現れる。"
+    },
+    {
+      "scene": 11,
+      "start_frame": 1279,
+      "end_frame_exclusive": 1433,
+      "start_seconds": 42.633333,
+      "end_seconds_exclusive": 47.766667,
+      "label": "前屈みで施術する静止写真",
+      "visual": "男性が身体を前へ傾け、下方へ手を伸ばす。接触対象は画面下部に隠れ、施術詳細は断定できない。",
+      "replace_male_section": true,
+      "cue_ids": [
+        "C17",
+        "C18"
+      ],
+      "transition_note": "f1279で黒になり約36frameで写真が明るくなる。"
+    },
+    {
+      "scene": 12,
+      "start_frame": 1433,
+      "end_frame_exclusive": 1727,
+      "start_seconds": 47.766667,
+      "end_seconds_exclusive": 57.566667,
+      "label": "側臥位の患者を支える静止写真",
+      "visual": "横向きの女性患者の体幹・肩側を男性が支える構図。",
+      "replace_male_section": true,
+      "cue_ids": [
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23"
+      ],
+      "transition_note": "f852/960/1115/1433では白から約15frameで写真が現れる。"
+    },
+    {
+      "scene": 13,
+      "start_frame": 1727,
+      "end_frame_exclusive": 1787,
+      "start_seconds": 57.566667,
+      "end_seconds_exclusive": 59.566667,
+      "label": "朝に立ち上がる女性",
+      "visual": "寝室で女性がベッド脇に立つ。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C24"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 14,
+      "start_frame": 1787,
+      "end_frame_exclusive": 1859,
+      "start_seconds": 59.566667,
+      "end_seconds_exclusive": 61.966667,
+      "label": "着替える女性",
+      "visual": "立位でズボンの腰回りを整える。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C25"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 15,
+      "start_frame": 1859,
+      "end_frame_exclusive": 1913,
+      "start_seconds": 61.966667,
+      "end_seconds_exclusive": 63.766667,
+      "label": "顔を整える女性",
+      "visual": "洗面所で頬に布またはタオルを当てる。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C26"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 16,
+      "start_frame": 1913,
+      "end_frame_exclusive": 1993,
+      "start_seconds": 63.766667,
+      "end_seconds_exclusive": 66.433333,
+      "label": "外へ出る女性",
+      "visual": "玄関付近で買い物袋を手に持つ。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C27"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 17,
+      "start_frame": 1993,
+      "end_frame_exclusive": 2103,
+      "start_seconds": 66.433333,
+      "end_seconds_exclusive": 70.1,
+      "label": "買い物帰り／外出の女性",
+      "visual": "住宅街を袋を持って歩く後ろ姿。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C28"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 18,
+      "start_frame": 2103,
+      "end_frame_exclusive": 2105,
+      "start_seconds": 70.1,
+      "end_seconds_exclusive": 70.166667,
+      "label": "末尾への短い切替",
+      "visual": "2frameの明るい切替。f2104では別の室内/建物状の像が一瞬見える。",
+      "replace_male_section": false,
+      "cue_ids": [],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    },
+    {
+      "scene": 19,
+      "start_frame": 2105,
+      "end_frame_exclusive": 2432,
+      "start_seconds": 70.166667,
+      "end_seconds_exclusive": 81.066667,
+      "label": "院内の静止写真",
+      "visual": "明るい院内、骨格模型、植物、ベッド、窓、エアコン。",
+      "replace_male_section": false,
+      "cue_ids": [
+        "C29",
+        "C30",
+        "C31",
+        "C32",
+        "C33"
+      ],
+      "transition_note": "詳細は検出フレームと保存画像参照"
+    }
+  ],
+  "replacementActionMap": [
+    {
+      "id": "M1",
+      "start_frame": 852,
+      "end_frame_exclusive": 960,
+      "seconds": [
+        28.4,
+        32.0
+      ],
+      "source": "モニター説明の固定写真",
+      "cues": [
+        "C12"
+      ],
+      "needed_video_action": "患者の話を聞き、図やモニターを指して説明する。手の指示と顔の反応が1回見える。",
+      "window_observed_px": {
+        "x": 0,
+        "y": 224,
+        "width": 720,
+        "bottom": 983
+      },
+      "new_video_guidance": "相談・説明の意味を保つ。顔だけの無動作ショットではなく、指示/うなずきなどの実際の動きを使う。"
+    },
+    {
+      "id": "M2",
+      "start_frame": 960,
+      "end_frame_exclusive": 1115,
+      "seconds": [
+        32.0,
+        37.166667
+      ],
+      "source": "立位背中確認の固定写真",
+      "cues": [
+        "C13",
+        "C14"
+      ],
+      "needed_video_action": "立位の姿勢を観察し、患者が前屈・左右回旋などをゆっくり行い、施術者が確認/指示する。",
+      "window_observed_px": {
+        "x": 0,
+        "y": 222,
+        "width": 720,
+        "bottom": 877
+      },
+      "new_video_guidance": "「痛い腰だけでなく体の使い方まで」を示すため、全身の連動や姿勢が分かる画角。"
+    },
+    {
+      "id": "M3",
+      "start_frame": 1115,
+      "end_frame_exclusive": 1279,
+      "seconds": [
+        37.166667,
+        42.633333
+      ],
+      "source": "上肢挙上サポートの固定写真",
+      "cues": [
+        "C15",
+        "C16"
+      ],
+      "needed_video_action": "上肢挙上や体幹の動きを患者が行い、施術者が可動や代償動作を確認する。動きの前後が1回分見える。",
+      "window_observed_px": {
+        "x": 0,
+        "y": 223,
+        "width": 720,
+        "bottom": 1053
+      },
+      "new_video_guidance": "強く動かす見せ方より、確認→補助→再動作の流れ。C15/C16の「頑張りすぎ」「うまく使えていない」を映像だけで医学的断定しない。"
+    },
+    {
+      "id": "M4",
+      "start_frame": 1279,
+      "end_frame_exclusive": 1433,
+      "seconds": [
+        42.633333,
+        47.766667
+      ],
+      "source": "前屈み施術の固定写真",
+      "cues": [
+        "C17",
+        "C18"
+      ],
+      "needed_video_action": "患者の背中/腰周辺に手を当て、穏やかに緩める施術動作。手と接触部が見える。",
+      "window_observed_px": {
+        "x": 0,
+        "y": 219,
+        "width": 720,
+        "bottom_approx": 1060
+      },
+      "new_video_guidance": "C18「緩めて」と一致する施術カット。元の黒からの立上りも継承するなら36frame（約1.2秒）を目安にする。"
+    },
+    {
+      "id": "M5",
+      "start_frame": 1433,
+      "end_frame_exclusive": 1727,
+      "seconds": [
+        47.766667,
+        57.566667
+      ],
+      "source": "側臥位施術の固定写真",
+      "cues": [
+        "C19",
+        "C20",
+        "C21",
+        "C22",
+        "C23"
+      ],
+      "needed_video_action": "前半は指導下の能動運動、後半は体の動きの再確認。患者自身の腕・脚・体幹が動くこと、施術者が観察/補助することが分かる素材。",
+      "window_observed_px": {
+        "x": 0,
+        "y": 219,
+        "width": 720,
+        "bottom": 1061
+      },
+      "new_video_guidance": "9.8秒を1本で満たせなければ、47.767〜51.533秒の運動指導と51.533〜57.567秒の動作再確認に分ける。元の側臥位写真のポーズだけを動画化しても「運動」「どう動いているか」は伝わりにくい。"
+    }
+  ],
+  "captionReference": "a11-script-reference.json",
+  "speechReference": "a11-audio-reference.json",
+  "analysisEvidence": {
+    "metadata": "ffprobeローカル元動画",
+    "visual": "0.5秒間隔のサンプルを文字領域コンタクトシートで全体確認、選択したフレームをフル解像度で確認。重要な開始/終了・フェードはフレーム番号指定で抽出。",
+    "caption_timing": "全2432frameを30fps順にデコードし、ピンク文字マスクの出現/消失/形状変化を測定。source frameを正とする。",
+    "scene_detection": "ChatCut Desktop detect_scene_cuts threshold=0.15 + 重要境界の隣接フレーム目視。",
+    "static_photo_evidence": "男性写真の安定区間の中央画像における連続frame平均差が0.0001〜0.003/255程度。顔・手・構図は固定。白/黒導入フェード以外のKen Burnsは確認されない。"
+  },
+  "analysisUncertainties": [
+    "元フォント名、元編集アプリ、元背景画像、文字や帯の元パラメータは未同定。寸法/色は焼き込み映像からの測定/近似。",
+    "0.5秒fpsサンプル画像名は精密source timestampではない（約+0.23秒側をサンプルする）。厳密な時刻にはJSONのsource frameとkeyframes番号を用いる。",
+    "一部の約物と空きはビジュアル上の形を保存。C17は「ふっか」と「では」の間に目視上の空きがあり、U+0020として記録。C06の三点は「…」、C28の引用符は“ ”で表記。元文字コードの復元はできない。",
+    "画面内の施術の医学的効果や具体的手技は写真だけから断定しない。必要動作は字幕文意に沿った編集上の提案である。"
+  ]
+}

@@ -1,5 +1,7 @@
 # 公開ライブラリから同じ依頼内で始める
 
+A11を選んだ場合は `a11-defaults.json`・`a11-script-reference.json` を入口に、今回の男性施術者素材を文意に合わせて差し替える。元音声・BGMと指定外の原本部分を保持し、LPからの新台本や新音声の用意を必須にしない。店舗情報を変える場合だけ固定音声との整合を確認する。
+
 A10を選んだ場合は `a10.md`・`a10.json`・`a10-script-reference.json` と `requests/A10-silent-treatment-story.txt` を読み、LPまたは確認済み店舗情報から画面台本だけを作る。確認後に今回の素材とBGMで編集し、AI音声の提出を求めない。見本登録だけの依頼はLPなしで進める。
 
 配布元は `https://github.com/mbjkoukoku/reel-editor-library-public`。このライブラリの取得にGitHubの招待やログインは不要。CodexとChatCutの本人の利用資格・認証・端末上の操作許可は別に扱う。公開リポジトリを取得できることと、動画生成が無料であることを混同しない。

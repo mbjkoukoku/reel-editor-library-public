@@ -1,0 +1,125 @@
+{
+  "id": "A11",
+  "version": "0.13.0",
+  "executionRoute": "fixed_audio_semantic_treatment_swap",
+  "readFirst": [
+    "a11-defaults.json",
+    "a11-script-reference.json"
+  ],
+  "workflow": {
+    "input": "Current male-practitioner footage; LP or verified clinic facts only where current information changes.",
+    "default": "Keep reference script and all mixed audio continuous. Replace only male-practitioner footage with actions matching each phrase; retain other reference visuals unless instructed otherwise.",
+    "scriptOnly": "If explicitly requested, present a structural screen script and replacement table based on observed captions, not an auditioned verbatim speech transcript; do not edit.",
+    "details": "a11.md",
+    "audioReferenceIfNeeded": "a11-audio-reference.json"
+  },
+  "font": {
+    "path": "assets/a08-fonts/Corporate-Logo-Rounded-Bold-ver3.otf",
+    "pathBase": "skill root",
+    "family": "コーポレート・ロゴ（ラウンド）ver3 Bold",
+    "weight": 700,
+    "sha256": "ab5f612ab655cfaf39260578d81b9ab33492d7e76ddec36eac10a9a19057e101",
+    "license": "SIL OFL 1.1",
+    "licensePath": "assets/a08-fonts/Corporate-Logo-Rounded-Bold-ver3-LICENSE.txt",
+    "status": "fixed approximation selected for A11, not original font identification; A08 sizes/rules do not apply",
+    "compatibilityPath": "assets/a08-fonts/A08CorpRound-full.otf",
+    "compatibilityCondition": "Only if the original OTF cannot load; existing compatibility rebuild retains Unicode outlines and advances.",
+    "fallbackSameOutlines": "assets/a08-fonts/A08CorpRound-full.otf",
+    "originalFontIdentified": false
+  },
+  "layout": {
+    "baseCanvas": [
+      720,
+      1280
+    ],
+    "settings": "a11.json#/reproduction",
+    "policy": "Reuse rounded bold pink/red captions, white outline, dark translucent bands and blurred upper/lower background; no A08 eight-character rule or A10 white band.",
+    "replaceRangeFrames": [
+      852,
+      1727
+    ],
+    "preserveRangeFrames": [
+      [
+        0,
+        852
+      ],
+      [
+        1727,
+        2432
+      ]
+    ],
+    "rebuildCaptionIds": [
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23"
+    ]
+  },
+  "audio": {
+    "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a11-reference-audio.m4a",
+    "kind": "reference_audio_mix",
+    "role": "Complete original mixed track: voice, music and any existing sound effects; not isolated BGM.",
+    "durationSec": 81.066667,
+    "preserve": "Continuous source start, timing, speed, duration and internal level balance; mute replacement-footage audio and prevent duplicate source playback.",
+    "directListeningVerified": false,
+    "thirdPartyLicenseIndependentlyVerified": false,
+    "preserveVoiceAndBackgroundTogether": true,
+    "sha256": "9d7f72941cd044f7a8dc49f87bb3d385c53552d2b53d0920172cf66b1a0720b4",
+    "bytes": 1802243,
+    "sourceAudioPacketHash": "4a65443f9183ca8b046870ac77e32dfe97fb8c11ce5b65a6f000a7a6e66ffbff",
+    "extractedAudioPacketHash": "4a65443f9183ca8b046870ac77e32dfe97fb8c11ce5b65a6f000a7a6e66ffbff",
+    "decodedPcmMatches": true,
+    "sourceDecodedPcmHash": "0955355473194488f8501ae4b8d58cb52abe1f01d58d0d592e3c13b3f4c19d04",
+    "extractedDecodedPcmHash": "0955355473194488f8501ae4b8d58cb52abe1f01d58d0d592e3c13b3f4c19d04",
+    "originalSongIdentified": false,
+    "useSourceTiming": true,
+    "noNewTrackSelection": true,
+    "nativeMeasurements": {
+      "rangeFrames": [
+        0,
+        2432
+      ],
+      "fps": 30,
+      "integratedLufs": -18.6,
+      "peakDbfs": -5.2,
+      "rmsDbfs": -22.3
+    },
+    "gain": 1.0,
+    "newFadeByDefault": false,
+    "levelPolicy": "Preserve source gain and existing end behavior; do not copy the A10 -5 dB or fade settings."
+  },
+  "reuse": {
+    "fontSearchByDefault": false,
+    "trackIdentificationByDefault": false,
+    "candidateComparisonByDefault": false,
+    "fullASRByDefault": false,
+    "paidGenerationByDefault": false,
+    "newScriptByDefault": false,
+    "missingAssetPolicy": "Resolve only missing registered assets or required source footage; preserve recorded identity and settings for reuse."
+  },
+  "perProductionChecks": [
+    "Semantic match of explanation, examination, manual treatment and guided movement to actual current footage",
+    "Current facts vs fixed spoken clinic details; confirm only affected audio changes",
+    "Remove old male and burned-in bands from replacement sections, including blurred background; no double captions over retained reference",
+    "Current glyphs, clipping, layout, face mosaic, transitions and end frame",
+    "Continuous audio, synchronization, no doubled source sound, unchanged track identity where applicable"
+  ],
+  "verification": {
+    "newFootageProductionVerified": false,
+    "originalFontIdentified": false,
+    "otherUserEndToEndVerified": false,
+    "referenceCaptionGlyphsMissing": [],
+    "referenceCaptionMaxLineAdvancePx": 586.48,
+    "fontSizeCheckedPx": 80,
+    "canvasWidthCheckedPx": 720,
+    "fontMetricCheckIsVisualApproval": false
+  }
+}

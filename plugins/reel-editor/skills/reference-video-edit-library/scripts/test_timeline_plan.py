@@ -55,6 +55,11 @@ def alternate_request():
 
 
 class PlanTests(unittest.TestCase):
+    def test_a11_fixed_audio_cannot_enter_retiming_planner(self):
+        for spec in ({"id": "A11"}, {"id": "A99", "executionRoute": "fixed_audio_semantic_treatment_swap"}):
+            with self.subTest(spec=spec), self.assertRaisesRegex(ValueError, "references/a11.md"):
+                timeline_plan.build_plan({"pattern": spec["id"], "mode": "verbatim_speech"}, spec)
+
     def test_a10_is_routed_before_horizontal_schema_validation(self):
         for spec in ({"id": "A10"}, {"id": "A99", "executionRoute": "silent_treatment_story"}):
             with self.subTest(spec=spec), self.assertRaisesRegex(ValueError, "references/a10.md"):

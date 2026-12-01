@@ -13,6 +13,13 @@ FONT = Path(__file__).resolve().parent.parent / "assets/fonts/NotoSerifCJKjp-Bla
 
 
 class TextRevisionTests(unittest.TestCase):
+    def test_a11_revision_does_not_access_speech_cues_or_fonts(self):
+        for plan in ({"id": "A11"}, {"executionRoute": "fixed_audio_semantic_treatment_swap"}):
+            with self.subTest(plan=plan), patch("text_revision.extract") as extract:
+                with self.assertRaisesRegex(ValueError, "references/a11.md"):
+                    text_revision.prepare(plan, "caption01", "説明する", FONT)
+                extract.assert_not_called()
+
     def test_a10_revision_routes_before_accessing_speech_cues_or_fonts(self):
         for plan in ({"id": "A10"}, {"executionRoute": "silent_treatment_story"}):
             with self.subTest(plan=plan), patch("text_revision.extract") as extract:

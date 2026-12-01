@@ -1,0 +1,88 @@
+{
+  "id": "A11",
+  "version": "0.13.0",
+  "kind": "Raw ASR phrase groups, not manually auditioned; screen captions are separately recorded.",
+  "sourceDurationSeconds": 81.066667,
+  "timingNote": "Approximate ASR group boundaries; final ASR end 81.08s slightly exceeds video duration. Use source frame times and registered audio for placement.",
+  "groups": [
+    {
+      "start": 0.26,
+      "end": 7.59,
+      "text": "朝起きる、着替える、顔を洗って、ちょっと買い物に出かける。"
+    },
+    {
+      "start": 8.96,
+      "end": 11.05,
+      "text": "前までは何でもなかったこと。"
+    },
+    {
+      "start": 12.02,
+      "end": 13.38,
+      "text": "それなのに最近は"
+    },
+    {
+      "start": 14.35,
+      "end": 19.2,
+      "text": "また腰痛くならないかな、また足痺れないかな。"
+    },
+    {
+      "start": 20.33,
+      "end": 22.73,
+      "text": "気づけば体のことばかり考えている。"
+    },
+    {
+      "start": 24.11,
+      "end": 27.27,
+      "text": "いつからこんなに腰を気にするようになったんだろう。"
+    },
+    {
+      "start": 28.63,
+      "end": 45.16,
+      "text": "もし、そんな毎日が続いているなら、一度痛い。腰だけじゃなく、体の使い方まで見てみるのも一つです。体には、頑張りすぎているところとうまく使えていないところがあります。だから、整痛院復活では、"
+    },
+    {
+      "start": 45.59,
+      "end": 47.26,
+      "text": "使いすぎているところは緩めて、"
+    },
+    {
+      "start": 47.8,
+      "end": 50.97,
+      "text": "使えていないところは？運動で動かしていく。"
+    },
+    {
+      "start": 51.76,
+      "end": 56.58,
+      "text": "ただ、腰をもむだけではなく、体がどう動いているのかまで確認していきます。"
+    },
+    {
+      "start": 57.53,
+      "end": 77.17,
+      "text": "朝、普通に起きる、何も気にせず着替える、顔を洗って、ちょっと買い物に出かける、そんな何気ない毎日をもう一度腰の痛みや足のしびれでお悩みの方へ、生通院復活福岡院では新規の方も受け付けています。"
+    },
+    {
+      "start": 78.26,
+      "end": 81.08,
+      "text": "気になる方は下のボタンから詳しくご覧ください。"
+    }
+  ],
+  "correctionNotes": [
+    {
+      "rawASR": "整痛院復活",
+      "screenCaption": "整痛院ふっか では",
+      "cue": "C17",
+      "policy": "Use screen-observed spelling for display; retain raw ASR here and do not claim manual audio confirmation."
+    },
+    {
+      "rawASR": "生通院復活福岡院",
+      "screenCaption": "整痛院ふっか\n福岡院では",
+      "cue": "C30",
+      "policy": "Use screen-observed spelling for display; confirm affected audio only when clinic details change."
+    }
+  ],
+  "verification": {
+    "directListeningVerified": false,
+    "fullWordTimingPublished": false
+  },
+  "audioAssetReference": "a11-defaults.json#/audio"
+}

@@ -1,0 +1,514 @@
+{
+  "id": "A11",
+  "version": "0.13.0",
+  "kind": "Screen captions observed in the completed reference; not an auditioned speech transcript or claims established for another clinic.",
+  "reference": {
+    "fileName": "広告動画　福岡ふっか.mov",
+    "sha256": "7d40d04e268f040741cb9454042571030504f6d4e6912e1eb84f7f09db70478b",
+    "frameCount": 2432,
+    "fps": 30,
+    "durationSec": 81.066667,
+    "frameConvention": "0-based, end exclusive; source timeline"
+  },
+  "notes": [
+    "33画面cueを目視と全2432フレームの文字マスク差分で記録。字幕がない区間でも帯は残る。",
+    "画面原文の院名は「整痛院ふっか」「整痛院ふっか 福岡院」。一般的な「整体院」へ自動修正しない。",
+    "元音声のASR原文はa11-audio-reference.jsonへ分離し、画面文字と直接試聴済み逐語録を混同しない。",
+    "改行・空き・約物の見かけを記録。C17の空きはU+0020、C06は「…」、C28は“ ”。元文字コードの復元ではない。",
+    "男性差し替え区間は[852,1727)、対象cueはC12〜C23。その他を保持する場合、焼き込み文字へ重ねて二重表示しない。"
+  ],
+  "cues": [
+    {
+      "id": "C01",
+      "start_frame": 5,
+      "end_frame_exclusive": 40,
+      "start_seconds": 0.166667,
+      "end_seconds_exclusive": 1.333333,
+      "duration_frames": 35,
+      "text": "朝起きる",
+      "lines": [
+        "朝起きる"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C02",
+      "start_frame": 70,
+      "end_frame_exclusive": 94,
+      "start_seconds": 2.333333,
+      "end_seconds_exclusive": 3.133333,
+      "duration_frames": 24,
+      "text": "着替える",
+      "lines": [
+        "着替える"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C03",
+      "start_frame": 125,
+      "end_frame_exclusive": 161,
+      "start_seconds": 4.166667,
+      "end_seconds_exclusive": 5.366667,
+      "duration_frames": 36,
+      "text": "顔を洗って",
+      "lines": [
+        "顔を洗って"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C04",
+      "start_frame": 180,
+      "end_frame_exclusive": 236,
+      "start_seconds": 6.0,
+      "end_seconds_exclusive": 7.866667,
+      "duration_frames": 56,
+      "text": "ちょっと\n買い物に出かける",
+      "lines": [
+        "ちょっと",
+        "買い物に出かける"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C05",
+      "start_frame": 267,
+      "end_frame_exclusive": 333,
+      "start_seconds": 8.9,
+      "end_seconds_exclusive": 11.1,
+      "duration_frames": 66,
+      "text": "前までは何でも\nなかったこと",
+      "lines": [
+        "前までは何でも",
+        "なかったこと"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C06",
+      "start_frame": 358,
+      "end_frame_exclusive": 405,
+      "start_seconds": 11.933333,
+      "end_seconds_exclusive": 13.5,
+      "duration_frames": 47,
+      "text": "それなのに\n最近は…",
+      "lines": [
+        "それなのに",
+        "最近は…"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C07",
+      "start_frame": 425,
+      "end_frame_exclusive": 491,
+      "start_seconds": 14.166667,
+      "end_seconds_exclusive": 16.366667,
+      "duration_frames": 66,
+      "text": "また腰痛く\nならないかな",
+      "lines": [
+        "また腰痛く",
+        "ならないかな"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C08",
+      "start_frame": 509,
+      "end_frame_exclusive": 574,
+      "start_seconds": 16.966667,
+      "end_seconds_exclusive": 19.133333,
+      "duration_frames": 65,
+      "text": "また\n足痺れないかな",
+      "lines": [
+        "また",
+        "足痺れないかな"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C09",
+      "start_frame": 610,
+      "end_frame_exclusive": 632,
+      "start_seconds": 20.333333,
+      "end_seconds_exclusive": 21.066667,
+      "duration_frames": 22,
+      "text": "気づけば",
+      "lines": [
+        "気づけば"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C10",
+      "start_frame": 632,
+      "end_frame_exclusive": 684,
+      "start_seconds": 21.066667,
+      "end_seconds_exclusive": 22.8,
+      "duration_frames": 52,
+      "text": "体のことばかり\n考えている",
+      "lines": [
+        "体のことばかり",
+        "考えている"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C11",
+      "start_frame": 720,
+      "end_frame_exclusive": 818,
+      "start_seconds": 24.0,
+      "end_seconds_exclusive": 27.266667,
+      "duration_frames": 98,
+      "text": "いつからこんなに\n腰を気にするように\nなったんだろう",
+      "lines": [
+        "いつからこんなに",
+        "腰を気にするように",
+        "なったんだろう"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C12",
+      "start_frame": 856,
+      "end_frame_exclusive": 941,
+      "start_seconds": 28.533333,
+      "end_seconds_exclusive": 31.366667,
+      "duration_frames": 85,
+      "text": "もしそんな毎日が\n続いているなら",
+      "lines": [
+        "もしそんな毎日が",
+        "続いているなら"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C13",
+      "start_frame": 960,
+      "end_frame_exclusive": 1025,
+      "start_seconds": 32.0,
+      "end_seconds_exclusive": 34.166667,
+      "duration_frames": 65,
+      "text": "一度痛い腰だけ\nじゃなく",
+      "lines": [
+        "一度痛い腰だけ",
+        "じゃなく"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C14",
+      "start_frame": 1030,
+      "end_frame_exclusive": 1115,
+      "start_seconds": 34.333333,
+      "end_seconds_exclusive": 37.166667,
+      "duration_frames": 85,
+      "text": "体の使い方まで\n見てみるのも\n1つです",
+      "lines": [
+        "体の使い方まで",
+        "見てみるのも",
+        "1つです"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C15",
+      "start_frame": 1139,
+      "end_frame_exclusive": 1214,
+      "start_seconds": 37.966667,
+      "end_seconds_exclusive": 40.466667,
+      "duration_frames": 75,
+      "text": "体には頑張りすぎ\nているところと",
+      "lines": [
+        "体には頑張りすぎ",
+        "ているところと"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C16",
+      "start_frame": 1214,
+      "end_frame_exclusive": 1269,
+      "start_seconds": 40.466667,
+      "end_seconds_exclusive": 42.3,
+      "duration_frames": 55,
+      "text": "うまく使えていない\nところがあります",
+      "lines": [
+        "うまく使えていない",
+        "ところがあります"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C17",
+      "start_frame": 1305,
+      "end_frame_exclusive": 1364,
+      "start_seconds": 43.5,
+      "end_seconds_exclusive": 45.466667,
+      "duration_frames": 59,
+      "text": "だから\n整痛院ふっか では",
+      "lines": [
+        "だから",
+        "整痛院ふっか では"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C18",
+      "start_frame": 1371,
+      "end_frame_exclusive": 1424,
+      "start_seconds": 45.7,
+      "end_seconds_exclusive": 47.466667,
+      "duration_frames": 53,
+      "text": "使いすぎて\nいるところは\n緩めて",
+      "lines": [
+        "使いすぎて",
+        "いるところは",
+        "緩めて"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C19",
+      "start_frame": 1433,
+      "end_frame_exclusive": 1473,
+      "start_seconds": 47.766667,
+      "end_seconds_exclusive": 49.1,
+      "duration_frames": 40,
+      "text": "使えていない\nところは",
+      "lines": [
+        "使えていない",
+        "ところは"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C20",
+      "start_frame": 1476,
+      "end_frame_exclusive": 1525,
+      "start_seconds": 49.2,
+      "end_seconds_exclusive": 50.833333,
+      "duration_frames": 49,
+      "text": "運動で\n動かしていく",
+      "lines": [
+        "運動で",
+        "動かしていく"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C21",
+      "start_frame": 1546,
+      "end_frame_exclusive": 1603,
+      "start_seconds": 51.533333,
+      "end_seconds_exclusive": 53.433333,
+      "duration_frames": 57,
+      "text": "ただ腰を揉む\nだけではなく",
+      "lines": [
+        "ただ腰を揉む",
+        "だけではなく"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C22",
+      "start_frame": 1607,
+      "end_frame_exclusive": 1660,
+      "start_seconds": 53.566667,
+      "end_seconds_exclusive": 55.333333,
+      "duration_frames": 53,
+      "text": "体がどう動いて\nいるのかまで",
+      "lines": [
+        "体がどう動いて",
+        "いるのかまで"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C23",
+      "start_frame": 1665,
+      "end_frame_exclusive": 1689,
+      "start_seconds": 55.5,
+      "end_seconds_exclusive": 56.3,
+      "duration_frames": 24,
+      "text": "確認していきます",
+      "lines": [
+        "確認していきます"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C24",
+      "start_frame": 1727,
+      "end_frame_exclusive": 1774,
+      "start_seconds": 57.566667,
+      "end_seconds_exclusive": 59.133333,
+      "duration_frames": 47,
+      "text": "朝普通に起きる",
+      "lines": [
+        "朝普通に起きる"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C25",
+      "start_frame": 1791,
+      "end_frame_exclusive": 1851,
+      "start_seconds": 59.7,
+      "end_seconds_exclusive": 61.7,
+      "duration_frames": 60,
+      "text": "何も気にせず\n着替える",
+      "lines": [
+        "何も気にせず",
+        "着替える"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C26",
+      "start_frame": 1863,
+      "end_frame_exclusive": 1899,
+      "start_seconds": 62.1,
+      "end_seconds_exclusive": 63.3,
+      "duration_frames": 36,
+      "text": "顔を洗って",
+      "lines": [
+        "顔を洗って"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C27",
+      "start_frame": 1914,
+      "end_frame_exclusive": 1972,
+      "start_seconds": 63.8,
+      "end_seconds_exclusive": 65.733333,
+      "duration_frames": 58,
+      "text": "ちょっと\n買い物に出かける",
+      "lines": [
+        "ちょっと",
+        "買い物に出かける"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C28",
+      "start_frame": 1996,
+      "end_frame_exclusive": 2066,
+      "start_seconds": 66.533333,
+      "end_seconds_exclusive": 68.866667,
+      "duration_frames": 70,
+      "text": "そんな何気ない\n毎日を“もう一度”",
+      "lines": [
+        "そんな何気ない",
+        "毎日を“もう一度”"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C29",
+      "start_frame": 2105,
+      "end_frame_exclusive": 2192,
+      "start_seconds": 70.166667,
+      "end_seconds_exclusive": 73.066667,
+      "duration_frames": 87,
+      "text": "腰の痛みや\n足の痺れで\nお悩みの方へ",
+      "lines": [
+        "腰の痛みや",
+        "足の痺れで",
+        "お悩みの方へ"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C30",
+      "start_frame": 2201,
+      "end_frame_exclusive": 2270,
+      "start_seconds": 73.366667,
+      "end_seconds_exclusive": 75.666667,
+      "duration_frames": 69,
+      "text": "整痛院ふっか\n福岡院では",
+      "lines": [
+        "整痛院ふっか",
+        "福岡院では"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C31",
+      "start_frame": 2270,
+      "end_frame_exclusive": 2318,
+      "start_seconds": 75.666667,
+      "end_seconds_exclusive": 77.266667,
+      "duration_frames": 48,
+      "text": "ご新規の方も\n受け付けています",
+      "lines": [
+        "ご新規の方も",
+        "受け付けています"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C32",
+      "start_frame": 2346,
+      "end_frame_exclusive": 2370,
+      "start_seconds": 78.2,
+      "end_seconds_exclusive": 79.0,
+      "duration_frames": 24,
+      "text": "気になる方は",
+      "lines": [
+        "気になる方は"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    },
+    {
+      "id": "C33",
+      "start_frame": 2370,
+      "end_frame_exclusive": 2432,
+      "start_seconds": 79.0,
+      "end_seconds_exclusive": 81.066667,
+      "duration_frames": 62,
+      "text": "下のボタンから\n詳しく\nご覧ください",
+      "lines": [
+        "下のボタンから",
+        "詳しく",
+        "ご覧ください"
+      ],
+      "basis": "画面テロップ目視 + 全frameピンク文字マスク差分",
+      "timing_precision": "1 source frame (30 fps)"
+    }
+  ]
+}
