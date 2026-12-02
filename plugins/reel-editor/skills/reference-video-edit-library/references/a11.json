@@ -1,6 +1,6 @@
 {
   "id": "A11",
-  "version": "0.13.0",
+  "version": "0.13.1",
   "name": "日常の悩み・施術説明（音声固定）",
   "executionRoute": "fixed_audio_semantic_treatment_swap",
   "reference": {
@@ -22,12 +22,14 @@
     "kind": "flattened finished reference video",
     "originalEditableProjectAvailable": false,
     "speechAndMusicIsolated": false,
-    "policy": "Do not describe burned-in captions as editable or a complete mix as isolated voice/music."
+    "policy": "Do not describe burned-in captions as editable or a complete mix as isolated voice/music.",
+    "originalCaptionLayerAssetsAvailable": false,
+    "verifiedCaptionPixelSeparationAvailable": false
   },
   "reuse": {
     "audio": "Complete reference audio, continuous and unchanged unless explicitly instructed.",
     "footage": "Replace only male-practitioner sections; retain other reference sections unless instructed otherwise.",
-    "replacementComposition": "Remove original male, background, caption band and background blur together; rebuild using current footage plus independent captions and band.",
+    "replacementComposition": "Replace only practitioner footage and its associated blurred fill. Preserve original caption design through available original layers or verified clean source-pixel separation; do not automatically redraw with an approximate font or copy a band containing the old practitioner.",
     "retainedCaptions": "Avoid duplicate overlay captions on retained burned-in reference sections."
   },
   "reproduction": {
@@ -35,8 +37,8 @@
       720,
       1280
     ],
-    "fontDefaults": "a11-defaults.json#/font",
-    "status": "visual approximation; not recovered source-editor settings",
+    "fontDefaults": "a11-defaults.json#/unapprovedApproximationFont",
+    "status": "Archived unapproved approximation study; not recovered source-editor settings and not a production default after 2026-12-02.",
     "captionStyle": "Bold rounded pink/red text, white outline, dark translucent band",
     "background": "Observed source of blur unidentified. For replacement sections create matching soft bright fill without retaining the old male.",
     "captionBand": {
@@ -59,7 +61,8 @@
       "maxLines": 3,
       "textAlign": "center",
       "preserveReferenceLineBreaks": true,
-      "fontSearchByDefault": false
+      "fontSearchByDefault": false,
+      "status": "Unapproved measured/estimated starting values, never an exact-match claim"
     },
     "imageWindows": "replacementActionMap[].window_observed_px; do not force all sources into a 16:9 window",
     "transitions": {
@@ -73,7 +76,8 @@
       "blackIntroStartFrame": 1279,
       "blackIntroDurationFramesApprox": 36,
       "policy": "Reference observation and reproduction start points; keep captions and band independent and inspect boundaries."
-    }
+    },
+    "applyByDefault": false
   },
   "semanticSelection": [
     {
@@ -128,7 +132,16 @@
     "sourceFrameCountDecoded": 2432,
     "screenCueCount": 33,
     "maleReplacementBoundsAdjacentFramesVerified": true,
-    "maleSourceContainsStaticPhotos": true
+    "maleSourceContainsStaticPhotos": true,
+    "exactCaptionReproductionVerified": false,
+    "originalProjectSearch": {
+      "checkedOn": "2026-12-02",
+      "residentCapCutDraftsChecked": 34,
+      "matchingScreenTextDrafts": 0,
+      "cloudProjectDirectoriesChecked": 2,
+      "cloudProjectDirectoriesEmpty": true,
+      "scope": "Bounded local source-project lookup; no source font/settings recovered; not proof no source exists elsewhere."
+    }
   },
   "audio": {
     "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a11-reference-audio.m4a",
@@ -634,5 +647,6 @@
     "0.5秒fpsサンプル画像名は精密source timestampではない（約+0.23秒側をサンプルする）。厳密な時刻にはJSONのsource frameとkeyframes番号を用いる。",
     "一部の約物と空きはビジュアル上の形を保存。C17は「ふっか」と「では」の間に目視上の空きがあり、U+0020として記録。C06の三点は「…」、C28の引用符は“ ”で表記。元文字コードの復元はできない。",
     "画面内の施術の医学的効果や具体的手技は写真だけから断定しない。必要動作は字幕文意に沿った編集上の提案である。"
-  ]
+  ],
+  "productionPolicy": "a11-defaults.json#/visualContract"
 }

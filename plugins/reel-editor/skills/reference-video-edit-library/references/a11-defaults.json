@@ -1,6 +1,6 @@
 {
   "id": "A11",
-  "version": "0.13.0",
+  "version": "0.13.1",
   "executionRoute": "fixed_audio_semantic_treatment_swap",
   "readFirst": [
     "a11-defaults.json",
@@ -8,32 +8,19 @@
   ],
   "workflow": {
     "input": "Current male-practitioner footage; LP or verified clinic facts only where current information changes.",
-    "default": "Keep reference script and all mixed audio continuous. Replace only male-practitioner footage with actions matching each phrase; retain other reference visuals unless instructed otherwise.",
+    "default": "Preserve the original reference caption design, text, timings, audio and non-practitioner picture. Replace only male-practitioner footage and its associated blurred fill with actions matching each phrase.",
     "scriptOnly": "If explicitly requested, present a structural screen script and replacement table based on observed captions, not an auditioned verbatim speech transcript; do not edit.",
     "details": "a11.md",
-    "audioReferenceIfNeeded": "a11-audio-reference.json"
-  },
-  "font": {
-    "path": "assets/a08-fonts/Corporate-Logo-Rounded-Bold-ver3.otf",
-    "pathBase": "skill root",
-    "family": "コーポレート・ロゴ（ラウンド）ver3 Bold",
-    "weight": 700,
-    "sha256": "ab5f612ab655cfaf39260578d81b9ab33492d7e76ddec36eac10a9a19057e101",
-    "license": "SIL OFL 1.1",
-    "licensePath": "assets/a08-fonts/Corporate-Logo-Rounded-Bold-ver3-LICENSE.txt",
-    "status": "fixed approximation selected for A11, not original font identification; A08 sizes/rules do not apply",
-    "compatibilityPath": "assets/a08-fonts/A08CorpRound-full.otf",
-    "compatibilityCondition": "Only if the original OTF cannot load; existing compatibility rebuild retains Unicode outlines and advances.",
-    "fallbackSameOutlines": "assets/a08-fonts/A08CorpRound-full.otf",
-    "originalFontIdentified": false
+    "audioReferenceIfNeeded": "a11-audio-reference.json",
+    "inputs": "Current male-practitioner replacement footage; no new LP or script when the reference content remains unchanged. Use current clinic facts only for explicitly requested factual changes."
   },
   "layout": {
     "baseCanvas": [
       720,
       1280
     ],
-    "settings": "a11.json#/reproduction",
-    "policy": "Reuse rounded bold pink/red captions, white outline, dark translucent bands and blurred upper/lower background; no A08 eight-character rule or A10 white band.",
+    "settings": "a11-defaults.json#/visualContract; measured observations in a11.json#/observedLayout",
+    "policy": "Preserve original caption design and reference layout. Legacy approximate values are study notes, not automatic production settings. Replace only practitioner picture and its associated blur without old-person remnants.",
     "replaceRangeFrames": [
       852,
       1727
@@ -94,7 +81,9 @@
     },
     "gain": 1.0,
     "newFadeByDefault": false,
-    "levelPolicy": "Preserve source gain and existing end behavior; do not copy the A10 -5 dB or fade settings."
+    "levelPolicy": "Preserve source gain and existing end behavior; do not copy the A10 -5 dB or fade settings.",
+    "referenceReuseAuthorizedForCurrentScope": true,
+    "authorizationScope": "The reference author explicitly instructed reuse of this reference audio/design in the current A11 workflow; do not repeat a rights confirmation for this scope. This does not establish blanket redistribution rights for third-party font files."
   },
   "reuse": {
     "fontSearchByDefault": false,
@@ -106,9 +95,11 @@
     "missingAssetPolicy": "Resolve only missing registered assets or required source footage; preserve recorded identity and settings for reuse."
   },
   "perProductionChecks": [
+    "Original caption layers or verified separated source pixels, not automatic approximate-font redraw",
+    "Exact design target vs actually verified visual match; preserved text, breaks, line spacing and timings",
     "Semantic match of explanation, examination, manual treatment and guided movement to actual current footage",
     "Current facts vs fixed spoken clinic details; confirm only affected audio changes",
-    "Remove old male and burned-in bands from replacement sections, including blurred background; no double captions over retained reference",
+    "Replace the old male and associated blurred picture without old-person remnants; preserve original caption appearance and avoid duplicate captions on retained reference",
     "Current glyphs, clipping, layout, face mosaic, transitions and end frame",
     "Continuous audio, synchronization, no doubled source sound, unchanged track identity where applicable"
   ],
@@ -120,6 +111,63 @@
     "referenceCaptionMaxLineAdvancePx": 586.48,
     "fontSizeCheckedPx": 80,
     "canvasWidthCheckedPx": 720,
-    "fontMetricCheckIsVisualApproval": false
+    "fontMetricCheckIsVisualApproval": false,
+    "exactCaptionReproductionVerified": false,
+    "originalCaptionLayerAssetsAvailable": false
+  },
+  "unapprovedApproximationFont": {
+    "path": "assets/a08-fonts/Corporate-Logo-Rounded-Bold-ver3.otf",
+    "pathBase": "skill root",
+    "family": "コーポレート・ロゴ（ラウンド）ver3 Bold",
+    "weight": 700,
+    "sha256": "ab5f612ab655cfaf39260578d81b9ab33492d7e76ddec36eac10a9a19057e101",
+    "license": "SIL OFL 1.1",
+    "licensePath": "assets/a08-fonts/Corporate-Logo-Rounded-Bold-ver3-LICENSE.txt",
+    "status": "Archived approximation study only, not an approved production default; do not substitute it automatically for the original reference design.",
+    "compatibilityPath": "assets/a08-fonts/A08CorpRound-full.otf",
+    "compatibilityCondition": "Only if the original OTF cannot load; existing compatibility rebuild retains Unicode outlines and advances.",
+    "fallbackSameOutlines": "assets/a08-fonts/A08CorpRound-full.otf",
+    "originalFontIdentified": false,
+    "applyByDefault": false
+  },
+  "font": {
+    "source": "Original caption layers/settings, or verified separable original caption pixels when text is unchanged",
+    "originalFontIdentified": false,
+    "allowApproximationByDefault": false,
+    "legacyStudy": "#/unapprovedApproximationFont",
+    "missingOriginalAssetPolicy": "Inspect available original editing data once; ask only for the missing original asset needed to retain the design. Store recovered settings/assets for reuse."
+  },
+  "visualContract": {
+    "goal": "Preserve the original reference design; edit only the practitioner footage",
+    "locked": [
+      "font family and glyph shape",
+      "font size",
+      "weight",
+      "fill color",
+      "white outline",
+      "shadow",
+      "position",
+      "line spacing",
+      "line breaks",
+      "caption text",
+      "caption timings",
+      "band geometry and appearance",
+      "reference shot slots and transitions",
+      "audio and non-practitioner picture"
+    ],
+    "mutable": [
+      "male-practitioner footage inside [852,1727)",
+      "blurred background tied to replacement footage",
+      "patient-face mosaic on new footage under current instructions"
+    ],
+    "priority": [
+      "original editable text/decorative layers with original settings",
+      "verified original caption pixels separated from old picture, for unchanged text only"
+    ],
+    "unapprovedApproximationAllowedByDefault": false,
+    "pixelReuseCondition": "Keep original resolution, scale and placement; verify no old practitioner/background pixels remain, including white edges and shadow. Pixel reuse is not editable text or recovered font identification.",
+    "missingAssetPolicy": "Continue footage selection and other independent work; request only the missing source layer/project/font needed for faithful composition. Do not silently substitute a similar font or certify an unverified exact match.",
+    "comparison": "Compare each caption and transition with matching source time and resolution; inspect glyph shape, size, color, edge/shadow and placement separately from replacement picture.",
+    "referenceAuthorReuseInstruction": "The reference author explicitly requested reuse of the original design on 2026-12-02. This does not identify the font or prove technical separation."
   }
 }
