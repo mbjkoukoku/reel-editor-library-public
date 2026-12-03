@@ -1,0 +1,1030 @@
+{
+  "id": "A11",
+  "version": "0.13.3",
+  "basis": "Recovered original nested CapCut timeline; sanitized text/style fields only.",
+  "timingBasis": "Existing observed 30fps cue boundaries retained; source text may rely on wrapping, so displayLines are authoritative.",
+  "originalFontIdentified": true,
+  "sourceCaptionLayersRecovered": true,
+  "cues": [
+    {
+      "cue": "C01",
+      "startFrame": 5,
+      "endFrameExclusive": 40,
+      "displayLines": [
+        "朝起きる"
+      ],
+      "sourceText": "朝起きる",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C02",
+      "startFrame": 70,
+      "endFrameExclusive": 94,
+      "displayLines": [
+        "着替える"
+      ],
+      "sourceText": "着替える",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C03",
+      "startFrame": 125,
+      "endFrameExclusive": 161,
+      "displayLines": [
+        "顔を洗って"
+      ],
+      "sourceText": "顔を洗って",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C04",
+      "startFrame": 180,
+      "endFrameExclusive": 236,
+      "displayLines": [
+        "ちょっと",
+        "買い物に出かける"
+      ],
+      "sourceText": "ちょっと\n買い物に出かける",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C05",
+      "startFrame": 267,
+      "endFrameExclusive": 333,
+      "displayLines": [
+        "前までは何でも",
+        "なかったこと"
+      ],
+      "sourceText": "前までは何でも\nなかったこと",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C06",
+      "startFrame": 358,
+      "endFrameExclusive": 405,
+      "displayLines": [
+        "それなのに",
+        "最近は…"
+      ],
+      "sourceText": "それなのに\n最近は…",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C07",
+      "startFrame": 425,
+      "endFrameExclusive": 491,
+      "displayLines": [
+        "また腰痛く",
+        "ならないかな"
+      ],
+      "sourceText": "また腰痛く\nならないかな",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C08",
+      "startFrame": 509,
+      "endFrameExclusive": 574,
+      "displayLines": [
+        "また",
+        "足痺れないかな"
+      ],
+      "sourceText": "また\n足痺れないかな",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C09",
+      "startFrame": 610,
+      "endFrameExclusive": 632,
+      "displayLines": [
+        "気づけば"
+      ],
+      "sourceText": "気づけば",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C10",
+      "startFrame": 632,
+      "endFrameExclusive": 684,
+      "displayLines": [
+        "体のことばかり",
+        "考えている"
+      ],
+      "sourceText": "体のことばかり\n考えている",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C11",
+      "startFrame": 720,
+      "endFrameExclusive": 818,
+      "displayLines": [
+        "いつからこんなに",
+        "腰を気にするように",
+        "なったんだろう"
+      ],
+      "sourceText": "いつからこんなに\n腰を気にするように\nなったんだろう",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 17.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C12",
+      "startFrame": 856,
+      "endFrameExclusive": 941,
+      "displayLines": [
+        "もしそんな毎日が",
+        "続いているなら"
+      ],
+      "sourceText": "もしそんな毎日が続いているなら",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C13",
+      "startFrame": 960,
+      "endFrameExclusive": 1025,
+      "displayLines": [
+        "一度痛い腰だけ",
+        "じゃなく"
+      ],
+      "sourceText": "一度痛い腰だけ\nじゃなく",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C14",
+      "startFrame": 1030,
+      "endFrameExclusive": 1115,
+      "displayLines": [
+        "体の使い方まで",
+        "見てみるのも",
+        "1つです"
+      ],
+      "sourceText": "体の使い方まで\n見てみるのも\n1つです",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C15",
+      "startFrame": 1139,
+      "endFrameExclusive": 1214,
+      "displayLines": [
+        "体には頑張りすぎ",
+        "ているところと"
+      ],
+      "sourceText": "体には頑張りすぎているところと",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C16",
+      "startFrame": 1214,
+      "endFrameExclusive": 1269,
+      "displayLines": [
+        "うまく使えていない",
+        "ところがあります"
+      ],
+      "sourceText": "うまく使えていない\nところがあります",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 17.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C17",
+      "startFrame": 1305,
+      "endFrameExclusive": 1364,
+      "displayLines": [
+        "だから",
+        "整痛院ふっか では"
+      ],
+      "sourceText": "だから\n整痛院ふっか では",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C18",
+      "startFrame": 1371,
+      "endFrameExclusive": 1424,
+      "displayLines": [
+        "使いすぎて",
+        "いるところは",
+        "緩めて"
+      ],
+      "sourceText": "使いすぎて\nいるところは\n緩めて",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C19",
+      "startFrame": 1433,
+      "endFrameExclusive": 1473,
+      "displayLines": [
+        "使えていない",
+        "ところは"
+      ],
+      "sourceText": "使えていない\nところは",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C20",
+      "startFrame": 1476,
+      "endFrameExclusive": 1525,
+      "displayLines": [
+        "運動で",
+        "動かしていく"
+      ],
+      "sourceText": "運動で\n動かしていく",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C21",
+      "startFrame": 1546,
+      "endFrameExclusive": 1603,
+      "displayLines": [
+        "ただ腰を揉む",
+        "だけではなく"
+      ],
+      "sourceText": "ただ腰を揉む\nだけではなく",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C22",
+      "startFrame": 1607,
+      "endFrameExclusive": 1660,
+      "displayLines": [
+        "体がどう動いて",
+        "いるのかまで"
+      ],
+      "sourceText": "体がどう動いて\nいるのかまで",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C23",
+      "startFrame": 1665,
+      "endFrameExclusive": 1689,
+      "displayLines": [
+        "確認していきます"
+      ],
+      "sourceText": "確認していきます",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C24",
+      "startFrame": 1727,
+      "endFrameExclusive": 1774,
+      "displayLines": [
+        "朝普通に起きる"
+      ],
+      "sourceText": "朝普通に起きる",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C25",
+      "startFrame": 1791,
+      "endFrameExclusive": 1851,
+      "displayLines": [
+        "何も気にせず",
+        "着替える"
+      ],
+      "sourceText": "何も気にせず\n着替える",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C26",
+      "startFrame": 1863,
+      "endFrameExclusive": 1899,
+      "displayLines": [
+        "顔を洗って"
+      ],
+      "sourceText": "顔を洗って",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C27",
+      "startFrame": 1914,
+      "endFrameExclusive": 1972,
+      "displayLines": [
+        "ちょっと",
+        "買い物に出かける"
+      ],
+      "sourceText": "ちょっと\n買い物に出かける",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C28",
+      "startFrame": 1996,
+      "endFrameExclusive": 2066,
+      "displayLines": [
+        "そんな何気ない",
+        "毎日を“もう一度”"
+      ],
+      "sourceText": "そんな何気ない\n毎日を“もう一度”",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C29",
+      "startFrame": 2105,
+      "endFrameExclusive": 2192,
+      "displayLines": [
+        "腰の痛みや",
+        "足の痺れで",
+        "お悩みの方へ"
+      ],
+      "sourceText": "腰の痛みや\n足の痺れで\nお悩みの方へ",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C30",
+      "startFrame": 2201,
+      "endFrameExclusive": 2270,
+      "displayLines": [
+        "整痛院ふっか",
+        "福岡院では"
+      ],
+      "sourceText": "整痛院ふっか\n福岡院では",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C31",
+      "startFrame": 2270,
+      "endFrameExclusive": 2318,
+      "displayLines": [
+        "ご新規の方も",
+        "受け付けています"
+      ],
+      "sourceText": "ご新規の方も\n受け付けています",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C32",
+      "startFrame": 2346,
+      "endFrameExclusive": 2370,
+      "displayLines": [
+        "気になる方は"
+      ],
+      "sourceText": "気になる方は",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    },
+    {
+      "cue": "C33",
+      "startFrame": 2370,
+      "endFrameExclusive": 2432,
+      "displayLines": [
+        "下のボタンから",
+        "詳しく",
+        "ご覧ください"
+      ],
+      "sourceText": "下のボタンから\n詳しく\nご覧ください",
+      "sourceFont": "GenJyuuGothic-Bold.ttf",
+      "sourceFontSize": 18.0,
+      "letterSpacing": 0.0,
+      "sourceLineSpacing": 0.16999999999999998,
+      "fill": "#ff4159",
+      "contentStrokeWidth": 0.0599999986588955,
+      "strokeColor": "#ffffff",
+      "shadowEnabled": false,
+      "sourceFixedWidth": 702.5010108947754,
+      "sourceClip": {
+        "scale": {
+          "x": 1.0,
+          "y": 1.0
+        },
+        "rotation": 0.0,
+        "transform": {
+          "x": 0.0,
+          "y": -0.5794913700475044
+        },
+        "alpha": 1.0
+      }
+    }
+  ]
+}

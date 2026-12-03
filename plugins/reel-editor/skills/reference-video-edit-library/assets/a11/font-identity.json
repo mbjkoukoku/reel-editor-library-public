@@ -1,0 +1,18 @@
+{
+  "family": "Gen Jyuu Gothic Bold",
+  "version": "1.002.20150607",
+  "originalFile": "GenJyuuGothic-Bold.ttf",
+  "originalSha256": "17b20d90579a9a3f0a973af0d4d0cc3c9fdfbbab0e0a67c69b1877b1f08b1ebe",
+  "compatibleFile": "A11OriginalGenJyuu-Bold.ttf",
+  "compatibleSha256": "5a594c567e5e53dda5eb49d7f070b62e7645c9fd8dc5e7b6f66acecbad780851",
+  "changes": "Name table records only; same glyph outlines and layout metrics.",
+  "identicalTables": {
+    "glyf": true,
+    "hmtx": true,
+    "cmap": true,
+    "GSUB": true,
+    "GPOS": true
+  },
+  "license": "SIL Open Font License 1.1",
+  "upstream": "http://jikasei.me/font/genjyuu/"
+}

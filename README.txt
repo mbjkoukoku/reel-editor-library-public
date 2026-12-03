@@ -1,4 +1,9 @@
-整体院リール 動画編集ライブラリ — 0.13.0
+整体院リール 動画編集ライブラリ — 0.13.3
+
+0.13.3：A11の完成承認手順・元フォント・字幕設定を共有化しました。自然な明るさ、必要部分だけのNoLangカーラ音声作成、指定Drive「編集済み」への納品に対応します。各利用者の認証・費用・承認設定を保持します。
+依頼文：plugins/reel-editor/requests/A11-fixed-audio-treatment-swap.txt
+詳細：plugins/reel-editor/skills/reference-video-edit-library/references/a11-approved-workflow.md
+既存利用者は共有元を更新してください。自動同期や他環境の実地検証済みを意味しません。
 
 0.13.0の追加：A11「日常の悩み・施術説明（音声固定）」。元音声・BGMと男性以外の原本部分を保持し、男性施術者部分だけ今回の素材へ差し替えます。説明・検査・手技・運動の実動作を各句の文意へ合わせます。登録書体・音源と短い入口を使い、毎回の新台本・書体探索・選曲は不要です。店舗情報を変える場合は固定音声との矛盾だけ先に確認します。
 依頼文：plugins/reel-editor/requests/A11-fixed-audio-treatment-swap.txt

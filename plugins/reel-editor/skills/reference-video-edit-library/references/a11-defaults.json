@@ -1,6 +1,6 @@
 {
   "id": "A11",
-  "version": "0.13.1",
+  "version": "0.13.3",
   "executionRoute": "fixed_audio_semantic_treatment_swap",
   "readFirst": [
     "a11-defaults.json",
@@ -10,16 +10,17 @@
     "input": "Current male-practitioner footage; LP or verified clinic facts only where current information changes.",
     "default": "Preserve the original reference caption design, text, timings, audio and non-practitioner picture. Replace only male-practitioner footage and its associated blurred fill with actions matching each phrase.",
     "scriptOnly": "If explicitly requested, present a structural screen script and replacement table based on observed captions, not an auditioned verbatim speech transcript; do not edit.",
-    "details": "a11.md",
+    "details": "a11-approved-workflow.md",
     "audioReferenceIfNeeded": "a11-audio-reference.json",
-    "inputs": "Current male-practitioner replacement footage; no new LP or script when the reference content remains unchanged. Use current clinic facts only for explicitly requested factual changes."
+    "inputs": "Current male-practitioner replacement footage; no new LP or script when the reference content remains unchanged. Use current clinic facts only for explicitly requested factual changes.",
+    "historicalReferenceDetails": "a11.md"
   },
   "layout": {
     "baseCanvas": [
       720,
       1280
     ],
-    "settings": "a11-defaults.json#/visualContract; measured observations in a11.json#/observedLayout",
+    "settings": "a11-production-profile.json",
     "policy": "Preserve original caption design and reference layout. Legacy approximate values are study notes, not automatic production settings. Replace only practitioner picture and its associated blur without old-person remnants.",
     "replaceRangeFrames": [
       852,
@@ -48,7 +49,8 @@
       "C21",
       "C22",
       "C23"
-    ]
+    ],
+    "observations": "a11.json#/observedLayout"
   },
   "audio": {
     "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a11-reference-audio.m4a",
@@ -66,7 +68,7 @@
     "decodedPcmMatches": true,
     "sourceDecodedPcmHash": "0955355473194488f8501ae4b8d58cb52abe1f01d58d0d592e3c13b3f4c19d04",
     "extractedDecodedPcmHash": "0955355473194488f8501ae4b8d58cb52abe1f01d58d0d592e3c13b3f4c19d04",
-    "originalSongIdentified": false,
+    "originalSongIdentified": true,
     "useSourceTiming": true,
     "noNewTrackSelection": true,
     "nativeMeasurements": {
@@ -83,7 +85,13 @@
     "newFadeByDefault": false,
     "levelPolicy": "Preserve source gain and existing end behavior; do not copy the A10 -5 dB or fade settings.",
     "referenceReuseAuthorizedForCurrentScope": true,
-    "authorizationScope": "The reference author explicitly instructed reuse of this reference audio/design in the current A11 workflow; do not repeat a rights confirmation for this scope. This does not establish blanket redistribution rights for third-party font files."
+    "authorizationScope": "The reference author explicitly instructed reuse of this reference audio/design in the current A11 workflow; do not repeat a rights confirmation for this scope. This does not establish blanket redistribution rights for third-party font files.",
+    "songIdentification": {
+      "provider": "NoLang",
+      "name": "ながれぼし",
+      "independentSourceBundled": false
+    },
+    "voiceChangePolicy": "For requested clinic/content changes, assistant prepares necessary NoLang Carla phrases under current user authorization; reuse unchanged voice and retain original BGM/SFX."
   },
   "reuse": {
     "fontSearchByDefault": false,
@@ -92,7 +100,8 @@
     "fullASRByDefault": false,
     "paidGenerationByDefault": false,
     "newScriptByDefault": false,
-    "missingAssetPolicy": "Resolve only missing registered assets or required source footage; preserve recorded identity and settings for reuse."
+    "missingAssetPolicy": "Resolve only missing registered assets or required source footage; preserve recorded identity and settings for reuse.",
+    "voicePreparationWhenNeeded": true
   },
   "perProductionChecks": [
     "Original caption layers or verified separated source pixels, not automatic approximate-font redraw",
@@ -104,16 +113,21 @@
     "Continuous audio, synchronization, no doubled source sound, unchanged track identity where applicable"
   ],
   "verification": {
-    "newFootageProductionVerified": false,
-    "originalFontIdentified": false,
+    "newFootageProductionVerified": true,
+    "originalFontIdentified": true,
     "otherUserEndToEndVerified": false,
-    "referenceCaptionGlyphsMissing": [],
-    "referenceCaptionMaxLineAdvancePx": 586.48,
-    "fontSizeCheckedPx": 80,
-    "canvasWidthCheckedPx": 720,
-    "fontMetricCheckIsVisualApproval": false,
     "exactCaptionReproductionVerified": false,
-    "originalCaptionLayerAssetsAvailable": false
+    "originalCaptionLayerAssetsAvailable": true,
+    "completedProductionUserApproved": true,
+    "productionEvidence": "a11-production-profile.json#/validation",
+    "historicalApproximationFontStudy": {
+      "status": "Archived metrics for the unapproved approximation font; not the recovered original font or production settings.",
+      "referenceCaptionGlyphsMissing": [],
+      "referenceCaptionMaxLineAdvancePx": 586.48,
+      "fontSizeCheckedPx": 80,
+      "canvasWidthCheckedPx": 720,
+      "fontMetricCheckIsVisualApproval": false
+    }
   },
   "unapprovedApproximationFont": {
     "path": "assets/a08-fonts/Corporate-Logo-Rounded-Bold-ver3.otf",
@@ -131,11 +145,18 @@
     "applyByDefault": false
   },
   "font": {
-    "source": "Original caption layers/settings, or verified separable original caption pixels when text is unchanged",
-    "originalFontIdentified": false,
+    "source": "Recovered original CapCut font and settings, bundled for reuse",
+    "originalFontIdentified": true,
     "allowApproximationByDefault": false,
     "legacyStudy": "#/unapprovedApproximationFont",
-    "missingOriginalAssetPolicy": "Inspect available original editing data once; ask only for the missing original asset needed to retain the design. Store recovered settings/assets for reuse."
+    "missingOriginalAssetPolicy": "Inspect available original editing data once; ask only for the missing original asset needed to retain the design. Store recovered settings/assets for reuse.",
+    "path": "assets/a11/GenJyuuGothic-Bold.ttf",
+    "family": "Gen Jyuu Gothic Bold",
+    "sha256": "17b20d90579a9a3f0a973af0d4d0cc3c9fdfbbab0e0a67c69b1877b1f08b1ebe",
+    "license": "SIL OFL 1.1",
+    "licensePath": "assets/a11/LICENSE.txt",
+    "sourceSettings": "a11-caption-source-settings.json",
+    "compatiblePath": "assets/a11/A11OriginalGenJyuu-Bold.ttf"
   },
   "visualContract": {
     "goal": "Preserve the original reference design; edit only the practitioner footage",
@@ -169,5 +190,7 @@
     "missingAssetPolicy": "Continue footage selection and other independent work; request only the missing source layer/project/font needed for faithful composition. Do not silently substitute a similar font or certify an unverified exact match.",
     "comparison": "Compare each caption and transition with matching source time and resolution; inspect glyph shape, size, color, edge/shadow and placement separately from replacement picture.",
     "referenceAuthorReuseInstruction": "The reference author explicitly requested reuse of the original design on 2026-12-02. This does not identify the font or prove technical separation."
-  }
+  },
+  "productionDefaults": "a11-production-profile.json",
+  "approvedWorkflow": "a11-approved-workflow.md"
 }

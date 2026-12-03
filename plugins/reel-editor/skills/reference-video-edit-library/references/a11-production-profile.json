@@ -1,0 +1,113 @@
+{
+  "id": "A11",
+  "version": "0.13.3",
+  "status": "One completed production approved 2026-12-03; reusable settings, not a new clinic factual template.",
+  "canvas": [
+    720,
+    1280
+  ],
+  "fps": 30,
+  "durationFrames": 2432,
+  "caption": {
+    "fontAsset": "assets/a11/GenJyuuGothic-Bold.ttf",
+    "fontFamily": "Gen Jyuu Gothic Bold",
+    "compatibleAsset": "assets/a11/A11OriginalGenJyuu-Bold.ttf",
+    "compatibleFamily": "A11 Original GenJyuu",
+    "sourceSettings": "a11-caption-source-settings.json",
+    "fontSizePx": 75,
+    "fontSizeOverridesPx": {
+      "C11": 70.83333333333333,
+      "C16": 70.83333333333333
+    },
+    "fill": "#ff4159",
+    "strokeColor": "#ffffff",
+    "strokeWidthPx": 9,
+    "strokeWidthRatioToFontSize": 0.12,
+    "shadow": false,
+    "letterSpacingPx": 0,
+    "lineHeight": 1.17,
+    "align": "center",
+    "centerX": 360,
+    "centerY": 1010.8744768304,
+    "referenceLines": "a11-script-reference.json#/cues",
+    "nativeTextTop": "centerY - fontSizePx * lineHeight * lineCount / 2",
+    "referenceGlyphAndSizeIdentified": true,
+    "pixelPerfectAcrossRenderers": false
+  },
+  "band": {
+    "x": 0,
+    "y": 861,
+    "width": 720,
+    "height": 298,
+    "fill": "#2a2929",
+    "opacity": 0.8
+  },
+  "replacement": {
+    "rangeFrames": [
+      852,
+      1727
+    ],
+    "cutFrames": [
+      852,
+      960,
+      1115,
+      1279,
+      1433,
+      1727
+    ],
+    "keepCutBoundaries": true,
+    "mainWindowPx": {
+      "x": 0,
+      "y": 216,
+      "width": 720,
+      "height": 860
+    },
+    "framing": "Preserve source aspect and visible action; configure actual visible crop window, then inspect.",
+    "blur": "Use the corresponding replacement source, in sync and with matching brightness."
+  },
+  "brightness": {
+    "defaultIntent": "Naturally bright skin and visible hands while retaining highlight detail",
+    "exampleExposureRange": [
+      0.35,
+      0.45
+    ],
+    "exampleShadows": 0.18,
+    "exampleHighlights": -0.12,
+    "exampleValuesAreNotUniversal": true,
+    "applyTo": "replacement picture and linked blur only, before captions"
+  },
+  "voice": {
+    "assistantPreparesWhenNeeded": true,
+    "preferredService": "NoLang",
+    "preferredVoice": "カーラ",
+    "referenceSpeedPercent": 131,
+    "reuseUnchangedSpeech": true,
+    "generateChangedPhrasesOnlyByDefault": true,
+    "fullRegenerationRequiresCurrentContentNeed": true,
+    "doNotCloneReferenceVoice": true,
+    "accountAuthenticationPerUser": true,
+    "cost": "Prefer reuse, free allowance or existing credits. Obtain current quote and honor the current user's authorization before charge. Never transfer another user's approval, balance or account. No automatic purchase/subscription.",
+    "currentPriceGuaranteed": false
+  },
+  "bgm": {
+    "originalSongIdentified": true,
+    "provider": "NoLang",
+    "name": "ながれぼし",
+    "independentSourceBundled": false,
+    "retainReferenceMixWhenUnchanged": true,
+    "forVoicePatch": "Acquire the same independent registered source through an authorized account/project; measure source offset and gain, retain uninterrupted BGM/SFX, replace old spoken phrase rather than overlaying it.",
+    "noSongReselection": true
+  },
+  "validation": {
+    "completedProductionApproved": true,
+    "allCaptionCount": 33,
+    "originalCaseCaptionPresenceMismatchFrames": 0,
+    "originalCaseReplacementFramesReviewed": 875,
+    "brightnessRevisionSampleFramesReviewed": 15,
+    "brightnessRevisionAudioPacketMatchesPrevious": true,
+    "exportFramesDecoded": 2432,
+    "pixelPerfect": false,
+    "directFullAudioListening": false,
+    "otherUserEndToEndVerified": false
+  }
+}
