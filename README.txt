@@ -1,6 +1,6 @@
-整体院リール 動画編集ライブラリ — 0.13.3
+整体院リール 動画編集ライブラリ — 0.13.4
 
-0.13.3：A11の完成承認手順・元フォント・字幕設定を共有化しました。自然な明るさ、必要部分だけのNoLangカーラ音声作成、指定Drive「編集済み」への納品に対応します。各利用者の認証・費用・承認設定を保持します。
+0.13.4：A11の地名の読み・抑揚確認、字幕比較、再利用資産、納品名とDrive転送の重複防止を改善しました。元フォント・字幕設定を継続利用します。自然な明るさ、必要部分だけのNoLangカーラ音声作成、指定Drive「編集済み」への納品に対応します。各利用者の認証・費用・承認設定を保持します。
 依頼文：plugins/reel-editor/requests/A11-fixed-audio-treatment-swap.txt
 詳細：plugins/reel-editor/skills/reference-video-edit-library/references/a11-approved-workflow.md
 既存利用者は共有元を更新してください。自動同期や他環境の実地検証済みを意味しません。

@@ -1,7 +1,7 @@
 {
   "id": "A11",
-  "version": "0.13.3",
-  "status": "One completed production approved 2026-12-03; reusable settings, not a new clinic factual template.",
+  "version": "0.13.4",
+  "status": "Two productions approved by the same user on 2026-12-03; second accepted with an unresolved intonation concern. Not independent-user end-to-end validation.",
   "canvas": [
     720,
     1280
@@ -87,7 +87,15 @@
     "doNotCloneReferenceVoice": true,
     "accountAuthenticationPerUser": true,
     "cost": "Prefer reuse, free allowance or existing credits. Obtain current quote and honor the current user's authorization before charge. Never transfer another user's approval, balance or account. No automatic purchase/subscription.",
-    "currentPriceGuaranteed": false
+    "currentPriceGuaranteed": false,
+    "pronunciationChecks": {
+      "readingAndIntonationAreSeparate": true,
+      "asrDoesNotVerifyIntonation": true,
+      "previewChangedPhraseWithAdjacentAudio": true,
+      "retryUsesRemainingCurrentAuthorizationOnly": true,
+      "userAcceptanceDoesNotMeanIntonationCorrected": true,
+      "details": "a11-production-checks.md"
+    }
   },
   "bgm": {
     "originalSongIdentified": true,
@@ -108,6 +116,26 @@
     "exportFramesDecoded": 2432,
     "pixelPerfect": false,
     "directFullAudioListening": false,
-    "otherUserEndToEndVerified": false
+    "otherUserEndToEndVerified": false,
+    "additionalProduction": {
+      "sameUser": true,
+      "userApproved": true,
+      "captionCount": 33,
+      "captionPresenceMismatchFrames": 0,
+      "representativeFramesVisuallyReviewed": 59,
+      "exportFramesDecoded": 2432,
+      "audioNumericallyCompared": true,
+      "driveParentSizeAndChecksumReadBack": true,
+      "intonationConcernRaised": true,
+      "intonationCorrectionVerified": false,
+      "existingVersionAccepted": true,
+      "directFullAudioListening": false,
+      "pixelPerfect": false
+    }
+  },
+  "delivery": {
+    "finalFilename": "【パターン番号】店舗名.mp4",
+    "userSpecifiedNameTakesPrecedence": true,
+    "details": "local-delivery.md#納品名とdrive転送"
   }
 }

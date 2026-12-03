@@ -1,19 +1,20 @@
 {
   "id": "A11",
-  "version": "0.13.3",
+  "version": "0.13.4",
   "executionRoute": "fixed_audio_semantic_treatment_swap",
   "readFirst": [
     "a11-defaults.json",
     "a11-script-reference.json"
   ],
   "workflow": {
-    "input": "Current male-practitioner footage; LP or verified clinic facts only where current information changes.",
+    "input": "Current practitioner footage; LP or verified clinic facts only where current information changes.",
     "default": "Preserve the original reference caption design, text, timings, audio and non-practitioner picture. Replace only male-practitioner footage and its associated blurred fill with actions matching each phrase.",
     "scriptOnly": "If explicitly requested, present a structural screen script and replacement table based on observed captions, not an auditioned verbatim speech transcript; do not edit.",
     "details": "a11-approved-workflow.md",
     "audioReferenceIfNeeded": "a11-audio-reference.json",
-    "inputs": "Current male-practitioner replacement footage; no new LP or script when the reference content remains unchanged. Use current clinic facts only for explicitly requested factual changes.",
-    "historicalReferenceDetails": "a11.md"
+    "inputs": "Current practitioner replacement footage; no new LP or script when the reference content remains unchanged. Use current clinic facts only for explicitly requested factual changes.",
+    "historicalReferenceDetails": "a11.md",
+    "productionChecks": "a11-production-checks.md"
   },
   "layout": {
     "baseCanvas": [
@@ -110,7 +111,10 @@
     "Current facts vs fixed spoken clinic details; confirm only affected audio changes",
     "Replace the old male and associated blurred picture without old-person remnants; preserve original caption appearance and avoid duplicate captions on retained reference",
     "Current glyphs, clipping, layout, face mosaic, transitions and end frame",
-    "Continuous audio, synchronization, no doubled source sound, unchanged track identity where applicable"
+    "Continuous audio, synchronization, no doubled source sound, unchanged track identity where applicable",
+    "Verify reading and intonation separately; ASR and numerical audio comparison do not establish natural pronunciation or direct listening",
+    "Record actual caption-band comparison region and visually reviewed frames separately from decoded frame count",
+    "Use final delivery naming and read-back checks; inspect destination after a timeout before retrying"
   ],
   "verification": {
     "newFootageProductionVerified": true,
