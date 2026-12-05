@@ -1,5 +1,7 @@
+フォルダ版を開いている場合は、その中の .agents/skills/reference-video-edit-library/SKILL.md を読み、ローカルの設定から始めてください。GitHub登録や同じスキルの追加導入は不要です。必要な編集・音声プラグインが未接続なら、名称・用途・本人が必要な操作を案内してください。
+
 動画編集ライブラリのA11「日常の悩み・施術説明（音声固定）」で、完成動画まで編集してください。
-案内版：0.13.4。未導入なら、この依頼内で共有元から準備してください。導入済みの個人用承認設定は保持してください。
+案内版：0.14.0。未導入なら、この依頼内で共有元から準備してください。導入済みの個人用承認設定は保持してください。
 共有元：https://github.com/mbjkoukoku/reel-editor-library-public
 見本：https://seitai-reel-library.ryo60129109.chatgpt.site/?pattern=A11
 

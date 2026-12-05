@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "libraryVersion": "0.14.0",
+  "purpose": "Public registered reference audio mixes for local reuse; no generation or authentication.",
+  "assets": [
+    {
+      "id": "a10-reference-audio",
+      "pattern": "A10",
+      "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a10-reference-audio.m4a",
+      "filename": "a10-reference-audio.m4a",
+      "sha256": "ccdf81cd4ca4d27a67e9825eaa7b1d186e0214375233135a629de9980ce5d1db",
+      "bytes": 1791537,
+      "role": "reference_audio_mix",
+      "sourceSpecification": "a10-defaults.json#/audio",
+      "specificationVersion": "0.12.1",
+      "independentMusic": false,
+      "conditions": "Use for the selected A10 workflow under current instructions. Complete source mix, not isolated BGM or a verified speech-free track. Apply A10's current production gain/timing separately. Do not infer third-party redistribution rights or apply to unrelated patterns."
+    },
+    {
+      "id": "a11-reference-audio",
+      "pattern": "A11",
+      "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a11-reference-audio.m4a",
+      "filename": "a11-reference-audio.m4a",
+      "sha256": "9d7f72941cd044f7a8dc49f87bb3d385c53552d2b53d0920172cf66b1a0720b4",
+      "bytes": 1802243,
+      "role": "reference_audio_mix",
+      "sourceSpecification": "a11-defaults.json#/audio",
+      "specificationVersion": "0.13.4",
+      "independentMusic": false,
+      "conditions": "Complete original voice/BGM/SFX mix. Preserve unchanged A11 source audio continuously and prevent duplicate playback. Changed clinic speech uses the A11 approved workflow; this file is not the independent NoLang music asset and does not supply separated voice. Reference author reuse instruction is recorded for A11; no blanket redistribution grant for independent third-party tracks."
+    }
+  ],
+  "otherPatterns": "No fixed public audio download is registered here for A01-A09. Follow the selected pattern and current supplied/licensed sources; never substitute A10/A11 audio merely because it is cached.",
+  "cachePolicy": "Fetch only the explicitly selected pattern; verify size and SHA256 before atomic placement; reuse valid existing files without network. Never store credentials in this package."
+}
