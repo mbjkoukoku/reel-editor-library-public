@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": "0.14.0",
+  "libraryVersion": "0.14.1",
   "purpose": "Public registered reference audio mixes for local reuse; no generation or authentication.",
   "assets": [
     {
