@@ -7,7 +7,7 @@ description: 素材動画と必要に応じた店舗LPを使い、A01〜A11の�
 
 利用者の入口はこのスキル一つ。CodexがChatCutの連携ツールで編集し、ChatCut内蔵Agentへ作業指示を送り直さない。今回のユーザー指示を優先する。
 
-フォルダ版では[フォルダから始める手順](references/portable-folder.md)を優先し、読めるローカルのスキル・資料をそのまま使う。GitHub登録や同名プラグインの追加導入を要求しない。BGM・音声は[連携手順](references/audio-connections.md)、使うプラグインが不足する場合は[導入案内](references/plugin-onboarding.md)を読み、利用可能な接続を確認して必要なものだけ本人へ提示する。
+フォルダ版では[フォルダから始める手順](references/portable-folder.md)を優先し、読めるローカルのスキル・資料をそのまま使う。GitHub登録や同名プラグインの追加導入を要求しない。BGM・音声は[連携手順](references/audio-connections.md)、初回・未導入・未接続では[導入案内](references/plugin-onboarding.md)を読み、本人のインストール許可・ログインと、Codexの接続検証・編集・MP4保存を分けて案内する。使える接続を確認して必要なものだけ提示し、Hostedプラグインの重複導入を要求しない。
 
 依頼文末尾の「LPリンク」「素材動画」は入力欄。角括弧内の案内文をURLや提出済み素材として扱わない。「なし」「台本確認後に送ります」や空欄は、各パターンの入力要件と今回の指示に沿って扱う。素材欄が埋まっていても「まず台本だけ」の指定を飛ばさない。
 
