@@ -27,6 +27,13 @@ _ALLOWED = {
         "sha256": "9d7f72941cd044f7a8dc49f87bb3d385c53552d2b53d0920172cf66b1a0720b4",
         "bytes": 1802243,
     },
+    "A12": {
+        "id": "a12-reference-audio",
+        "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a12-reference-audio.m4a",
+        "filename": "a12-reference-audio.m4a",
+        "sha256": "015b54e1a18c2fb1d1940c1477d9fe7d810806c52ea3aa6c022032bf92032640",
+        "bytes": 562538,
+    },
 }
 
 
@@ -87,6 +94,14 @@ def acquire(pattern, cache_dir, offline=False):
                 "message": "No fixed public audio is registered for this pattern; follow its audio instructions.",
                 "networkUsed": False, "newGeneration": False}
     destination = cache_dir / asset["filename"]
+    if pattern == "A12":
+        bundled = Path(__file__).resolve().parents[1] / "assets" / "audio" / "a12-reference-audio.m4a"
+        if not bundled.is_symlink() and bundled.is_file() and digest(bundled) == (asset["bytes"], asset["sha256"]):
+            return {"status": "bundled", "pattern": pattern, "assetId": asset["id"],
+                    "path": str(bundled.resolve()), "url": asset["url"],
+                    "sha256": asset["sha256"], "bytes": asset["bytes"],
+                    "role": asset["role"], "independentMusic": False,
+                    "networkUsed": False, "newGeneration": False}
     if destination.is_symlink():
         raise ValueError("Refusing to replace a symlink in the audio cache")
     if destination.is_file() and digest(destination) == (asset["bytes"], asset["sha256"]):
@@ -143,9 +158,9 @@ def acquire(pattern, cache_dir, offline=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--pattern", required=True, choices=["A%02d" % n for n in range(1, 12)])
+    parser.add_argument("--pattern", required=True, choices=["A%02d" % n for n in range(1, 13)])
     parser.add_argument("--cache-dir", type=Path, default=Path.cwd() / "media-cache" / "audio")
-    parser.add_argument("--offline", action="store_true", help="Use an already verified cache only")
+    parser.add_argument("--offline", action="store_true", help="Use only verified bundled or cached audio")
     args = parser.parse_args()
     try:
         result = acquire(args.pattern, args.cache_dir.expanduser().resolve(), args.offline)

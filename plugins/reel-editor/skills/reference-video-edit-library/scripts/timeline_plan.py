@@ -153,6 +153,8 @@ def fit_animations(cue, fps, warnings):
 def build_plan(request, spec=None):
     pattern = pattern_id(request.get("pattern", spec.get("id", "A01") if spec is not None else "A01"))
     spec = load_spec(pattern) if spec is None else spec
+    require(spec.get("executionRoute") != "paradox_hook_treatment_story" and pattern != "A12",
+            "A12 requires independent mixed-writing story captions and grounded clinic audio; follow references/a12.md")
     require(spec.get("executionRoute") != "fixed_audio_semantic_treatment_swap" and pattern != "A11",
             "A11 requires unchanged audio and semantic footage replacement; follow references/a11.md")
     require(spec.get("executionRoute") != "silent_treatment_story" and pattern != "A10",

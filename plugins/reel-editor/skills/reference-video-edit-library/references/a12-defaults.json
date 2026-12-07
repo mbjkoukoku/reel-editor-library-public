@@ -1,0 +1,149 @@
+{
+  "id": "A12",
+  "version": "0.15.0",
+  "name": "逆説フック・施術訴求（白明朝・縦書き）",
+  "executionRoute": "paradox_hook_treatment_story",
+  "readFirst": [
+    "a12-defaults.json",
+    "a12-script-reference.json"
+  ],
+  "details": "a12.md",
+  "analysis": "a12.json",
+  "workflow": {
+    "default": "LPまたは確認済み店舗情報から、原見本の話順を保つ画面テロップ台本・音声変更箇所・必要素材の表を提示。確認後、今回の素材で再構成する。",
+    "scriptOnly": "「まず台本だけ」では映像編集・音声生成を開始せず、次に必要な素材を案内する。",
+    "alreadyReady": "今回の承認済み台本・必要素材と編集指示がそろえば再承認は不要。登録だけならLP不要。",
+    "inputs": [
+      "今回のLPまたは確認済み院情報",
+      "台本確認後の施術・検査・相談・本人案内素材",
+      "必要な場合の症状説明素材と今回の実際の口コミ",
+      "音声を変える場合の支給音声または明示した音声作成依頼"
+    ],
+    "storyOrder": [
+      "逆説的な呼びかけ",
+      "院の考え方・施術",
+      "白黒から暗転する縦書きの転換",
+      "症状の3場面",
+      "不安を表す縦書きの問いかけ",
+      "口コミカードの順次出現",
+      "健康方針の縦書き",
+      "下向きの予約案内"
+    ],
+    "confirmedFactsOnly": [
+      "院名",
+      "地域",
+      "アクセス",
+      "価格",
+      "所要時間",
+      "症状・施術内容",
+      "口コミ",
+      "予約先"
+    ]
+  },
+  "picture": {
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "orientation": "portrait"
+    },
+    "referenceDurationSec": 35.175,
+    "referenceTiming": "Source presentation timestamps; nominal 30 fps, not every frame exactly 1/30 second. Use observed timestamps as references, then map to the project timebase.",
+    "materialSelection": "Numbered files use natural numeric order as a hint; verify actual meaning/action. Select visible practitioner, hands and completed treatment actions. Do not use empty-room shots to fill important treatment statements.",
+    "referenceLimit": "Reference movie is flattened with burned-in captions, clinic facts and people. Reconstruct on current clean footage; do not claim the reference is an editable text project.",
+    "durationPolicy": "Keep reference order and rhythm; fit current verified narration/action instead of forcing exactly 35.175 seconds.",
+    "faceMosaic": "Use shared face-mosaic workflow for current patients. Preserve practitioner/hands when possible.",
+    "referenceSourceFrameCount": 1052,
+    "sourceShotCount": 14
+  },
+  "caption": {
+    "basis": "Observed raster design; original font identity and editable source settings are not recovered.",
+    "fontIdentity": "unidentified",
+    "reconstructionCandidate": {
+      "family": "Noto Serif JP",
+      "style": "Black",
+      "weight": 900,
+      "path": "../assets/a08-fonts/NotoSerifJP-Black.otf",
+      "license": "../assets/a08-fonts/NotoSerifJP-Black-LICENSE.txt",
+      "status": "candidate_only_not_source_identification_or_user_approved_match"
+    },
+    "layout": "Persistent upper-left dark translucent clinic band; large white heavy serif horizontal captions with black shadow; selected vertical statements in separate columns.",
+    "measurementPolicy": "Use a12.json observed pixel bounds as comparison targets, not as the original editor font-size/shadow settings. Compare glyphs and spacing after rendering.",
+    "linePolicy": "Preserve cue-specific reference line/column structure when wording allows. Keep semantic breaks and readable spacing. A08 8-character/two-line restriction does not apply.",
+    "editability": "New productions keep text, bands, review cards and video on separately editable layers. Text-only changes preserve footage/timing unless a voice/content mismatch requires coordinated revision.",
+    "animation": "Reuse scene-specific movement: monochrome/dark fade, brief black-card transition, staged review-card arrivals and final pointing/CTA. Do not apply one generic animation to every caption.",
+    "persistentOverlays": {
+      "header": {
+        "text": "春日市　エクティブ整体院\nハローデイ春日店１Ｆ",
+        "placement": "top-left",
+        "observed_background_box_xyxy": [
+          26,
+          82,
+          765,
+          254
+        ],
+        "estimated_background": "black at about 60–70% opacity (reconstructed starting point)",
+        "foreground": "white heavy Mincho/serif with small dark offset shadow",
+        "approx_font_size_px": 60,
+        "start_seconds": 0,
+        "end_seconds": 35.175,
+        "variables": [
+          "地域",
+          "院名",
+          "アクセス/建物階"
+        ]
+      },
+      "footer": {
+        "text": "※効果には個人差があり全ての人に共通するものではありません",
+        "placement": "bottom centered, baseline near1815px, white small sans-serif with small dark shadow",
+        "approx_font_size_px": 28,
+        "approx_center": [
+          540,
+          1808
+        ],
+        "start_seconds": 0,
+        "end_seconds": 35.175
+      }
+    },
+    "footerPolicy": "Keep the reference bottom caution on its own readable layer where relevant to the current reviewed script; this wording does not substantiate an otherwise unsupported outcome claim.",
+    "primaryCueGroups": 18
+  },
+  "audio": {
+    "assetId": "a12-reference-audio",
+    "role": "reference_audio_mix",
+    "bundledPath": "../assets/audio/a12-reference-audio.m4a",
+    "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a12-reference-audio.m4a",
+    "sha256": "015b54e1a18c2fb1d1940c1477d9fe7d810806c52ea3aa6c022032bf92032640",
+    "bytes": 562538,
+    "independentMusic": false,
+    "source": "AAC audio stream retained without re-encoding",
+    "default": "Reuse only when the current script matches the source narration and current usage is permitted. Preserve one continuous mix and prevent duplicate source audio.",
+    "changedScript": "Use current supplied voice or requested new voice with suitable independent music. Do not leave old clinic/price speech or place new narration over old voice. Check original separate tracks first; do not assume this mix supplies separate BGM.",
+    "unverified": [
+      "original BGM title",
+      "independent BGM/voice stems",
+      "third-party licensing",
+      "direct audition"
+    ],
+    "newGeneration": "No automatic paid voice/music/video/stem generation. Check current route, price and permission scope when needed."
+  },
+  "perProductionChecks": [
+    "Compare all captions, line/column order, font appearance, shadows and spacing with reference",
+    "Check persistent clinic band and all current clinic facts",
+    "Verify actual actions match each statement and are not cut mid-action",
+    "Use only current substantiated and permitted review content",
+    "Check staged card appearance, monochrome/dark transition and final CTA",
+    "Verify face mosaic during motion, profile, reflection and transitions",
+    "Align current speech and captions; prevent old information and duplicate audio",
+    "Check final video and audio tail, then export local MP4",
+    "Report analysis, editable-layer construction, rendered frames, audition and completed MP4 separately"
+  ],
+  "verification": {
+    "referenceAnalysis": true,
+    "originalFontIdentified": false,
+    "originalEditableProjectRecovered": false,
+    "directAudioAudition": false,
+    "newMaterialChatCutComposition": false,
+    "newMaterialMp4": false,
+    "otherUserEndToEnd": false
+  }
+}

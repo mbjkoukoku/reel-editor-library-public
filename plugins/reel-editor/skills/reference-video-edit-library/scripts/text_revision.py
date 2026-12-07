@@ -14,6 +14,10 @@ from timeline_plan import caption_line_limit
 
 
 def prepare(plan, cue_key, text, font_path, font_number=0):
+    if (plan.get("executionRoute") == "paradox_hook_treatment_story"
+            or plan.get("pattern", plan.get("id")) == "A12"):
+        raise ValueError("A12 text revision must preserve vertical/horizontal layers and audio consistency; "
+                         "follow references/a12.md")
     if (plan.get("executionRoute") == "fixed_audio_semantic_treatment_swap"
             or plan.get("pattern", plan.get("id")) == "A11"):
         raise ValueError("A11 text revision must preserve fixed audio and semantic footage; "

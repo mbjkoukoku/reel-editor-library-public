@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "template_id": "A12",
+  "time_domain": "source_presentation_timestamp_seconds",
+  "frame_timing_note": "Original variable PTS; most frames are 1/30s apart, with an offset after the black bridge. Export timeline conversion must use source time, not index divided by guessed fps.",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "cues": [
+    {
+      "id": "A12-C01",
+      "start_seconds": 0,
+      "end_seconds": 1.966667,
+      "text": "炎上覚悟 で\n言いますが…",
+      "style": "horizontal_hook",
+      "approx_font_size_px": 90,
+      "emphasis": {
+        "text": "炎上覚悟",
+        "approx_font_size_px": 120
+      },
+      "observed_white_glyph_box_xyxy": [
+        270,
+        829,
+        827,
+        1050
+      ],
+      "observed_line_bands_y": [
+        [
+          829,
+          944
+        ],
+        [
+          971,
+          1050
+        ]
+      ]
+    },
+    {
+      "id": "A12-C02",
+      "start_seconds": 1.966667,
+      "end_seconds": 4.1,
+      "text": "1回10000円と\n高額なのに",
+      "style": "horizontal_2line",
+      "approx_font_size_px": 90,
+      "observed_white_glyph_box_xyxy": [
+        275,
+        873,
+        799,
+        1048
+      ],
+      "observed_line_bands_y": [
+        [
+          873,
+          947
+        ],
+        [
+          969,
+          1048
+        ]
+      ]
+    },
+    {
+      "id": "A12-C03",
+      "start_seconds": 4.1,
+      "end_seconds": 6.133333,
+      "text": "気持ち良くて\n眠ってしまうような",
+      "style": "horizontal_2line",
+      "approx_font_size_px": 90,
+      "observed_white_glyph_box_xyxy": [
+        186,
+        875,
+        892,
+        1044
+      ]
+    },
+    {
+      "id": "A12-C04",
+      "start_seconds": 6.133333,
+      "end_seconds": 8.0,
+      "text": "極上の施術は\nしない！",
+      "style": "horizontal_delayed_emphasis",
+      "approx_font_size_px": 100,
+      "animation": [
+        {
+          "time_seconds": 6.1333333333,
+          "visible_text": "極上の施術は"
+        },
+        {
+          "time_seconds": 7.3333333333,
+          "add_text": "しない！",
+          "approx_font_size_px": 110,
+          "placement": "existing first line stays; new lower line"
+        }
+      ]
+    },
+    {
+      "id": "A12-C05",
+      "start_seconds": 8.0,
+      "end_seconds": 9.4,
+      "text": "時間もかけない",
+      "style": "horizontal_1line",
+      "approx_font_size_px": 100
+    },
+    {
+      "id": "A12-C06",
+      "start_seconds": 9.4,
+      "end_seconds": 12.0,
+      "text": "長くても\n30分程です",
+      "style": "horizontal_2line",
+      "approx_font_size_px": 100
+    },
+    {
+      "id": "A12-C07",
+      "start_seconds": 12.0,
+      "end_seconds": 14.566667,
+      "text": "気持ちよくなって\nリラックスしたい方には",
+      "style": "horizontal_2line_compact",
+      "approx_font_size_px": 76,
+      "observed_white_glyph_box_xyxy": [
+        174,
+        886,
+        920,
+        1034
+      ],
+      "observed_line_bands_y": [
+        [
+          886,
+          951
+        ],
+        [
+          969,
+          1034
+        ]
+      ]
+    },
+    {
+      "id": "A12-C08",
+      "start_seconds": 14.566667,
+      "end_seconds": 16.866667,
+      "text": "本当に向いてない整体院",
+      "style": "vertical_center",
+      "approx_font_size_px": 84,
+      "approx_column_center_x": 540,
+      "background": "instant grayscale at cue entry, picture fades darker until black at next cue"
+    },
+    {
+      "id": "A12-C09",
+      "start_seconds": 16.866667,
+      "end_seconds": 17.441667,
+      "text": "ただ",
+      "style": "vertical_center_large",
+      "approx_font_size_px": 152,
+      "background": "black, persistent header text and footer retained"
+    },
+    {
+      "id": "A12-C10",
+      "start_seconds": 17.441667,
+      "end_seconds": 18.875,
+      "text": "椎間板ヘルニア",
+      "style": "horizontal_1line",
+      "approx_font_size_px": 100
+    },
+    {
+      "id": "A12-C11",
+      "start_seconds": 18.875,
+      "end_seconds": 21.008333,
+      "text": "脊柱管狭窄症",
+      "style": "horizontal_1line",
+      "approx_font_size_px": 100
+    },
+    {
+      "id": "A12-C12",
+      "start_seconds": 21.008333,
+      "end_seconds": 22.575,
+      "text": "慢性腰痛で",
+      "style": "horizontal_1line",
+      "approx_font_size_px": 100
+    },
+    {
+      "id": "A12-C13",
+      "start_seconds": 22.575,
+      "end_seconds": 24.941667,
+      "text": "「もう良くならないん\nじゃないか？」",
+      "style": "vertical_right_2columns",
+      "approx_font_size_px": 84,
+      "read_order": "right column then left column",
+      "picture_cut_follows_seconds": 22.6083333333
+    },
+    {
+      "id": "A12-C14",
+      "start_seconds": 24.941667,
+      "end_seconds": 26.308333,
+      "text": "そう諦めてる",
+      "style": "horizontal_1line",
+      "approx_font_size_px": 100
+    },
+    {
+      "id": "A12-C15",
+      "start_seconds": 26.308333,
+      "end_seconds": 28.608333,
+      "text": "腰痛の方に\n向いてると評判です",
+      "style": "horizontal_2line",
+      "approx_font_size_px": 90,
+      "reviews": "six staged review screenshots around center caption; use verified new-clinic reviews in remakes"
+    },
+    {
+      "id": "A12-C16",
+      "start_seconds": 28.608333,
+      "end_seconds": 29.675,
+      "text": "そんな",
+      "style": "horizontal_1line_large",
+      "approx_font_size_px": 110
+    },
+    {
+      "id": "A12-C17",
+      "start_seconds": 29.675,
+      "end_seconds": 31.641667,
+      "text": "「長期的な健康を追求する」",
+      "style": "vertical_center",
+      "approx_font_size_px": 84,
+      "observed_white_glyph_box_xyxy": [
+        502,
+        473,
+        578,
+        1447
+      ],
+      "observed_vertical_character_pitch_px": 84
+    },
+    {
+      "id": "A12-C18",
+      "start_seconds": 31.641667,
+      "end_seconds": 35.175,
+      "text": "整体院に興味がある方は\n下記のリンクからチェック",
+      "style": "horizontal_cta_compact",
+      "approx_font_size_px": 60,
+      "placement": "center/chest below hands, keep fingertip/face clear"
+    }
+  ],
+  "font_size_note": "Sizes are reconstructed starting values estimated from visible glyph heights, not recovered project font settings. Visible glyph boxes are thresholded white ink; they exclude black shadow. Compare rendered output before approving.",
+  "id": "A12",
+  "version": "0.15.0",
+  "kind": "observed_on_screen_reference_not_a_verified_speech_transcript",
+  "reference": {
+    "fileName": "copy_1196973D-2A94-439E-AA82-E1B60E48DF1D.mov",
+    "sha256": "a589ae86a94181fa45b4cd310e2ea859a9166bc55d9c3e2a00fa57fa080bf744",
+    "durationSec": 35.175,
+    "frameCount": 1052,
+    "nominalFps": 30,
+    "frameConvention": "Source PTS seconds, variable timing; end exclusive"
+  },
+  "notes": [
+    "18 primary screen cue groups; C04 adds the second line at 7.333333 seconds. Treat insertion events separately.",
+    "On-screen original price, clinic facts, symptoms and testimonials are evidence of the reference, not facts to adopt for a different clinic.",
+    "Approximate font sizes are reconstruction starting points. Pixel boxes are observed white-ink bounds, not recovered editor settings.",
+    "Text at 22.575 seconds changes one source frame before the visual cut at 22.608333."
+  ]
+}

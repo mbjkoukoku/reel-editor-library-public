@@ -1,0 +1,83 @@
+{
+  "id": "A12",
+  "version": "0.15.0",
+  "kind": "review_card_geometry_and_appearance_only",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "timeDomain": "source PTS seconds",
+  "notes": [
+    "Six original white review cards appear in four stages. Content is not a reusable testimonial for another clinic.",
+    "Use current verified and permitted review content; preserve geometry/arrival order where it remains readable.",
+    "Do not imply the source review text is verified or applicable to the current clinic."
+  ],
+  "cards": [
+    {
+      "index": 1,
+      "time": 26.275,
+      "box_xyxy": [
+        38,
+        513,
+        465,
+        792
+      ],
+      "white_ratio": 0.8186
+    },
+    {
+      "index": 2,
+      "time": 26.275,
+      "box_xyxy": [
+        23,
+        1108,
+        621,
+        1466
+      ],
+      "white_ratio": 0.8282
+    },
+    {
+      "index": 3,
+      "time": 26.575,
+      "box_xyxy": [
+        585,
+        631,
+        1033,
+        839
+      ],
+      "white_ratio": 0.8575
+    },
+    {
+      "index": 4,
+      "time": 26.608333333333334,
+      "box_xyxy": [
+        525,
+        1501,
+        1062,
+        1689
+      ],
+      "white_ratio": 0.8554
+    },
+    {
+      "index": 5,
+      "time": 26.908333333333335,
+      "box_xyxy": [
+        660,
+        294,
+        1050,
+        496
+      ],
+      "white_ratio": 0.86
+    },
+    {
+      "index": 6,
+      "time": 26.908333333333335,
+      "box_xyxy": [
+        29,
+        1533,
+        449,
+        1710
+      ],
+      "white_ratio": 0.8623
+    }
+  ]
+}

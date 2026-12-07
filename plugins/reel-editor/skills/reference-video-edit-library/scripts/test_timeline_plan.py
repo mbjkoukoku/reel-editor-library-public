@@ -55,6 +55,11 @@ def alternate_request():
 
 
 class PlanTests(unittest.TestCase):
+    def test_a12_does_not_retime_mixed_writing_as_horizontal_speech(self):
+        for spec in ({"id": "A12"}, {"id": "A99", "executionRoute": "paradox_hook_treatment_story"}):
+            with self.subTest(spec=spec), self.assertRaisesRegex(ValueError, "references/a12.md"):
+                timeline_plan.build_plan({"pattern": spec["id"], "mode": "verbatim_speech"}, spec)
+
     def test_a11_fixed_audio_cannot_enter_retiming_planner(self):
         for spec in ({"id": "A11"}, {"id": "A99", "executionRoute": "fixed_audio_semantic_treatment_swap"}):
             with self.subTest(spec=spec), self.assertRaisesRegex(ValueError, "references/a11.md"):
