@@ -1,6 +1,6 @@
 {
   "id": "A12",
-  "version": "0.15.0",
+  "version": "0.15.1",
   "name": "逆説フック・施術訴求（白明朝・縦書き）",
   "executionRoute": "paradox_hook_treatment_story",
   "readFirst": [
@@ -10,11 +10,11 @@
   "details": "a12.md",
   "analysis": "a12.json",
   "workflow": {
-    "default": "LPまたは確認済み店舗情報から、原見本の話順を保つ画面テロップ台本・音声変更箇所・必要素材の表を提示。確認後、今回の素材で再構成する。",
-    "scriptOnly": "「まず台本だけ」では映像編集・音声生成を開始せず、次に必要な素材を案内する。",
-    "alreadyReady": "今回の承認済み台本・必要素材と編集指示がそろえば再承認は不要。登録だけならLP不要。",
+    "default": "変更指示がなければ原見本の文章・言い回し・改行・表示順、見た目と元音声を維持する。台本段階は原文をそのまま出し、指定変更だけ差し替え表へ記録。LPを受け取っただけで新作・要約・訴求変更しない。",
+    "scriptOnly": "「まず台本だけ」は原見本の画面原文と必要素材の表まで。指定変更だけ原文→変更後を示し、編集・音声生成を始めない。",
+    "alreadyReady": "必要素材と承認済み内容・編集指示がそろえば再承認不要。「まず台本だけ」の明示指定は優先。登録だけならLP不要。",
     "inputs": [
-      "今回のLPまたは確認済み院情報",
+      "LPまたは確認済み院情報は任意の照合資料。LP受領だけを文章変更の指示と扱わない。",
       "台本確認後の施術・検査・相談・本人案内素材",
       "必要な場合の症状説明素材と今回の実際の口コミ",
       "音声を変える場合の支給音声または明示した音声作成依頼"
@@ -38,7 +38,9 @@
       "症状・施術内容",
       "口コミ",
       "予約先"
-    ]
+    ],
+    "factMismatch": "院名・地域・アクセス・金額・所要時間・症状・施術内容・口コミ・予約先など、今回の情報との不一致があれば該当箇所だけ確認する。自動差し替えも、旧院の事実を新店舗の事実として確定することもしない。",
+    "changePolicy": "明示された箇所だけを変更し、他の文章・見た目・音声を保つ。"
   },
   "picture": {
     "canvas": {
@@ -50,7 +52,7 @@
     "referenceTiming": "Source presentation timestamps; nominal 30 fps, not every frame exactly 1/30 second. Use observed timestamps as references, then map to the project timebase.",
     "materialSelection": "Numbered files use natural numeric order as a hint; verify actual meaning/action. Select visible practitioner, hands and completed treatment actions. Do not use empty-room shots to fill important treatment statements.",
     "referenceLimit": "Reference movie is flattened with burned-in captions, clinic facts and people. Reconstruct on current clean footage; do not claim the reference is an editable text project.",
-    "durationPolicy": "Keep reference order and rhythm; fit current verified narration/action instead of forcing exactly 35.175 seconds.",
+    "durationPolicy": "Default to the reference source timing, order and rhythm with the original audio. Adjust only the necessary affected section when requested changes or actual replacement action require it; do not freely restructure the whole video.",
     "faceMosaic": "Use shared face-mosaic workflow for current patients. Preserve practitioner/hands when possible.",
     "referenceSourceFrameCount": 1052,
     "sourceShotCount": 14
@@ -68,7 +70,7 @@
     },
     "layout": "Persistent upper-left dark translucent clinic band; large white heavy serif horizontal captions with black shadow; selected vertical statements in separate columns.",
     "measurementPolicy": "Use a12.json observed pixel bounds as comparison targets, not as the original editor font-size/shadow settings. Compare glyphs and spacing after rendering.",
-    "linePolicy": "Preserve cue-specific reference line/column structure when wording allows. Keep semantic breaks and readable spacing. A08 8-character/two-line restriction does not apply.",
+    "linePolicy": "Preserve exact reference text, line breaks, vertical columns and display order unless the user requests a change. Do not summarize or rewrite from an LP. Keep unchanged cues unchanged. A08 8-character/two-line restriction does not apply.",
     "editability": "New productions keep text, bands, review cards and video on separately editable layers. Text-only changes preserve footage/timing unless a voice/content mismatch requires coordinated revision.",
     "animation": "Reuse scene-specific movement: monochrome/dark fade, brief black-card transition, staged review-card arrivals and final pointing/CTA. Do not apply one generic animation to every caption.",
     "persistentOverlays": {
@@ -104,8 +106,9 @@
         "end_seconds": 35.175
       }
     },
-    "footerPolicy": "Keep the reference bottom caution on its own readable layer where relevant to the current reviewed script; this wording does not substantiate an otherwise unsupported outcome claim.",
-    "primaryCueGroups": 18
+    "footerPolicy": "Preserve the reference bottom caution text and placement unless instructed otherwise; verify it remains readable. This caution does not substantiate unsupported claims.",
+    "primaryCueGroups": 18,
+    "visualPolicy": "Preserve the reference glyph appearance, size, color, weight, shadow, position, line spacing, vertical/horizontal writing and motion. An unidentified source font or candidate-font difference does not authorize a redesign."
   },
   "audio": {
     "assetId": "a12-reference-audio",
@@ -116,8 +119,8 @@
     "bytes": 562538,
     "independentMusic": false,
     "source": "AAC audio stream retained without re-encoding",
-    "default": "Reuse only when the current script matches the source narration and current usage is permitted. Preserve one continuous mix and prevent duplicate source audio.",
-    "changedScript": "Use current supplied voice or requested new voice with suitable independent music. Do not leave old clinic/price speech or place new narration over old voice. Check original separate tracks first; do not assume this mix supplies separate BGM.",
+    "default": "When retaining the original wording and current use is permitted, use the registered source mix by default. Preserve its voice, music, existing effects, timing and one continuous playback. Do not regenerate without a requested change.",
+    "changedScript": "Only when instructed to change wording, check matching voice changes. Use current supplied voice or requested new voice with suitable independent music when required. Do not leave conflicting old-clinic/price speech or layer new voice over old voice. Check original separate tracks first; the mix is not isolated BGM.",
     "unverified": [
       "original BGM title",
       "independent BGM/voice stems",
@@ -127,6 +130,7 @@
     "newGeneration": "No automatic paid voice/music/video/stem generation. Check current route, price and permission scope when needed."
   },
   "perProductionChecks": [
+    "Compare final text/line breaks/order and visual style against source; document only explicitly requested changes and any specifically confirmed factual mismatch",
     "Compare all captions, line/column order, font appearance, shadows and spacing with reference",
     "Check persistent clinic band and all current clinic facts",
     "Verify actual actions match each statement and are not cut mid-action",

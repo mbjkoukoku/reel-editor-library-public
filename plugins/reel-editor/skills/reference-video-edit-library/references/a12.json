@@ -238,7 +238,7 @@
   "remake_rules": [
     "Preserve inverse hook→not relaxation→short duration→dark denial→ただ→symptom insertions→uncertainty→testimonial collage→philosophy→downward CTA.",
     "Text and narration express the advertisement; do not auto-caption incidental treatment conversation.",
-    "First provide on-screen script and replacement map from LP/confirmed information. Keep original cue split/design, verify price, session length, conditions served, claims, address and CTA rather than copying clinic-specific facts.",
+    "Follow a12-defaults.json version 0.15.1 or later: preserve original text, wording, line breaks, order, visual design and source audio unless a change is explicitly requested. At script-only stage present the original on-screen text unchanged and list only requested replacements. Receiving an LP is for comparison, not permission to rewrite. Confirm only mismatched clinic facts before changing them or presenting them as facts of the current clinic.",
     "Use matching new-clinic treatment footage for therapist scenes and appropriately authorized patient/stock footage for symptom inserts. Do not fabricate reviews or attribute original-clinic reviews to a different clinic.",
     "Keep cut role and visible action; if source is inadequate, report the specific missing action and use suitable existing material only within actual user direction.",
     "If words affecting original narration change, the original whole audio mix may conflict. Preserve original mixed audio only where authorized and text-compatible; otherwise use supplied revised narration plus a usable music track after scope confirmation. Never call an unseparated whole mix BGM-only.",
