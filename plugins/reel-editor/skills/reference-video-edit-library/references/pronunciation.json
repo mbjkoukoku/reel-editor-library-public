@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "scope": "tts_input_only",
+  "readings": [
+    {"text": "施術者", "reading": "せじゅつしゃ"},
+    {"text": "施術後", "reading": "せじゅつご"},
+    {"text": "施術", "reading": "せじゅつ"},
+    {"text": "身体", "reading": "からだ"}
+  ],
+  "preserveCaptionText": true,
+  "preserveExistingVoiceAndSilenceRules": true
+}
