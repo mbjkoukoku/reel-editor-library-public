@@ -1,0 +1,58 @@
+<!doctype html><html><body>
+<svg width="100%" height="100%" viewBox="0 0 1080 720" style="overflow:visible">
+ <defs><linearGradient id="impact-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff1007"/><stop offset="0.52" stop-color="#f92c04"/><stop offset="1" stop-color="#ff9700"/></linearGradient></defs>
+ <g class="rays" fill="none" stroke="#fff7db" stroke-width="8" stroke-linecap="round"></g>
+ <g class="caption-text"></g>
+</svg>
+<script type="module">
+export default function mount({root,props}) {
+ let state=props || {}, previous='';
+ const ns='http://www.w3.org/2000/svg';
+ const group=root.querySelector('.caption-text'), rays=root.querySelector('.rays');
+ const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+ const knots=[[0,.40,62,-6],[2,1.08,-9,-1.4],[4,.965,5,1.1],[6,1.025,-3,-.65],[9,1,0,0]];
+ function pose(f){
+  if(f>=9)return[1,0,0];
+  for(let i=1;i<knots.length;i++)if(f<=knots[i][0]){
+   const a=knots[i-1],b=knots[i],u=clamp((f-a[0])/(b[0]-a[0]));
+   const e=i===1?1-Math.pow(1-u,3):u*u*(3-2*u);
+   return [1,2,3].map(k=>a[k]+(b[k]-a[k])*e);
+  }
+  return [1,0,0];
+ }
+ for(const [x1,y1,x2,y2] of [[52,170,17,139],[64,345,17,345],[58,523,18,557],[1028,170,1063,139],[1016,345,1063,345],[1022,523,1062,557]]){
+  const l=document.createElementNS(ns,'line');
+  for(const [k,v] of Object.entries({x1,y1,x2,y2}))l.setAttribute(k,String(v));
+  rays.appendChild(l);
+ }
+ function render() {
+  const caption=state.caption || {};
+  const text=caption.visibleText || caption.text || '';
+  if(text!==previous){
+   previous=text; group.replaceChildren();
+   const lines=text.split('\n');
+   const maxChars=Math.max(1,...lines.map(s=>Array.from(s).length));
+   const fontSize=Math.min(214,856/maxChars), pitch=fontSize*1.15;
+   lines.forEach((line,index)=>{
+    const y=(index-(lines.length-1)/2)*pitch+fontSize*.34;
+    for(const layer of [
+     {stroke:'#18100c',width:36,fill:'#18100c',dx:0,dy:9},
+     {stroke:'#fffdf7',width:24,fill:'none',dx:0,dy:0},
+     {stroke:'#8b1508',width:2.5,fill:'url(#impact-fill)',dx:0,dy:0}
+    ]){
+     const el=document.createElementNS(ns,'text');el.textContent=line;
+     const attrs={x:layer.dx,y:y+layer.dy,'text-anchor':'middle','font-family':'Hiragino Sans','font-size':fontSize,'font-weight':800,'stroke-linejoin':'round','paint-order':'stroke fill',stroke:layer.stroke,'stroke-width':layer.width,fill:layer.fill};
+     for(const [key,value] of Object.entries(attrs))el.setAttribute(key,String(value));
+     group.appendChild(el);
+    }
+   });
+  }
+  const t=Math.max(0,Number(caption.time || 0)), f=t*30;
+  const [scale,dy,rotation]=pose(f);
+  const shake=f>=2&&f<9?Math.sin((f-2)*Math.PI*.9)*10*(1-(f-2)/7):0;
+  group.setAttribute('transform',`translate(${540+shake} ${360+dy}) rotate(${rotation}) scale(${scale}) skewX(-5)`);
+  rays.setAttribute('opacity',String(f>=1&&f<8?.7*Math.pow(1-(f-1)/7,1.7):0));
+ }
+ return {update({props}){state=props || {};},render,dispose(){}};
+}
+</script></body></html>

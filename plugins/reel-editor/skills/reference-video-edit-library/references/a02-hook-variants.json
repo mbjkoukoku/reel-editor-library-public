@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "version": "0.16.0",
+  "id": "A02-hook-variants",
+  "basePatternId": "A02",
+  "route": "a02_fixed_hook_clinic_intro",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "pathBase": {
+    "assetPath": "skill_root",
+    "referencePath": "references"
+  },
+  "shared": {
+    "manifest": "assets/a02-hooks/manifest.json",
+    "workflow": "a02-hook-variants.md",
+    "requestFlow": "LPと固定フックから、まず本文テロップ・読み上げ台本だけ作成して確認。承認済み台本と今回素材が揃えば不要な再確認を挟まず編集・MP4保存へ進む。",
+    "fixedHookPolicy": "指定がなければ3つの文言、改行、色・サイズ・太さ・縁・配置・動き・音の同期を保持。実写は今回素材に差し替える。",
+    "timingPolicy": "保存済み固定フック音声を無加工の再生速度1で使う場合はフック時刻を固定。本文尺は今回の自然な発話・動作と読み時間に合わせる。",
+    "bodyVoice": {
+      "voice": "Vivi",
+      "model": "doubao-tts",
+      "language": "ja",
+      "speedRatio": 1.1,
+      "emotion": "happy",
+      "emotionScale": 3,
+      "performancePrompt": "標準的な日本語の自然なアクセントと抑揚で、明るく元気で力強い若い女性の広告ナレーション。ハキハキ歯切れよく、押しつけがましくない自然な読み方。長い間や大げさな叫び声は入れず、指定の文章だけを読み上げてください。",
+      "bodyScript": "今回のLP・確認情報を使い、台本確認後に必要な本文音声だけ作成。既存フックの声は再生成しない。",
+      "pricing": "新規・修正の音声生成は現在の見積もりと今回の承認範囲を確認。過去の料金・残高・許可を転用しない。",
+      "providerAvailability": "Viviを現在の音声カタログで特定して使う。利用不可なら他の声へ無断変更しない。",
+      "pronunciationReference": "pronunciation.md",
+      "requiredReadings": {
+        "施術": "せじゅつ",
+        "施術者": "せじゅつしゃ",
+        "施術後": "せじゅつご",
+        "身体": "からだ"
+      }
+    },
+    "bgm": {
+      "assetPath": "assets/a02-hooks/audio/bright-relay.mp3",
+      "name": "Bright Relay",
+      "sourceInSeconds": 0,
+      "startFrame": 0,
+      "end": "current_timeline_end",
+      "gainDb": -20,
+      "fadeInFrames": 6,
+      "fadeOutFrames": 30,
+      "preferReuse": true,
+      "mixPolicy": "声を優先。新素材の会話・旧ミックスを二重に鳴らさない。原音源を自動探索・再生成せず、この音源から開始する。長尺時は自然な接続を確認。"
+    },
+    "sfxPolicy": "強調語の出現と着地だけに2音。旧版のWhooshや別の有料音を自動追加しない。",
+    "font": {
+      "family": "Hiragino Sans",
+      "weight": 800,
+      "binaryBundled": false,
+      "missingFontPolicy": "同書体がない場合、使用可能な代替を確認して実合成を比較。同一書体・同一再現と誤って説明しない。"
+    },
+    "otherResolutionPolicy": "9:16の比率を保ち、座標・サイズ・縁・光学補正を同倍率で換算。任意の自動縮小を行わない。30fps以外は時間からフレームを変換し、HTMLの動きが秒基準で同じことを確認。",
+    "mediaPolicy": "今回の施術者・患者・院内・施術素材を使い、字幕の文意と実動作を対応させる。旧院の人物・本編音声・価格・実績を新院へ流用しない。患者の顔は今回の指示と共通モザイク手順に従う。",
+    "delivery": "ChatCut Desktopで編集可能な状態を保ち、全編確認後にローカルMP4。Drive保存は今回指定がある場合だけ共通納品手順で行う。"
+  },
+  "styles": {
+    "white": {
+      "templatePath": "assets/a02-hooks/captions/hook.html",
+      "runtime": "html",
+      "fontFamily": "Hiragino Sans",
+      "fontWeight": 800,
+      "fontSizePx": 126,
+      "linePitchPx": 164,
+      "italicSkewDeg": -9,
+      "alignment": "center",
+      "fillStops": [
+        {
+          "offset": 0,
+          "color": "#ffffff"
+        },
+        {
+          "offset": 0.42,
+          "color": "#eeeeee"
+        },
+        {
+          "offset": 0.6,
+          "color": "#959595"
+        },
+        {
+          "offset": 1,
+          "color": "#f4f4f4"
+        }
+      ],
+      "outlineLayers": [
+        {
+          "color": "#ffffff",
+          "widthPx": 23
+        },
+        {
+          "color": "#101010",
+          "widthPx": 16
+        }
+      ],
+      "animation": "none"
+    },
+    "impact": {
+      "templatePath": "assets/a02-hooks/captions/accent-impact.html",
+      "runtime": "html",
+      "fontFamily": "Hiragino Sans",
+      "fontWeight": 800,
+      "settledFontSizePx": 214,
+      "fontSizeRule": "min(214, 856 / longestLineCharacterCount)",
+      "linePitchRatio": 1.15,
+      "italicSkewDeg": -5,
+      "alignment": "center",
+      "fillStops": [
+        {
+          "offset": 0,
+          "color": "#ff1007"
+        },
+        {
+          "offset": 0.52,
+          "color": "#f92c04"
+        },
+        {
+          "offset": 1,
+          "color": "#ff9700"
+        }
+      ],
+      "outlineLayers": [
+        {
+          "color": "#18100c",
+          "widthPx": 36,
+          "offsetYPx": 9,
+          "fill": "#18100c"
+        },
+        {
+          "color": "#fffdf7",
+          "widthPx": 24
+        },
+        {
+          "color": "#8b1508",
+          "widthPx": 2.5
+        }
+      ],
+      "animation": {
+        "frameBasisFps": 30,
+        "relativeFrameKnots": [
+          {
+            "frame": 0,
+            "scale": 0.4,
+            "y": 62,
+            "rotationDeg": -6
+          },
+          {
+            "frame": 2,
+            "scale": 1.08,
+            "y": -9,
+            "rotationDeg": -1.4
+          },
+          {
+            "frame": 4,
+            "scale": 0.965,
+            "y": 5,
+            "rotationDeg": 1.1
+          },
+          {
+            "frame": 6,
+            "scale": 1.025,
+            "y": -3,
+            "rotationDeg": -0.65
+          },
+          {
+            "frame": 9,
+            "scale": 1,
+            "y": 0,
+            "rotationDeg": 0
+          }
+        ],
+        "horizontalShakeFrames": [
+          2,
+          9
+        ],
+        "horizontalShakeAmplitudePx": 10,
+        "raysFrames": [
+          1,
+          8
+        ],
+        "settledAfterFrames": 9
+      }
+    },
+    "whiteOpticallyCentered": {
+      "templatePath": "assets/a02-hooks/captions/hook-centered-optical.html",
+      "runtime": "html",
+      "fontFamily": "Hiragino Sans",
+      "fontWeight": 800,
+      "fontSizePx": 126,
+      "linePitchPx": 164,
+      "italicSkewDeg": -9,
+      "alignment": "center",
+      "fillStops": [
+        {
+          "offset": 0,
+          "color": "#ffffff"
+        },
+        {
+          "offset": 0.42,
+          "color": "#eeeeee"
+        },
+        {
+          "offset": 0.6,
+          "color": "#959595"
+        },
+        {
+          "offset": 1,
+          "color": "#f4f4f4"
+        }
+      ],
+      "outlineLayers": [
+        {
+          "color": "#ffffff",
+          "widthPx": 23
+        },
+        {
+          "color": "#101010",
+          "widthPx": 16
+        }
+      ],
+      "animation": "none",
+      "fixedText": "『腰痛そのうち\n良くなる』で、",
+      "opticalLineXOffsetsPx": [
+        -41,
+        56
+      ],
+      "verification": "固定文・Hiragino Sans 800・1080px幅で承認済み。各行の実字形と白縁の左右余白を確認。"
+    }
+  },
+  "variants": [
+    {
+      "id": "A-02-1",
+      "aliases": [
+        "A02-1",
+        "A-02-01"
+      ],
+      "basePatternId": "A02",
+      "name": "逆説訴求",
+      "appeal": "逆説訴求",
+      "hookText": "当院で改善しなければ諦めてください",
+      "hookDurationFrames": 100,
+      "captionCards": [
+        {
+          "role": "header",
+          "text": "当院で\n改善しなければ",
+          "startFrame": 0,
+          "endFrameExclusive": 100,
+          "layout": {
+            "left": 0,
+            "top": 680,
+            "width": 1080,
+            "height": 640
+          },
+          "styleRef": "white",
+          "remainVisibleUntilHookEnd": true
+        },
+        {
+          "role": "hero",
+          "text": "諦めて\nください",
+          "startFrame": 60,
+          "endFrameExclusive": 100,
+          "layout": {
+            "left": 0,
+            "top": 1070,
+            "width": 1080,
+            "height": 720
+          },
+          "styleRef": "impact",
+          "remainVisibleUntilHookEnd": true
+        }
+      ],
+      "voice": {
+        "assetPath": "assets/a02-hooks/audio/voice-a02-1.mp3",
+        "reuseExisting": true,
+        "text": "当院で改善しなければ、諦めてください。",
+        "startFrame": 0,
+        "durationFrames": 94,
+        "sourceInSeconds": 0,
+        "sourceDurationSeconds": 3.144,
+        "gainDb": 8.83,
+        "timelinePlaybackRate": 1,
+        "regenerateByDefault": false
+      },
+      "emphasisOnsetFrame": 60,
+      "sfx": [
+        {
+          "assetPath": "assets/a02-hooks/audio/definitive-punch-impact.mp3",
+          "startFrame": 60,
+          "durationFrames": 20,
+          "sourceInSeconds": 0,
+          "gainDb": -7.5,
+          "fadeOutFrames": 14
+        },
+        {
+          "assetPath": "assets/a02-hooks/audio/clean-dry-strike.mp3",
+          "startFrame": 62,
+          "durationFrames": 10,
+          "sourceInSeconds": 0,
+          "gainDb": -12,
+          "fadeOutFrames": 7
+        }
+      ],
+      "footageMotion": {
+        "type": "short_punch_in",
+        "startFrame": 60,
+        "settledByFrame": 70,
+        "peakScaleMultiplier": 1.1,
+        "note": "新素材の患者の顔や施術者の手が切れない範囲で適用。文字の動きとは別に、合成で確認。"
+      },
+      "route": "a02_fixed_hook_clinic_intro",
+      "bodyStartFrame": 100,
+      "bodyRoute": {
+        "basePatternId": "A02",
+        "spec": "a02.json",
+        "workflow": "a02.md",
+        "scriptReference": "a02-script-reference.json",
+        "replaceBaseHook": true,
+        "skipBaseCueKeys": [
+          "symptom_hook",
+          "hook_emphasis"
+        ],
+        "baseBodyFirstRole": "外観・アクセス",
+        "baseBodyStartFrame": 89,
+        "timingPolicy": "既存A02の本編役割と文字デザインを使い、今回の本文音声・素材で再計画。原見本の89fや過去完成版の全尺を新動画の固定値にしない。",
+        "clinicFactsFromCurrentLPOnly": true,
+        "bodyNarrationReuseFromOldClient": false
+      },
+      "voiceText": "当院で改善しなければ、諦めてください。"
+    },
+    {
+      "id": "A-02-2",
+      "aliases": [
+        "A02-2",
+        "A-02-02"
+      ],
+      "basePatternId": "A02",
+      "name": "ベネフィット訴求",
+      "appeal": "ベネフィット訴求",
+      "hookText": "当院を、最後の整体院にしてください！",
+      "hookDurationFrames": 100,
+      "captionCards": [
+        {
+          "role": "header",
+          "text": "当院を、",
+          "startFrame": 0,
+          "endFrameExclusive": 100,
+          "layout": {
+            "left": 0,
+            "top": 480,
+            "width": 1080,
+            "height": 640
+          },
+          "styleRef": "white",
+          "remainVisibleUntilHookEnd": true
+        },
+        {
+          "role": "hero",
+          "text": "最後の\n整体院に",
+          "startFrame": 34,
+          "endFrameExclusive": 100,
+          "layout": {
+            "left": 0,
+            "top": 780,
+            "width": 1080,
+            "height": 720
+          },
+          "styleRef": "impact",
+          "remainVisibleUntilHookEnd": true
+        },
+        {
+          "role": "tail",
+          "text": "してください！",
+          "startFrame": 68,
+          "endFrameExclusive": 100,
+          "layout": {
+            "left": 0,
+            "top": 1150,
+            "width": 1080,
+            "height": 640
+          },
+          "styleRef": "white",
+          "remainVisibleUntilHookEnd": true
+        }
+      ],
+      "voice": {
+        "assetPath": "assets/a02-hooks/audio/voice-a02-2.mp3",
+        "reuseExisting": true,
+        "text": "当院を、最後の整体院にしてください！",
+        "startFrame": 0,
+        "durationFrames": 96,
+        "sourceInSeconds": 0,
+        "sourceDurationSeconds": 3.168,
+        "gainDb": 3.5,
+        "timelinePlaybackRate": 1,
+        "regenerateByDefault": false
+      },
+      "emphasisOnsetFrame": 34,
+      "sfx": [
+        {
+          "assetPath": "assets/a02-hooks/audio/definitive-punch-impact.mp3",
+          "startFrame": 34,
+          "durationFrames": 20,
+          "sourceInSeconds": 0,
+          "gainDb": -7.5,
+          "fadeOutFrames": 14
+        },
+        {
+          "assetPath": "assets/a02-hooks/audio/clean-dry-strike.mp3",
+          "startFrame": 36,
+          "durationFrames": 10,
+          "sourceInSeconds": 0,
+          "gainDb": -12,
+          "fadeOutFrames": 7
+        }
+      ],
+      "route": "a02_fixed_hook_clinic_intro",
+      "bodyStartFrame": 100,
+      "bodyRoute": {
+        "basePatternId": "A02",
+        "spec": "a02.json",
+        "workflow": "a02.md",
+        "scriptReference": "a02-script-reference.json",
+        "replaceBaseHook": true,
+        "skipBaseCueKeys": [
+          "symptom_hook",
+          "hook_emphasis"
+        ],
+        "baseBodyFirstRole": "外観・アクセス",
+        "baseBodyStartFrame": 89,
+        "timingPolicy": "既存A02の本編役割と文字デザインを使い、今回の本文音声・素材で再計画。原見本の89fや過去完成版の全尺を新動画の固定値にしない。",
+        "clinicFactsFromCurrentLPOnly": true,
+        "bodyNarrationReuseFromOldClient": false
+      },
+      "voiceText": "当院を、最後の整体院にしてください！"
+    },
+    {
+      "id": "A-02-3",
+      "aliases": [
+        "A02-3",
+        "A-02-03"
+      ],
+      "basePatternId": "A02",
+      "name": "問題提起訴求",
+      "appeal": "問題提起訴求",
+      "hookText": "『腰痛そのうち良くなる』で、何年たちましたか？",
+      "hookDurationFrames": 115,
+      "captionCards": [
+        {
+          "role": "header",
+          "text": "『腰痛そのうち\n良くなる』で、",
+          "startFrame": 0,
+          "endFrameExclusive": 115,
+          "layout": {
+            "left": 0,
+            "top": 400,
+            "width": 1080,
+            "height": 640
+          },
+          "styleRef": "whiteOpticallyCentered",
+          "remainVisibleUntilHookEnd": true
+        },
+        {
+          "role": "hero",
+          "text": "何年",
+          "startFrame": 70,
+          "endFrameExclusive": 115,
+          "layout": {
+            "left": 0,
+            "top": 670,
+            "width": 1080,
+            "height": 720
+          },
+          "styleRef": "impact",
+          "remainVisibleUntilHookEnd": true
+        },
+        {
+          "role": "tail",
+          "text": "たちましたか？",
+          "startFrame": 83,
+          "endFrameExclusive": 115,
+          "layout": {
+            "left": 0,
+            "top": 960,
+            "width": 1080,
+            "height": 640
+          },
+          "styleRef": "white",
+          "remainVisibleUntilHookEnd": true
+        }
+      ],
+      "voice": {
+        "assetPath": "assets/a02-hooks/audio/voice-a02-3.mp3",
+        "reuseExisting": true,
+        "text": "「腰痛、そのうち良くなる」で、何年たちましたか？",
+        "startFrame": 0,
+        "durationFrames": 111,
+        "sourceInSeconds": 0,
+        "sourceDurationSeconds": 3.672,
+        "gainDb": 5,
+        "timelinePlaybackRate": 1,
+        "regenerateByDefault": false
+      },
+      "emphasisOnsetFrame": 70,
+      "sfx": [
+        {
+          "assetPath": "assets/a02-hooks/audio/definitive-punch-impact.mp3",
+          "startFrame": 70,
+          "durationFrames": 20,
+          "sourceInSeconds": 0,
+          "gainDb": -7.5,
+          "fadeOutFrames": 14
+        },
+        {
+          "assetPath": "assets/a02-hooks/audio/clean-dry-strike.mp3",
+          "startFrame": 72,
+          "durationFrames": 10,
+          "sourceInSeconds": 0,
+          "gainDb": -12,
+          "fadeOutFrames": 7
+        }
+      ],
+      "fixedTopic": "腰痛",
+      "lpMismatchPolicy": "腰痛への対応を今回のLP・確認情報で確認できない場合、症状の文言を勝手に変えず不一致箇所を提示する。",
+      "route": "a02_fixed_hook_clinic_intro",
+      "bodyStartFrame": 115,
+      "bodyRoute": {
+        "basePatternId": "A02",
+        "spec": "a02.json",
+        "workflow": "a02.md",
+        "scriptReference": "a02-script-reference.json",
+        "replaceBaseHook": true,
+        "skipBaseCueKeys": [
+          "symptom_hook",
+          "hook_emphasis"
+        ],
+        "baseBodyFirstRole": "外観・アクセス",
+        "baseBodyStartFrame": 89,
+        "timingPolicy": "既存A02の本編役割と文字デザインを使い、今回の本文音声・素材で再計画。原見本の89fや過去完成版の全尺を新動画の固定値にしない。",
+        "clinicFactsFromCurrentLPOnly": true,
+        "bodyNarrationReuseFromOldClient": false
+      },
+      "voiceText": "「腰痛、そのうち良くなる」で、何年たちましたか？"
+    }
+  ],
+  "verification": {
+    "referenceProductionUserApproved": true,
+    "savedCaptionAndAudioSettingsReadBack": true,
+    "referenceExportsFullyDecoded": true,
+    "referenceStaticAndTransitionFramesReviewed": true,
+    "directHumanAuditionByAgent": false,
+    "newClientEndToEndVerified": false,
+    "differentUserEnvironmentVerified": false,
+    "registrationIsNotANewClientFinishedVideo": true
+  }
+}

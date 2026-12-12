@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "version": "0.16.0",
+  "relativePathBase": "skill_root",
+  "purpose": "ユーザー指定の他クライアント向けA02派生編集に再利用する制作資産。",
+  "reuseScope": {
+    "authorizedUse": "今回の依頼に基づく動画編集ライブラリ内での他クライアント向け制作",
+    "notGranted": "一般素材サイトとしての無制限・単体再配布許諾を表明するものではない。",
+    "patientFootageIncluded": false,
+    "clinicSpecificBodyNarrationIncluded": false,
+    "fontBinaryIncluded": false
+  },
+  "font": {
+    "family": "Hiragino Sans",
+    "weight": 800,
+    "distribution": "not_bundled",
+    "requires": "編集環境に同書体が使えること。非搭載時は近似書体の実合成を確認し、同一再現とは説明しない。"
+  },
+  "assets": [
+    {
+      "path": "assets/a02-hooks/audio/voice-a02-1.mp3",
+      "kind": "voice",
+      "sha256": "fe8a3db8f58e05f9ce669f497c3a852f036504c97b3ef128d2d70d21fb884a7e",
+      "sizeBytes": 25197,
+      "durationSeconds": 3.144,
+      "sampleRateHz": 24000,
+      "channels": 1,
+      "usage": "A-02-1の固定フックだけ。本文へ流用しない。",
+      "provenance": {
+        "type": "generated_voice",
+        "model": "doubao-tts",
+        "voice": "Vivi",
+        "language": "ja",
+        "speedRatio": 1.1,
+        "emotion": "happy",
+        "emotionScale": 3,
+        "generationRecordVerified": true,
+        "containsClinicSpecificBodyNarration": false
+      }
+    },
+    {
+      "path": "assets/a02-hooks/audio/voice-a02-2.mp3",
+      "kind": "voice",
+      "sha256": "f280fce1787b1c56778a9e2e418eae31f4981d7e75270734d7f104260eaed216",
+      "sizeBytes": 25389,
+      "durationSeconds": 3.168,
+      "sampleRateHz": 24000,
+      "channels": 1,
+      "usage": "A-02-2の固定フックだけ。本文へ流用しない。",
+      "provenance": {
+        "type": "generated_voice",
+        "model": "doubao-tts",
+        "voice": "Vivi",
+        "language": "ja",
+        "speedRatio": 1.1,
+        "emotion": "happy",
+        "emotionScale": 3,
+        "generationRecordVerified": true,
+        "containsClinicSpecificBodyNarration": false
+      }
+    },
+    {
+      "path": "assets/a02-hooks/audio/voice-a02-3.mp3",
+      "kind": "voice",
+      "sha256": "36997f229258ca84ed72b4227f36ceb4a4adb87bebd3c5ffdb3dd346b4f3eb9a",
+      "sizeBytes": 29421,
+      "durationSeconds": 3.672,
+      "sampleRateHz": 24000,
+      "channels": 1,
+      "usage": "A-02-3の固定フックだけ。本文へ流用しない。",
+      "provenance": {
+        "type": "generated_voice",
+        "model": "doubao-tts",
+        "voice": "Vivi",
+        "language": "ja",
+        "speedRatio": 1.1,
+        "emotion": "happy",
+        "emotionScale": 3,
+        "generationRecordVerified": true,
+        "containsClinicSpecificBodyNarration": false
+      }
+    },
+    {
+      "path": "assets/a02-hooks/audio/bright-relay.mp3",
+      "kind": "bgm",
+      "sha256": "93cc4e126e2ee995c7b3c80aa8863c57c2deeffe801c142e227673159850ca7f",
+      "sizeBytes": 6453332,
+      "durationSeconds": 201.59,
+      "sampleRateHz": 44100,
+      "channels": 2,
+      "usage": "完成動画の全編へ配置。原音量から-20dBを起点に、今回の声を優先する。",
+      "provenance": {
+        "type": "existing_approved_production_audio",
+        "name": "Bright Relay",
+        "originalCatalogAndStandaloneRedistributionTermsVerified": false,
+        "generationClaim": "not_established"
+      }
+    },
+    {
+      "path": "assets/a02-hooks/audio/definitive-punch-impact.mp3",
+      "kind": "sfx",
+      "sha256": "6b6940d540a0ab5b435e0e9acb945f300cd6a8911478deae6e74b6a243f48f56",
+      "sizeBytes": 142124,
+      "durationSeconds": 3.5,
+      "sampleRateHz": 48000,
+      "channels": 2,
+      "usage": "各フックの赤強調開始に、先頭20フレームだけを配置。",
+      "provenance": {
+        "type": "existing_approved_production_audio",
+        "name": "Definitive Punch Impact",
+        "originalCatalogAndStandaloneRedistributionTermsVerified": false,
+        "generationClaim": "not_established"
+      }
+    },
+    {
+      "path": "assets/a02-hooks/audio/clean-dry-strike.mp3",
+      "kind": "sfx",
+      "sha256": "7d58a5e2eaaae8a03a2f5afd1ecbb8c75013d635f75e039fbcf6f723a9576e5b",
+      "sizeBytes": 85484,
+      "durationSeconds": 2.070708,
+      "sampleRateHz": 48000,
+      "channels": 2,
+      "usage": "各フックの赤強調開始から2フレーム後に、先頭10フレームだけを配置。",
+      "provenance": {
+        "type": "existing_approved_production_audio",
+        "name": "Clean Dry Strike",
+        "originalCatalogAndStandaloneRedistributionTermsVerified": false,
+        "generationClaim": "not_established"
+      }
+    },
+    {
+      "path": "assets/a02-hooks/captions/hook.html",
+      "kind": "caption_html",
+      "sha256": "f34bb436d64688ee41eb86f9c3bc8e31d6a86829f445bebeeafc23aab5424f77",
+      "sizeBytes": 2715,
+      "durationSeconds": null,
+      "usage": "A-02-1/2の白本文とA-02-2/3の白語尾。"
+    },
+    {
+      "path": "assets/a02-hooks/captions/accent-impact.html",
+      "kind": "caption_html",
+      "sha256": "e091f74de59fd20ca42f6c479b782dc6d5cb61848d1560de37115c987a375274",
+      "sizeBytes": 2965,
+      "durationSeconds": null,
+      "usage": "3種共通の赤い強調文字・着地・減衰揺れ。"
+    },
+    {
+      "path": "assets/a02-hooks/captions/hook-centered-optical.html",
+      "kind": "caption_html",
+      "sha256": "133a892ceac7b2e204bc81de9020f972092a31b7027d6299f84f64421dbcec37",
+      "sizeBytes": 2876,
+      "durationSeconds": null,
+      "usage": "A-02-3の固定2行本文のみ。文字列または書体を変更した場合は光学補正を再確認。"
+    }
+  ]
+}
