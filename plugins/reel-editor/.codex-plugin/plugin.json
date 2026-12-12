@@ -1,6 +1,6 @@
 {
   "name": "reel-editor",
-  "version": "0.16.0",
+  "version": "0.16.1",
   "description": "素材とLP、または本人の元音声付き素材を使い、A01〜A12とA-02-1〜A-02-3の見本に沿ってCodexからChatCutを編集する共通ライブラリ。",
   "author": {
     "name": "動画編集ライブラリ管理者"

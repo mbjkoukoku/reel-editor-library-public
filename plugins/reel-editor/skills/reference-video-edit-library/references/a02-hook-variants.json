@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.16.0",
+  "version": "0.16.1",
   "id": "A02-hook-variants",
   "basePatternId": "A02",
   "route": "a02_fixed_hook_clinic_intro",
@@ -55,11 +55,24 @@
       "family": "Hiragino Sans",
       "weight": 800,
       "binaryBundled": false,
-      "missingFontPolicy": "同書体がない場合、使用可能な代替を確認して実合成を比較。同一書体・同一再現と誤って説明しない。"
+      "missingFontPolicy": "同書体がない場合は不足と見た目への影響を案内し、今回同意された代替だけを使って実合成を比較する。無警告の代替表示で同一再現と扱わない。赤強調HTMLのfamilyは固定なので、代替指定だけで切り替わると誤認しない。",
+      "requiredPostscriptNames": [
+        "HiraginoSans-W8",
+        "HiraginoSans-W7",
+        "HiraMinProN-W6"
+      ],
+      "preflight": "編集開始時に実際のレンダラーが使うフォント実体を確認。CSSのfont-family宣言だけで搭載済みとしない。冒頭W8、本編は該当cueのW7/W8/明朝W6を確認する。"
     },
     "otherResolutionPolicy": "9:16の比率を保ち、座標・サイズ・縁・光学補正を同倍率で換算。任意の自動縮小を行わない。30fps以外は時間からフレームを変換し、HTMLの動きが秒基準で同じことを確認。",
     "mediaPolicy": "今回の施術者・患者・院内・施術素材を使い、字幕の文意と実動作を対応させる。旧院の人物・本編音声・価格・実績を新院へ流用しない。患者の顔は今回の指示と共通モザイク手順に従う。",
-    "delivery": "ChatCut Desktopで編集可能な状態を保ち、全編確認後にローカルMP4。Drive保存は今回指定がある場合だけ共通納品手順で行う。"
+    "delivery": "ChatCut Desktopで編集可能な状態を保ち、全編確認後にローカルMP4。Drive保存は今回指定がある場合だけ共通納品手順で行う。",
+    "bodyReproduction": {
+      "source": "a02.json / a02-rendering.md",
+      "kind": "approved_production_approximation",
+      "approvedRecentBodyHasEditableCaptionLayers": false,
+      "exactBodyTypographyVerified": false,
+      "note": "今回承認された3本の本編文字は映像に焼き込まれている。配布A02は役割別の数値描画仕様から新文面を再制作する方式であり、その完成本編から取り出した同一文字レイヤーではない。冒頭8カードの保存値一致と本編全体の字形・位置一致を区別する。"
+    }
   },
   "styles": {
     "white": {
@@ -311,7 +324,39 @@
         "startFrame": 60,
         "settledByFrame": 70,
         "peakScaleMultiplier": 1.1,
-        "note": "新素材の患者の顔や施術者の手が切れない範囲で適用。文字の動きとは別に、合成で確認。"
+        "scaleKeyframes": [
+          {
+            "frame": 0,
+            "scale": 1
+          },
+          {
+            "frame": 59,
+            "scale": 1
+          },
+          {
+            "frame": 60,
+            "scale": 1.1
+          },
+          {
+            "frame": 63,
+            "scale": 1.045
+          },
+          {
+            "frame": 66,
+            "scale": 1.012
+          },
+          {
+            "frame": 70,
+            "scale": 1
+          },
+          {
+            "frame": 99,
+            "scale": 1
+          }
+        ],
+        "transformOrigin": "canvas_center",
+        "positionRule": "初期クロップに倍率を掛け、画面中心を保持。1080x1920等倍映像ならleft=(1080-width)/2、top=(1920-height)/2。",
+        "note": "新素材の患者の顔や施術者の手が切れない範囲で適用し、字幕・モザイクを含む実合成を確認。"
       },
       "route": "a02_fixed_hook_clinic_intro",
       "bodyStartFrame": 100,
@@ -329,7 +374,8 @@
         "baseBodyStartFrame": 89,
         "timingPolicy": "既存A02の本編役割と文字デザインを使い、今回の本文音声・素材で再計画。原見本の89fや過去完成版の全尺を新動画の固定値にしない。",
         "clinicFactsFromCurrentLPOnly": true,
-        "bodyNarrationReuseFromOldClient": false
+        "bodyNarrationReuseFromOldClient": false,
+        "reproductionProfile": "shared.bodyReproduction"
       },
       "voiceText": "当院で改善しなければ、諦めてください。"
     },
@@ -435,9 +481,49 @@
         "baseBodyStartFrame": 89,
         "timingPolicy": "既存A02の本編役割と文字デザインを使い、今回の本文音声・素材で再計画。原見本の89fや過去完成版の全尺を新動画の固定値にしない。",
         "clinicFactsFromCurrentLPOnly": true,
-        "bodyNarrationReuseFromOldClient": false
+        "bodyNarrationReuseFromOldClient": false,
+        "reproductionProfile": "shared.bodyReproduction"
       },
-      "voiceText": "当院を、最後の整体院にしてください！"
+      "voiceText": "当院を、最後の整体院にしてください！",
+      "footageMotion": {
+        "type": "short_punch_in",
+        "startFrame": 34,
+        "settledByFrame": 44,
+        "peakScaleMultiplier": 1.1,
+        "scaleKeyframes": [
+          {
+            "frame": 0,
+            "scale": 1
+          },
+          {
+            "frame": 33,
+            "scale": 1
+          },
+          {
+            "frame": 34,
+            "scale": 1.1
+          },
+          {
+            "frame": 37,
+            "scale": 1.045
+          },
+          {
+            "frame": 40,
+            "scale": 1.012
+          },
+          {
+            "frame": 44,
+            "scale": 1
+          },
+          {
+            "frame": 99,
+            "scale": 1
+          }
+        ],
+        "transformOrigin": "canvas_center",
+        "positionRule": "初期クロップに倍率を掛け、画面中心を保持。1080x1920等倍映像ならleft=(1080-width)/2、top=(1920-height)/2。",
+        "note": "新素材の患者の顔や施術者の手が切れない範囲で適用し、字幕・モザイクを含む実合成を確認。"
+      }
     },
     {
       "id": "A-02-3",
@@ -543,9 +629,49 @@
         "baseBodyStartFrame": 89,
         "timingPolicy": "既存A02の本編役割と文字デザインを使い、今回の本文音声・素材で再計画。原見本の89fや過去完成版の全尺を新動画の固定値にしない。",
         "clinicFactsFromCurrentLPOnly": true,
-        "bodyNarrationReuseFromOldClient": false
+        "bodyNarrationReuseFromOldClient": false,
+        "reproductionProfile": "shared.bodyReproduction"
       },
-      "voiceText": "「腰痛、そのうち良くなる」で、何年たちましたか？"
+      "voiceText": "「腰痛、そのうち良くなる」で、何年たちましたか？",
+      "footageMotion": {
+        "type": "short_punch_in",
+        "startFrame": 70,
+        "settledByFrame": 80,
+        "peakScaleMultiplier": 1.1,
+        "scaleKeyframes": [
+          {
+            "frame": 0,
+            "scale": 1
+          },
+          {
+            "frame": 69,
+            "scale": 1
+          },
+          {
+            "frame": 70,
+            "scale": 1.1
+          },
+          {
+            "frame": 73,
+            "scale": 1.045
+          },
+          {
+            "frame": 76,
+            "scale": 1.012
+          },
+          {
+            "frame": 80,
+            "scale": 1
+          },
+          {
+            "frame": 114,
+            "scale": 1
+          }
+        ],
+        "transformOrigin": "canvas_center",
+        "positionRule": "初期クロップに倍率を掛け、画面中心を保持。1080x1920等倍映像ならleft=(1080-width)/2、top=(1920-height)/2。",
+        "note": "新素材の患者の顔や施術者の手が切れない範囲で適用し、字幕・モザイクを含む実合成を確認。"
+      }
     }
   ],
   "verification": {
@@ -556,6 +682,10 @@
     "directHumanAuditionByAgent": false,
     "newClientEndToEndVerified": false,
     "differentUserEnvironmentVerified": false,
-    "registrationIsNotANewClientFinishedVideo": true
+    "registrationIsNotANewClientFinishedVideo": true,
+    "publicUnauthenticatedCopyAndDownloadVerified": true,
+    "portableAssetHashesComparedWithApprovedProduction": true,
+    "nativeHookCaptionCardsCompared": 8,
+    "exactBodyTypographyVerified": false
   }
 }
