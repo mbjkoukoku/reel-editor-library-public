@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 import argparse
+import base64
+import zlib
 import hashlib
 import json
 import re
@@ -63,6 +65,18 @@ def check_relative_links(kit: Path) -> int:
     return checked
 
 
+def group(path):
+    """Cluster binary assets separately from frequently updated instructions."""
+    value = path.as_posix()
+    if '/assets/' not in value or path.suffix.lower() in ('.md', '.txt', '.json', '.tsx', '.jsx', '.py', '.html'):
+        return 3
+    if '/a12' in value:
+        return 2
+    if '/a02-hooks/' in value:
+        return 1
+    return 0
+
+
 def build(repository: Path, output: Path) -> dict:
     plugin = repository / "plugins/reel-editor"
     skill_source = plugin / "skills/reference-video-edit-library"
@@ -90,7 +104,8 @@ def build(repository: Path, output: Path) -> dict:
         "localSkillReady": True,
         "accountCredentialsIncluded": False,
         "referenceMediaMode": "Use each pattern's registered URL and cache only the needed media locally",
-        "automaticUpdates": False,
+        "automaticUpdates": True,
+        "updateTrigger": "latest_library_request_submitted_in_codex",
     })
     entries = [path for path in sorted(kit.rglob("*")) if path.is_file()]
     file_index = [
@@ -101,7 +116,10 @@ def build(repository: Path, output: Path) -> dict:
 
     archive = output / "reel-editing-kit.zip"
     with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as package:
-        for path in [kit, *sorted(kit.rglob("*"))]:
+        # Keep each group on separate part boundaries for small updates.
+        files = [f for f in kit.rglob("*") if f.is_file()]
+        dirs = sorted(f for f in kit.rglob("*") if f.is_dir())
+        for path in [kit, *dirs, *sorted(files, key=lambda f: (group(f.relative_to(kit)), f))]:
             relative = path.relative_to(output).as_posix()
             info = zipfile.ZipInfo(relative + ("/" if path.is_dir() else ""), FIXED_ZIP_TIME)
             info.create_system = 3
@@ -118,6 +136,24 @@ def build(repository: Path, output: Path) -> dict:
             if hashlib.sha256(package.read(f"{ROOT_NAME}/{item['path']}")).hexdigest() != item["sha256"]:
                 raise ValueError(f"Archive identity mismatch: {item['path']}")
 
+    spans, boundaries, last = {}, [], None
+    with zipfile.ZipFile(archive) as z:
+        for info in z.infolist():
+            if info.is_dir():
+                continue
+            relative = info.filename.split("/", 1)[1]
+            f = kit / relative
+            current = group(Path(relative))
+            if last is not None and last != current:
+                boundaries.append(info.header_offset)
+            last = current
+            assert info.compress_type == zipfile.ZIP_DEFLATED and not info.extra
+            spans[relative] = {
+                "sha":digest(f), "size":info.file_size,
+                "offset": info.header_offset + 30 + len(info.filename.encode("utf-8")),
+                "length": info.compress_size,
+            }
+    boundaries.append(archive.stat().st_size)
     web = output / "web"
     parts_dir = web
     parts_dir.mkdir(parents=True, exist_ok=True)
@@ -127,7 +163,9 @@ def build(repository: Path, output: Path) -> dict:
     parts = []
     with archive.open("rb") as stream:
         index = 1
-        while block := stream.read(PART_BYTES):
+        while stream.tell() < boundaries[-1]:
+            end = next(n for n in boundaries if n > stream.tell())
+            block = stream.read(min(PART_BYTES, end - stream.tell()))
             name = f"reel-editing-kit-{version}.part{index:02d}"
             part = parts_dir / name
             part.write_bytes(block)
@@ -145,7 +183,25 @@ def build(repository: Path, output: Path) -> dict:
         "fileCount": len(file_index) + 1,
         "uncompressedBytes": sum(item["sizeBytes"] for item in file_index) + (kit / "配布ファイル一覧.json").stat().st_size,
     }
+    # Pin the file table, including trusted predecessor index hashes, in the updater.
+    history = json.loads((repository / "scripts/released-indices.json").read_text(encoding="utf-8"))
+    index_hash = spans["配布ファイル一覧.json"]["sha"]
+    marker_hashes = json.loads((repository / "scripts/released-markers.json").read_text(encoding="utf-8"))
+    if version in history and history[version] != index_hash:
+        raise ValueError("Use a new version for different release data")
+    catalog = {"version":version, "parts":parts, "files":spans,
+               "history":{k:v for k,v in history.items() if k != version},
+               "markerHashes":{k:v for k,v in marker_hashes.items() if k != version}}
+    raw = json.dumps(catalog, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    payload = base64.b64encode(zlib.compress(raw, 9)).decode("ascii")
+    source = (repository / "scripts/portable_updater.py").read_text(encoding="utf-8")
+    assert source.count("__PORTABLE_RELEASE_DATA__") == 1
+    program = web / f"update-{version}.txt"
+    program.write_bytes(source.replace("__PORTABLE_RELEASE_DATA__", payload).encode("utf-8"))
+    metadata["updater"] = {"path":program.name, "sha256":digest(program), "indexSHA256":index_hash}
     write_json(web / "manifest.json", metadata)
+    write_json(output / "next-released-indices.json", {**history,version:index_hash})
+    write_json(output / "next-released-markers.json", {**marker_hashes,version:spans["配布版.json"]["sha"]})
     concatenated = hashlib.sha256()
     for part in parts:
         concatenated.update((web / part["path"]).read_bytes())
