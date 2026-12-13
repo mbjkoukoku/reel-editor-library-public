@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "path": "graphics/a12-text.tsx",
+      "role": "editable_text_renderer",
+      "bytes": 998,
+      "sha256": "a632e281dbffdcbc5d60d187f826a9740a7cf8598a9f0e6265fb03a48ce0a44e",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "graphics/a12-clinic.tsx",
+      "role": "editable_clinic_renderer",
+      "bytes": 772,
+      "sha256": "7dc584d732f08f360c26d7d1e018d525a3ba0f80d1e1ef39eae1c7d78f0ce2ac",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "graphics/a12-review.tsx",
+      "role": "editable_review_renderer",
+      "bytes": 1404,
+      "sha256": "fc778ab67c14fa38203a232f0d47f3e4d6c6e1a6e62cdfa2beddc079c15edb62",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "audio/a12-narration-01.mp3",
+      "role": "fixed_narration",
+      "bytes": 71853,
+      "sha256": "92936a7fac5e21599bd02289f1d82fa05aed4c0dc6a53dfdff1cb7786d1092ff",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "audio/a12-narration-02.mp3",
+      "role": "fixed_narration",
+      "bytes": 41133,
+      "sha256": "593e54e3871cdfb90f198c2d4ef5dbb04e33cc6956194ccc22a8e3a28b9278e4",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "audio/a12-narration-03.mp3",
+      "role": "fixed_narration",
+      "bytes": 65709,
+      "sha256": "5b6599470e3b7d8f2470971503bc5b297187527c05a73dd7ffd09e66d820e519",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "audio/a12-narration-04.mp3",
+      "role": "fixed_narration",
+      "bytes": 26541,
+      "sha256": "06b6ea16c627f8f3e43891f712f3ec7a13ad55ad55a19a2a8475e33fdee515b3",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "audio/a12-narration-05.mp3",
+      "role": "fixed_narration",
+      "bytes": 51501,
+      "sha256": "66aa30ee1f59acfaa0756bee07570ce1b43dff5044dcb70544ef56ed2034b926",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "audio/a12-narration-06.mp3",
+      "role": "fixed_narration",
+      "bytes": 41133,
+      "sha256": "94edaa2b6fa25446f99b2982c293be78c5c59cfd2fea18c5f9cd72ac8ec23e57",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "audio/a12-narration-07.mp3",
+      "role": "fixed_narration",
+      "bytes": 36717,
+      "sha256": "10d0399bb0db124ba150aa0eea78ad6b56c21cd3e45f53440f61022cbe4a9e93",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "audio/a12-narration-08.mp3",
+      "role": "fixed_narration",
+      "bytes": 81837,
+      "sha256": "6cf6235e5325d2f7514b05173cef555e82d5b915a1b0bf95d9e3017d030ae889",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "audio/a12-separated-instrumental.wav",
+      "role": "reference_separated_instrumental",
+      "bytes": 6752114,
+      "sha256": "6b2edb98a01ac4a37b852cf03bd5fc98ac8bdddc00f886b8e600a41c640d0d69",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "images/spinal-stenosis-explanatory.png",
+      "role": "generic_explanatory_illustration",
+      "bytes": 1675361,
+      "sha256": "adbd613f8cc6e64e8a897143ea0805bd889b6c318d0609779d09c74ae07373bb",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "images/scoliosis-explanatory.png",
+      "role": "generic_explanatory_illustration",
+      "bytes": 1407177,
+      "sha256": "3c37f3a7c9f3bc5bc0405aa3a44675d3e2e1992671e9f766a76cc4c013fc7099",
+      "byteIdenticalToRecoveredSource": true
+    },
+    {
+      "path": "audio/a12-approved-reference-mix.m4a",
+      "role": "unchanged_reference_full_mix",
+      "bytes": 1370289,
+      "sha256": "d3c1326204853e4316c9cf3afbe2daad38552937aa3be5472597dc57fe56a743",
+      "extraction": "AAC stream copy from the exact approved 55-second MP4; no new synthesis."
+    }
+  ],
+  "sourcePathsAndNativeIdsIncluded": false,
+  "version": "0.17.0",
+  "pathBase": "directory_containing_manifest",
+  "productionProfileRelativeToSkillRoot": "references/a12-production-profile.json"
+}

@@ -31,8 +31,8 @@ _ALLOWED = {
         "id": "a12-reference-audio",
         "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a12-reference-audio.m4a",
         "filename": "a12-reference-audio.m4a",
-        "sha256": "015b54e1a18c2fb1d1940c1477d9fe7d810806c52ea3aa6c022032bf92032640",
-        "bytes": 562538,
+        "sha256": "d3c1326204853e4316c9cf3afbe2daad38552937aa3be5472597dc57fe56a743",
+        "bytes": 1370289,
     },
 }
 

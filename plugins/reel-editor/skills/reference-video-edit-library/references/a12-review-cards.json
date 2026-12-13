@@ -1,83 +1,304 @@
 {
   "id": "A12",
-  "version": "0.15.0",
-  "kind": "review_card_geometry_and_appearance_only",
+  "version": "0.17.0",
+  "kind": "approved_editable_review_slots",
   "canvas": {
     "width": 1080,
-    "height": 1920
+    "height": 1920,
+    "fps": 30,
+    "durationFrames": 1650,
+    "durationSeconds": 55
   },
-  "timeDomain": "source PTS seconds",
+  "timeDomain": "30fps_timeline_frames_end_exclusive",
+  "renderer": {
+    "entry": "assets/a12-approved/graphics/a12-review.tsx",
+    "runtime": "remotion",
+    "width": 600,
+    "height": 360,
+    "durationUs": 15000000,
+    "properties": [
+      {
+        "key": "author",
+        "label": "投稿者",
+        "defaultValue": "［確認済み投稿者］",
+        "type": "text"
+      },
+      {
+        "key": "date",
+        "label": "表示投稿日",
+        "defaultValue": "",
+        "type": "text"
+      },
+      {
+        "key": "excerpt",
+        "label": "原文抜粋",
+        "defaultValue": "［確認済み口コミ原文］",
+        "type": "text"
+      },
+      {
+        "key": "font",
+        "label": "書体",
+        "defaultValue": "Noto Sans JP",
+        "type": "font"
+      },
+      {
+        "key": "bodySize",
+        "label": "本文サイズ",
+        "type": "number",
+        "defaultValue": 36
+      },
+      {
+        "key": "avatarColor",
+        "label": "アイコン色",
+        "defaultValue": "#3374a9",
+        "type": "color"
+      },
+      {
+        "key": "layoutWidth",
+        "label": "カード幅",
+        "type": "number",
+        "defaultValue": 500
+      },
+      {
+        "key": "layoutHeight",
+        "label": "カード高さ",
+        "type": "number",
+        "defaultValue": 340
+      }
+    ],
+    "nativePropertySchema": [
+      {
+        "key": "author",
+        "label": "投稿者",
+        "defaultValue": "［確認済み投稿者］",
+        "type": "text"
+      },
+      {
+        "key": "date",
+        "label": "表示投稿日",
+        "defaultValue": "",
+        "type": "text"
+      },
+      {
+        "key": "excerpt",
+        "label": "原文抜粋",
+        "defaultValue": "［確認済み口コミ原文］",
+        "type": "text"
+      },
+      {
+        "key": "font",
+        "label": "書体",
+        "defaultValue": "Noto Sans JP",
+        "type": "font"
+      },
+      {
+        "key": "bodySize",
+        "label": "本文サイズ",
+        "type": "number",
+        "defaultValue": 30
+      },
+      {
+        "key": "avatarColor",
+        "label": "アイコン色",
+        "defaultValue": "#3374a9",
+        "type": "color"
+      },
+      {
+        "key": "layoutWidth",
+        "label": "カード幅",
+        "type": "number",
+        "defaultValue": 427
+      },
+      {
+        "key": "layoutHeight",
+        "label": "カード高さ",
+        "type": "number",
+        "defaultValue": 279
+      }
+    ],
+    "defaultPolicy": "Reusable property defaults match the approved first instance; always apply each saved cue/slot props. Native schema is retained separately as evidence."
+  },
+  "pathBase": "skill_root",
   "notes": [
-    "Six original white review cards appear in four stages. Content is not a reusable testimonial for another clinic.",
-    "Use current verified and permitted review content; preserve geometry/arrival order where it remains readable.",
-    "Do not imply the source review text is verified or applicable to the current clinic."
+    "Six cards in four arrival stages; source review claims/authors are not reusable across clinics.",
+    "Renderer draws exactly five stars. Use verified five-star reviews only, or explicitly adapt the rating drawing for the supplied genuine ratings.",
+    "Retain native 600x360 renderer / layoutWidth / layoutHeight / item transform math; changing only output bounds alters typography.",
+    "Missing real reviews require a stated change; do not invent reviews or silently fabricate six cards."
   ],
   "cards": [
     {
-      "index": 1,
-      "time": 26.275,
-      "box_xyxy": [
-        38,
-        513,
-        465,
-        792
-      ],
-      "white_ratio": 0.8186
+      "slot": 1,
+      "startFrame": 1236,
+      "durationFrames": 99,
+      "transform": {
+        "height": 340,
+        "left": 30,
+        "top": 300,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#3374a9",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
     },
     {
-      "index": 2,
-      "time": 26.275,
-      "box_xyxy": [
-        23,
-        1108,
-        621,
-        1466
-      ],
-      "white_ratio": 0.8282
+      "slot": 2,
+      "startFrame": 1236,
+      "durationFrames": 99,
+      "transform": {
+        "height": 340,
+        "left": 30,
+        "top": 1040,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#625383",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
     },
     {
-      "index": 3,
-      "time": 26.575,
-      "box_xyxy": [
-        585,
-        631,
-        1033,
-        839
-      ],
-      "white_ratio": 0.8575
+      "slot": 3,
+      "startFrame": 1245,
+      "durationFrames": 90,
+      "transform": {
+        "height": 340,
+        "left": 550,
+        "top": 300,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#c45d3a",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
     },
     {
-      "index": 4,
-      "time": 26.608333333333334,
-      "box_xyxy": [
-        525,
-        1501,
-        1062,
-        1689
-      ],
-      "white_ratio": 0.8554
+      "slot": 4,
+      "startFrame": 1246,
+      "durationFrames": 89,
+      "transform": {
+        "height": 340,
+        "left": 550,
+        "top": 1420,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#5b8b57",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
     },
     {
-      "index": 5,
-      "time": 26.908333333333335,
-      "box_xyxy": [
-        660,
-        294,
-        1050,
-        496
-      ],
-      "white_ratio": 0.86
+      "slot": 5,
+      "startFrame": 1255,
+      "durationFrames": 80,
+      "transform": {
+        "height": 340,
+        "left": 550,
+        "top": 1040,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#876c91",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
     },
     {
-      "index": 6,
-      "time": 26.908333333333335,
-      "box_xyxy": [
-        29,
-        1533,
-        449,
-        1710
-      ],
-      "white_ratio": 0.8623
+      "slot": 6,
+      "startFrame": 1255,
+      "durationFrames": 80,
+      "transform": {
+        "height": 340,
+        "left": 30,
+        "top": 1420,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#cf982f",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
     }
+  ],
+  "arrivalFrames": [
+    1236,
+    1245,
+    1246,
+    1255
   ]
 }

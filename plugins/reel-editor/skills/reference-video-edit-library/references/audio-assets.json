@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": "0.15.0",
+  "libraryVersion": "0.17.0",
   "purpose": "Public registered reference audio mixes for local reuse; no generation or authentication.",
   "assets": [
     {
@@ -34,14 +34,14 @@
       "pattern": "A12",
       "url": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a12-reference-audio.m4a",
       "filename": "a12-reference-audio.m4a",
-      "sha256": "015b54e1a18c2fb1d1940c1477d9fe7d810806c52ea3aa6c022032bf92032640",
-      "bytes": 562538,
+      "sha256": "d3c1326204853e4316c9cf3afbe2daad38552937aa3be5472597dc57fe56a743",
+      "bytes": 1370289,
       "role": "reference_audio_mix",
       "sourceSpecification": "a12-defaults.json#/audio",
-      "specificationVersion": "0.15.0",
+      "specificationVersion": "0.17.0",
       "independentMusic": false,
       "bundledPath": "assets/audio/a12-reference-audio.m4a",
-      "conditions": "Full source mix with narration; use only when the current script and current usage permission match. Not isolated BGM or separated speech. Changed clinic facts require matching changed speech. Song identity, third-party license and direct audition are unverified; do not infer a blanket reuse grant."
+      "conditions": "55-second approved reference mix with fixed generic narration and BGM. Reuse when the approved script is unchanged; clinic name/access are visual slots, no price is spoken. Independent narration and BGM are bundled in assets/a12-approved only for required audio changes. Do not layer them over this mix. Song identity and third-party terms are not inferred from asset recovery."
     }
   ],
   "otherPatterns": "No fixed public audio download is registered here for A01-A09. Follow the selected pattern and current supplied/licensed sources; never substitute A10/A11/A12 audio merely because it is cached.",

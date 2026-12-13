@@ -1,298 +1,398 @@
 {
-  "schema_version": 1,
-  "source": {
-    "filename": "copy_1196973D-2A94-439E-AA82-E1B60E48DF1D.mov",
-    "bytes": 67466632,
-    "sha256": "a589ae86a94181fa45b4cd310e2ea859a9166bc55d9c3e2a00fa57fa080bf744",
-    "duration_seconds": 35.175,
+  "schema_version": 2,
+  "id": "A12",
+  "version": "0.17.0",
+  "name": "施術方針・明るさ調整版（白明朝・縦書き）",
+  "executionRoute": "paradox_hook_treatment_story",
+  "reference": {
+    "fileName": "【A12】整体院福佳_明るさ調整版.mp4",
+    "sha256": "eb7aefc4b7dc403e76b95e6a6bec1ba0d1427d95fbdbac6574d43ffb7109ac8a",
+    "sizeBytes": 82864967,
+    "durationSeconds": 55,
+    "fps": 30,
+    "frameCount": 1650,
     "width": 1080,
     "height": 1920,
-    "video_codec": "h264",
-    "audio_codec": "aac",
-    "average_fps_rational": "42080/1407",
-    "time_domain": "source presentation timestamps"
+    "previewUrl": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a12-reference.mp4",
+    "previewNote": "Public preview is a compressed viewing copy; use the 1080x1920 production profile for rendering."
+  },
+  "source": {
+    "filename": "【A12】整体院福佳_明るさ調整版.mp4",
+    "bytes": 82864967,
+    "sha256": "eb7aefc4b7dc403e76b95e6a6bec1ba0d1427d95fbdbac6574d43ffb7109ac8a",
+    "duration_seconds": 55,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frame_count": 1650
   },
   "evidence": {
-    "visual": "full-video 1.5-second overview + targeted exact-time native frame inspections; whole-video white-pixel change scan; native ChatCut cut detection",
-    "cuts": "Native detector 1052frames + targeted boundaries; 14 visual source shots. 22.575 text change precedes 22.608333 picture cut by one frame.",
-    "captions": "18 primary cue groups; one group adds the second line at 7.333333. On-screen text manually transcribed from frames.",
-    "speech": "Local faster-whisper small model; raw output retained in a12-audio-reference.json. Contains recognition errors; not a manually verified verbatim transcript.",
-    "music_and_sfx": "No direct listening recorded. Tune identification, independent stems, BPM, sound-effect inventory, voice identity and third-party audio license remain unconfirmed.",
-    "font_identity": "Not recovered: no accessible original CapCut draft found in normal local paths. Candidate Noto Serif JP Black/Source Han Serif heavy is a reconstruction choice, not identified original."
+    "visual": "Source overview frames, retained full-resolution text frames and matching native production timeline.",
+    "native": "Recovered TSX, property schemas, cue positions, media settings and audio placement match the brightness-adjusted source record.",
+    "font": "Noto Serif JP weight900 is the saved native family; exact original font binary was not retained.",
+    "audio": "Exact exported AAC mix plus eight adopted narration clips and separated instrumental recovered. No new direct audition in the recovery audit."
   },
-  "persistent_overlays": {
-    "header": {
-      "text": "春日市　エクティブ整体院\nハローデイ春日店１Ｆ",
-      "placement": "top-left",
-      "observed_background_box_xyxy": [
-        26,
-        82,
-        765,
-        254
-      ],
-      "estimated_background": "black at about 60–70% opacity (reconstructed starting point)",
-      "foreground": "white heavy Mincho/serif with small dark offset shadow",
-      "approx_font_size_px": 60,
-      "start_seconds": 0,
-      "end_seconds": 35.175,
-      "variables": [
-        "地域",
-        "院名",
-        "アクセス/建物階"
-      ]
+  "persistent_overlays": [
+    {
+      "id": "header",
+      "start_frame": 0,
+      "end_frame_exclusive": 1650,
+      "text": "［院名］\n［確認済みアクセス］",
+      "replacement_required": true,
+      "props": {
+        "clinic": "［院名］\n［確認済みアクセス］",
+        "caution": "※効果には個人差があり全ての人に共通するものではありません",
+        "font": "Noto Serif JP",
+        "footerFont": "Noto Sans JP",
+        "size": 52,
+        "color": "#ffffff"
+      }
     },
-    "footer": {
+    {
+      "id": "footer",
+      "start_frame": 0,
+      "end_frame_exclusive": 1650,
       "text": "※効果には個人差があり全ての人に共通するものではありません",
-      "placement": "bottom centered, baseline near1815px, white small sans-serif with small dark shadow",
-      "approx_font_size_px": 28,
-      "approx_center": [
-        540,
-        1808
-      ],
-      "start_seconds": 0,
-      "end_seconds": 35.175
+      "replacement_required": false
     }
-  },
+  ],
   "typography": {
-    "main": "white bold Mincho/serif with substantial soft black shadow; no colored letter fills observed",
-    "font_candidate": "Noto Serif JP Black / Source Han Serif heavy, unverified identity",
-    "shadow_starting_point": {
-      "color": "#000000",
-      "opacity": 0.9,
-      "blur_radius_px": 14,
-      "offset_x_px": 0,
-      "offset_y_px": 2,
-      "note": "reconstructed starting point, not original setting; use multiple shadow layers only if comparison warrants"
+    "mainFamily": "Noto Serif JP",
+    "mainWeight": 900,
+    "horizontalSizePx": 100,
+    "verticalSizePx": 90,
+    "lineHeight": 1.15,
+    "verticalColumnGapFactor": 0.24,
+    "color": "#ffffff",
+    "shadow": "0px 2px 14px #000, 0px 2px 4px #000, 1px 0px 2px #000, -1px 0px 2px #000",
+    "horizontalTextBoxWidth": 1040,
+    "centerBox": {
+      "left": 0,
+      "topFormula": "centerY - 720",
+      "width": 1080,
+      "height": 1440
     },
-    "normal_alignment": "horizontal centered near x540/y960; exact group shifts and sizes vary",
-    "line_spacing": "Do not apply A08 8char/2line preset. Follow each original cue. Typical observed white-ink line gap 22–27px; horizontal line pitch ~96px for 90px candidate; condensed long cue pitch~83px."
+    "fontVerification": {
+      "familyInNativePropertySchema": true,
+      "familyConfirmedByChatCutCatalog": true,
+      "originalRenderedFontBinaryRecovered": false,
+      "bundledNotoSerifJPBlackByteIdentityToOriginalRender": "unverified",
+      "portableAction": "Use exact canonical family and verify glyph appearance in the current renderer; do not describe an OTF candidate as the recovered source binary."
+    }
   },
   "shots": [
     {
-      "id": "A12-S01",
-      "start_seconds": 0,
-      "end_seconds": 1.966667,
-      "role": "側臥位の骨盤・腰への施術",
-      "visual": "施術者の正面寄り、両手で腰・骨盤付近に触れて施術。本人と患者がともに入る。"
+      "scene_number": 1,
+      "start_frame": 0,
+      "end_frame_exclusive": 132,
+      "start_seconds": 0.0,
+      "end_seconds": 4.4,
+      "label": "施術導入",
+      "visual": "仰向けの患者の脚を保持し施術。顔はモザイク。"
     },
     {
-      "id": "A12-S02",
-      "start_seconds": 1.966667,
-      "end_seconds": 4.1,
-      "role": "側臥位の肩・上半身への施術",
-      "visual": "施術者を近く斜めから。患者の肩と腰へ手を当てる。"
+      "scene_number": 2,
+      "start_frame": 132,
+      "end_frame_exclusive": 270,
+      "start_seconds": 4.4,
+      "end_seconds": 9.0,
+      "label": "動作の確認",
+      "visual": "立位で前屈から後屈へ動く患者を後方から撮影。"
     },
     {
-      "id": "A12-S03",
-      "start_seconds": 4.1,
-      "end_seconds": 6.133333,
-      "role": "側臥位の骨盤・下肢への施術",
-      "visual": "横向き患者の骨盤・膝付近を支える。施術者上半身と患者の腰・脚を見せる。"
+      "scene_number": 3,
+      "start_frame": 270,
+      "end_frame_exclusive": 426,
+      "start_seconds": 9.0,
+      "end_seconds": 14.2,
+      "label": "施術方針",
+      "visual": "横向きの患者の肩・上半身へ手を当てて施術。顔はモザイク。"
     },
     {
-      "id": "A12-S04",
-      "start_seconds": 6.133333,
-      "end_seconds": 8,
-      "role": "四つ這いの動作確認",
-      "visual": "患者が手と膝でベッドを支え身体を上げ、施術者が側方から腰に触れる。"
+      "scene_number": 4,
+      "start_frame": 426,
+      "end_frame_exclusive": 635,
+      "start_seconds": 14.2,
+      "end_seconds": 21.166666666666668,
+      "label": "やめた施術の説明",
+      "visual": "仰向けの患者の膝・股関節を曲げ伸ばしする施術。"
     },
     {
-      "id": "A12-S05",
-      "start_seconds": 8,
-      "end_seconds": 9.4,
-      "role": "座位の足・膝の検査",
-      "visual": "座った患者の脚・足を施術者が支えて動作を確認する。"
+      "scene_number": 5,
+      "start_frame": 635,
+      "end_frame_exclusive": 690,
+      "start_seconds": 21.166666666666668,
+      "end_seconds": 23.0,
+      "label": "白黒から暗転",
+      "visual": "直前の施術映像が白黒になり暗転。縦書き「するのをやめました。」。"
     },
     {
-      "id": "A12-S06",
-      "start_seconds": 9.4,
-      "end_seconds": 12,
-      "role": "側臥位の脚への施術",
-      "visual": "横向き患者の脚を両手で支えながら施術。"
+      "scene_number": 6,
+      "start_frame": 690,
+      "end_frame_exclusive": 708,
+      "start_seconds": 23.0,
+      "end_seconds": 23.6,
+      "label": "黒画面の転換",
+      "visual": "黒背景。院情報・注記・「その分、とにかく話を聞きます。」が残る。"
     },
     {
-      "id": "A12-S07",
-      "start_seconds": 12,
-      "end_seconds": 17.441667,
-      "role": "立位検査→否定の暗転",
-      "visual": "患者が壁側を向いて立ち、施術者が低い姿勢で骨盤付近を確認。14.566667以降は同じ映像を白黒化し暗転、16.866667から黒画面「ただ」。"
+      "scene_number": 7,
+      "start_frame": 708,
+      "end_frame_exclusive": 792,
+      "start_seconds": 23.6,
+      "end_seconds": 26.4,
+      "label": "問診・相談",
+      "visual": "ベッドに座る患者へ施術者が向き合う相談場面。顔はモザイク。"
     },
     {
-      "id": "A12-S08",
-      "start_seconds": 17.441667,
-      "end_seconds": 18.875,
-      "role": "差込:室内で腰を押さえる女性",
-      "visual": "キッチンで背中を向けて腰に手を当てる、グレー系服＋黒パンツ。"
+      "scene_number": 8,
+      "start_frame": 792,
+      "end_frame_exclusive": 863,
+      "start_seconds": 26.4,
+      "end_seconds": 28.766666666666666,
+      "label": "痛い場所の確認",
+      "visual": "立位の患者が腰に手を当てて身体を曲げる。後方からの画。"
     },
     {
-      "id": "A12-S09",
-      "start_seconds": 18.875,
-      "end_seconds": 21.008333,
-      "role": "差込:屋外で腰を押さえる男性",
-      "visual": "屋外の壁沿い、青緑色の上着の男性が腰を押さえ前屈気味で歩く。"
+      "scene_number": 9,
+      "start_frame": 863,
+      "end_frame_exclusive": 999,
+      "start_seconds": 28.766666666666666,
+      "end_seconds": 33.3,
+      "label": "全身の評価",
+      "visual": "ベッドに座る患者の足・足首付近を施術者が低い位置で触れて確認。"
     },
     {
-      "id": "A12-S10",
-      "start_seconds": 21.008333,
-      "end_seconds": 22.608333,
-      "role": "差込:キッチンで腰を押さえる女性",
-      "visual": "グレー系上下の女性、背中向きで腰に両手を当てる。"
+      "scene_number": 10,
+      "start_frame": 999,
+      "end_frame_exclusive": 1119,
+      "start_seconds": 33.3,
+      "end_seconds": 37.3,
+      "label": "脊柱管狭窄症の説明画像",
+      "visual": "白地に腰椎・椎間板・神経を示す解剖イラスト。"
     },
     {
-      "id": "A12-S11",
-      "start_seconds": 22.608333,
-      "end_seconds": 24.941667,
-      "role": "仰臥位で腕の検査",
-      "visual": "患者の腕を上方へ伸ばし施術者が前腕・上腕を支える。右縦書きの不安訴求。"
+      "scene_number": 11,
+      "start_frame": 1119,
+      "end_frame_exclusive": 1155,
+      "start_seconds": 37.3,
+      "end_seconds": 38.5,
+      "label": "側弯症の説明画像",
+      "visual": "背面からの上半身・骨盤と横に曲がる脊柱の解剖イラスト。"
     },
     {
-      "id": "A12-S12",
-      "start_seconds": 24.941667,
-      "end_seconds": 28.608333,
-      "role": "仰臥位で脚の施術＋口コミ",
-      "visual": "施術者が患者の脚・膝を持って検査。後半に口コミ6枚を段階配置。"
+      "scene_number": 12,
+      "start_frame": 1155,
+      "end_frame_exclusive": 1236,
+      "start_seconds": 38.5,
+      "end_seconds": 41.2,
+      "label": "手術への不安",
+      "visual": "先の腰椎・神経のイラストに戻り、右列から読む縦書き2列。"
     },
     {
-      "id": "A12-S13",
-      "start_seconds": 28.608333,
-      "end_seconds": 31.641667,
-      "role": "ホワイトボードで説明",
-      "visual": "患者が手前、施術者が白板の横で説明して笑顔。中央「そんな」→縦書き理念。"
+      "scene_number": 13,
+      "start_frame": 1236,
+      "end_frame_exclusive": 1335,
+      "start_seconds": 41.2,
+      "end_seconds": 44.5,
+      "label": "口コミ",
+      "visual": "冒頭と同系統の仰向け施術映像に口コミ6枚が4段階で現れる。中央は「と諦める前に」。"
     },
     {
-      "id": "A12-S14",
-      "start_seconds": 31.641667,
-      "end_seconds": 35.175,
-      "role": "正面の笑顔・両手で下指し",
-      "visual": "施術者の正面立位。両手人差し指で下方を示して予約導線。"
+      "scene_number": 14,
+      "start_frame": 1335,
+      "end_frame_exclusive": 1497,
+      "start_seconds": 44.5,
+      "end_seconds": 49.9,
+      "label": "患者への姿勢",
+      "visual": "横向きの患者への施術映像。画面中央に右列から読む縦書き2列。"
+    },
+    {
+      "scene_number": 15,
+      "start_frame": 1497,
+      "end_frame_exclusive": 1650,
+      "start_seconds": 49.9,
+      "end_seconds": 55.0,
+      "label": "CTA",
+      "visual": "白壁前の施術者が両手を開いて上げる。下指差しではない。CTAが2段階で切り替わる。"
     }
   ],
-  "review_cards": [
-    {
-      "index": 1,
-      "time": 26.275,
-      "box_xyxy": [
-        38,
-        513,
-        465,
-        792
-      ],
-      "white_ratio": 0.8186
-    },
-    {
-      "index": 2,
-      "time": 26.275,
-      "box_xyxy": [
-        23,
-        1108,
-        621,
-        1466
-      ],
-      "white_ratio": 0.8282
-    },
-    {
-      "index": 3,
-      "time": 26.575,
-      "box_xyxy": [
-        585,
-        631,
-        1033,
-        839
-      ],
-      "white_ratio": 0.8575
-    },
-    {
-      "index": 4,
-      "time": 26.608333333333334,
-      "box_xyxy": [
-        525,
-        1501,
-        1062,
-        1689
-      ],
-      "white_ratio": 0.8554
-    },
-    {
-      "index": 5,
-      "time": 26.908333333333335,
-      "box_xyxy": [
-        660,
-        294,
-        1050,
-        496
-      ],
-      "white_ratio": 0.86
-    },
-    {
-      "index": 6,
-      "time": 26.908333333333335,
-      "box_xyxy": [
-        29,
-        1533,
-        449,
-        1710
-      ],
-      "white_ratio": 0.8623
-    }
-  ],
-  "remake_rules": [
-    "Preserve inverse hook→not relaxation→short duration→dark denial→ただ→symptom insertions→uncertainty→testimonial collage→philosophy→downward CTA.",
-    "Text and narration express the advertisement; do not auto-caption incidental treatment conversation.",
-    "Follow a12-defaults.json version 0.15.1 or later: preserve original text, wording, line breaks, order, visual design and source audio unless a change is explicitly requested. At script-only stage present the original on-screen text unchanged and list only requested replacements. Receiving an LP is for comparison, not permission to rewrite. Confirm only mismatched clinic facts before changing them or presenting them as facts of the current clinic.",
-    "Use matching new-clinic treatment footage for therapist scenes and appropriately authorized patient/stock footage for symptom inserts. Do not fabricate reviews or attribute original-clinic reviews to a different clinic.",
-    "Keep cut role and visible action; if source is inadequate, report the specific missing action and use suitable existing material only within actual user direction.",
-    "If words affecting original narration change, the original whole audio mix may conflict. Preserve original mixed audio only where authorized and text-compatible; otherwise use supplied revised narration plus a usable music track after scope confirmation. Never call an unseparated whole mix BGM-only.",
-    "No new paid generation from reference registration alone.",
-    "Visible reference text is baked in; new typography should be editable layers. The original file cannot provide a clean treatment background beneath its text."
-  ],
-  "limitations": [
-    "This is reference analysis and template registration evidence, not a newly edited patient/clinic ad or a different-user end-to-end test.",
-    "Font family, exact editor size/shadow values, and song/source stem identities remain unconfirmed.",
-    "Original on-screen testimonial names/text were not transcribed as reusable claims."
-  ],
-  "files": {
-    "cue_spec": "a12-script-reference.json",
-    "overview": "../assets/a12/overview.jpg",
-    "transition_details": "../assets/a12/transitions.jpg",
-    "raw_local_asr": "a12-audio-reference.json",
-    "reviews": "a12-review-cards.json"
-  },
-  "id": "A12",
-  "version": "0.15.0",
-  "name": "逆説フック・施術訴求（白明朝・縦書き）",
-  "executionRoute": "paradox_hook_treatment_story",
-  "reference": {
-    "filename": "copy_1196973D-2A94-439E-AA82-E1B60E48DF1D.mov",
-    "bytes": 67466632,
-    "sha256": "a589ae86a94181fa45b4cd310e2ea859a9166bc55d9c3e2a00fa57fa080bf744",
-    "duration_seconds": 35.175,
-    "width": 1080,
-    "height": 1920,
-    "video_codec": "h264",
-    "audio_codec": "aac",
-    "average_fps_rational": "42080/1407",
-    "time_domain": "source presentation timestamps",
-    "previewUrl": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a12-reference.mp4",
-    "previewSha256": "f7c5d3b9568ff8c40bcd4744f07eaea56ff60d08d04de00649bb746589fdec04",
-    "previewBytes": 20097011,
-    "previewRole": "Compressed viewing reference, not the original source file or editable project",
-    "posterUrl": "https://seitai-reel-library.ryo60129109.chatgpt.site/assets/a12-poster.jpg",
-    "posterSha256": "933570295383efc11038c918a001ff331398dd8594c2707310e1a51a8df0fa65"
+  "review_cards": {
+    "count": 6,
+    "spec": "a12-review-cards.json",
+    "arrival_frames": [
+      1236,
+      1245,
+      1246,
+      1255
+    ]
   },
   "audio": {
-    "reference": "a12-defaults.json#/audio",
-    "kind": "reference_audio_mix",
-    "directAudition": false,
-    "independentBgm": false
+    "spec": "a12-audio-reference.json",
+    "primary": "assets/a12-approved/audio/a12-approved-reference-mix.m4a",
+    "voice": "Morgan",
+    "newGenerationRequiredForUnchangedScript": false
   },
-  "productionDefaults": "a12-defaults.json",
+  "productionDefaults": {
+    "id": "A12",
+    "version": "0.17.0",
+    "name": "施術方針・明るさ調整版（白明朝・縦書き）",
+    "executionRoute": "paradox_hook_treatment_story",
+    "readFirst": [
+      "a12-defaults.json",
+      "a12-script-reference.json",
+      "a12-production-profile.json"
+    ],
+    "details": "a12.md",
+    "analysis": "a12.json",
+    "approvedWorkflow": "a12-approved-workflow.md",
+    "workflow": {
+      "default": "55秒の明るさ調整版の台本・文字・カット・音源を再利用し、院名・アクセスと今回の実写・口コミをクライアントに合わせる。本文をLPから新作しない。",
+      "scriptOnly": "まず台本だけの指定時は原文と店舗情報の差し替え表、必要素材一覧まで。素材が届いていても先に編集を始めない。",
+      "alreadyReady": "台本・素材・編集指示が既にそろっていれば重複承認不要。見本登録のみならLP不要。",
+      "inputs": [
+        "今回のLPまたは確認済み院名・アクセス",
+        "今回の施術・動作確認・相談・本人案内の素材動画",
+        "今回の実際の口コミ6件（同じ6枚構成にする場合）"
+      ],
+      "storyOrder": [
+        "その場の改善にこだわるのをやめました",
+        "施術方針とやめた施術",
+        "白黒フェードと短い黒画面",
+        "問診と全身評価",
+        "脊柱管狭窄症・側弯症の説明画像",
+        "手術への不安と口コミ6枚",
+        "痛みと患者への姿勢",
+        "両手を開く本人映像と下のリンクへの案内"
+      ],
+      "changePolicy": "固定本文と見た目は変更指示がない限り維持。院名・アクセスは今回の確認情報へ差し替える。本文と今回の施術方針・症状に矛盾がある部分だけ先に示す。",
+      "initialPrice": "この見本に初回料金は表示されない。料金掲載の指定がある場合だけ今回の確認済み料金・条件と追加位置を示す。旧見本の価格は使わない。"
+    },
+    "picture": {
+      "canvas": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "durationFrames": 1650,
+        "durationSeconds": 55
+      },
+      "referenceDurationSec": 55,
+      "referenceSourceFrameCount": 1650,
+      "sourceVideoItemCount": 11,
+      "illustrationItemCount": 3,
+      "visualStateCount": 15,
+      "timingProfile": "a12-production-profile.json",
+      "materialSelection": "素材の実動作と文意を照合し、保存した場面順・長さ・画角を基準にする。空室や動作途中だけの場面で埋めない。",
+      "sourceInPolicy": "referenceSourceInUs は見本の値。別素材の採用区間は実際に確認して決める。",
+      "brightness": "元の明るさ補正値を保存済み。別素材では同じ見え方になるよう必要な微調整だけ行う。",
+      "faceMosaic": "新素材の顔位置を追って調整する。旧モザイク座標の一律流用はしない。"
+    },
+    "caption": {
+      "basis": "Recovered editable TSX and native property/timing values.",
+      "rendererProfile": "a12-production-profile.json",
+      "fontFamily": "Noto Serif JP",
+      "weight": 900,
+      "horizontalSizePx": 100,
+      "verticalSizePx": 90,
+      "lineHeight": 1.15,
+      "verticalColumnGapFactor": 0.24,
+      "color": "#ffffff",
+      "shadow": "0px 2px 14px #000, 0px 2px 4px #000, 1px 0px 2px #000, -1px 0px 2px #000",
+      "linePolicy": "原文・改行・縦書き列・表示順を固定。A08の8文字・2行制限を適用しない。",
+      "editability": "本文・院情報帯・口コミを個別の編集可能レイヤーにする。焼き込み見本上の文字置換で済ませない。",
+      "fontVerification": {
+        "familyInNativePropertySchema": true,
+        "familyConfirmedByChatCutCatalog": true,
+        "originalRenderedFontBinaryRecovered": false,
+        "bundledNotoSerifJPBlackByteIdentityToOriginalRender": "unverified",
+        "portableAction": "Use exact canonical family and verify glyph appearance in the current renderer; do not describe an OTF candidate as the recovered source binary."
+      }
+    },
+    "audio": {
+      "file": "assets/a12-approved/audio/a12-approved-reference-mix.m4a",
+      "role": "unchanged_reference_full_mix",
+      "startFrame": 0,
+      "durationFrames": 1650,
+      "sourceInUs": 0,
+      "useWhen": "Reference script is unchanged. Preserve this exact exported full mix.",
+      "verification": "Copied AAC stream from the byte-identical approved reference; extraction and hash verification are recorded by the main task.",
+      "avoidDoublePlayback": "Use this mix alone; do not simultaneously place the auxiliary narration/BGM items."
+    },
+    "clientVariables": {
+      "clinicName": {
+        "required": true,
+        "target": "clinicBanner.props.clinic line 1",
+        "source": "current LP or confirmed client information"
+      },
+      "access": {
+        "required": true,
+        "target": "clinicBanner.props.clinic line 2",
+        "source": "current LP or confirmed client information",
+        "unknownPolicy": "Ask only for the missing access information; do not reuse source clinic access."
+      },
+      "initialPrice": {
+        "displayedInReference": false,
+        "value": null,
+        "addOnlyWhenRequested": true,
+        "source": "confirmed client initial fee, tax status, offer conditions and validity",
+        "rule": "Do not insert the legacy price or invent a price slot. If price display is requested, show the proposed insertion with the script; keep other cues unchanged."
+      },
+      "reviews": {
+        "requiredForExactSixCardSequence": 6,
+        "source": "current clinic verified reviews with author/date/excerpt/rating/source",
+        "missingPolicy": "Report missing real review assets; never invent text or duplicate the source clinic reviews. Any reduced-card or omitted-card version is an explicit variation."
+      },
+      "currentClinicFootage": {
+        "required": true,
+        "countOfTimelineVideoItems": 11,
+        "source": "current submitted treatment, movement evaluation, consultation and presenter footage"
+      },
+      "bookingDestination": {
+        "source": "current client booking/LP destination",
+        "visibleReferenceText": "今すぐ下のリンクを\nクリック",
+        "literalUrlShown": false
+      }
+    },
+    "perProductionChecks": [
+      "本文18区間の文字・位置・改行・縦書き・タイミング",
+      "白黒フェード・18フレーム黒画面・画像3区間・口コミ4段階",
+      "院名・アクセス・実口コミ・予約先の新店舗との一致",
+      "現在素材の顔モザイクと文字の読みやすさ",
+      "完成ミックスの二重再生がないことと終端",
+      "ChatCut DesktopからのローカルMP4保存・再生確認"
+    ],
+    "verification": {
+      "nativeSourceRecovered": true,
+      "textCues": 18,
+      "editableRenderers": 3,
+      "referenceVideoVerifiedByHash": true,
+      "newClientEndToEndTest": false,
+      "otherComputerTest": false
+    }
+  },
+  "files": {
+    "productionProfile": "a12-production-profile.json",
+    "script": "a12-script-reference.json",
+    "reviewCards": "a12-review-cards.json",
+    "audio": "a12-audio-reference.json",
+    "assetManifest": "../assets/a12-approved/asset-manifest.json",
+    "workflow": "a12-approved-workflow.md"
+  },
+  "limitations": [
+    "New-client actual footage, verified reviews and clinic facts are required for the final production.",
+    "Original font binary identity and another-PC rendered output are not certified by source recovery.",
+    "The full reference MP4 is flattened; the reusable TSX layers and source assets are separately included."
+  ],
   "verification": {
-    "referenceVisualAnalysis": true,
-    "originalFontIdentified": false,
-    "originalProjectRecovered": false,
-    "directAudioAudition": false,
-    "newMaterialChatCutComposition": false,
-    "newMaterialMp4": false,
-    "otherUserEndToEnd": false
+    "nativeSourceRecovered": true,
+    "textCues": 18,
+    "editableRenderers": 3,
+    "referenceVideoVerifiedByHash": true,
+    "newClientEndToEndTest": false,
+    "otherComputerTest": false
+  },
+  "legacyReplaced": {
+    "active": false,
+    "note": "The prior approximately35-second A12 is superseded. Do not use its hook, clinic facts, price, timing or audio as active defaults."
   }
 }

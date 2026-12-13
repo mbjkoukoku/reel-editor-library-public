@@ -1,0 +1,1952 @@
+{
+  "schemaVersion": 1,
+  "pattern": "A12",
+  "baseline": "approved_brightness_adjusted_55_second_reference",
+  "sourceEvidence": "Recovered saved native timeline, MG property schemas, original TSX entries, and production export verification records.",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationFrames": 1650,
+    "durationSeconds": 55
+  },
+  "referenceMedia": {
+    "bytes": 82864967,
+    "md5": "7f8b1e4a73bb941fc4ab0cef117733b9",
+    "sha256": "eb7aefc4b7dc403e76b95e6a6bec1ba0d1427d95fbdbac6574d43ffb7109ac8a",
+    "sha256Evidence": "Original upload and retained recovery independently hashed with matching size, SHA-256 and production-record MD5.",
+    "fileName": "【A12】整体院福佳_明るさ調整版.mp4"
+  },
+  "renderers": {
+    "text": {
+      "entry": "assets/a12-approved/graphics/a12-text.tsx",
+      "runtime": "remotion",
+      "width": 1080,
+      "height": 1920,
+      "durationUs": 60000000,
+      "properties": [
+        {
+          "key": "text",
+          "label": "本文（原文保持）",
+          "defaultValue": "その場の改善に\nこだわるのを\nやめました。",
+          "type": "text"
+        },
+        {
+          "key": "font",
+          "label": "見本の保存書体",
+          "defaultValue": "Noto Serif JP",
+          "type": "font"
+        },
+        {
+          "key": "fontSize",
+          "label": "文字サイズ",
+          "type": "number",
+          "defaultValue": 100
+        },
+        {
+          "key": "lineHeight",
+          "label": "行間",
+          "type": "number",
+          "defaultValue": 1.15
+        },
+        {
+          "key": "centerY",
+          "label": "中央Y",
+          "type": "number",
+          "defaultValue": 960
+        },
+        {
+          "key": "vertical",
+          "label": "縦書き・右列から",
+          "defaultValue": false,
+          "type": "boolean"
+        },
+        {
+          "key": "color",
+          "label": "文字色",
+          "defaultValue": "#ffffff",
+          "type": "color"
+        },
+        {
+          "key": "shadowBlur",
+          "label": "黒影のぼかし",
+          "type": "number",
+          "defaultValue": 14
+        }
+      ],
+      "nativePropertySchema": [
+        {
+          "key": "text",
+          "label": "本文（原文保持）",
+          "defaultValue": "その場の改善に\nこだわるのをやめました。",
+          "type": "text"
+        },
+        {
+          "key": "font",
+          "label": "再構成候補書体",
+          "defaultValue": "Noto Serif JP",
+          "type": "font"
+        },
+        {
+          "key": "fontSize",
+          "label": "文字サイズ",
+          "type": "number",
+          "defaultValue": 90
+        },
+        {
+          "key": "lineHeight",
+          "label": "行間",
+          "type": "number",
+          "defaultValue": 1.15
+        },
+        {
+          "key": "centerY",
+          "label": "中央Y",
+          "type": "number",
+          "defaultValue": 960
+        },
+        {
+          "key": "vertical",
+          "label": "縦書き・右列から",
+          "defaultValue": false,
+          "type": "boolean"
+        },
+        {
+          "key": "color",
+          "label": "文字色",
+          "defaultValue": "#ffffff",
+          "type": "color"
+        },
+        {
+          "key": "shadowBlur",
+          "label": "黒影のぼかし",
+          "type": "number",
+          "defaultValue": 14
+        }
+      ],
+      "defaultPolicy": "Reusable property defaults match the approved first instance; always apply each saved cue/slot props. Native schema is retained separately as evidence."
+    },
+    "clinic": {
+      "entry": "assets/a12-approved/graphics/a12-clinic.tsx",
+      "runtime": "remotion",
+      "width": 1080,
+      "height": 1920,
+      "durationUs": 90000000,
+      "properties": [
+        {
+          "key": "clinic",
+          "label": "院情報",
+          "defaultValue": "［院名］\n［確認済みアクセス］",
+          "type": "text"
+        },
+        {
+          "key": "caution",
+          "label": "注意文",
+          "defaultValue": "※効果には個人差があり全ての人に共通するものではありません",
+          "type": "text"
+        },
+        {
+          "key": "font",
+          "label": "明朝",
+          "defaultValue": "Noto Serif JP",
+          "type": "font"
+        },
+        {
+          "key": "footerFont",
+          "label": "注意文書体",
+          "defaultValue": "Noto Sans JP",
+          "type": "font"
+        },
+        {
+          "key": "size",
+          "label": "院情報サイズ",
+          "type": "number",
+          "defaultValue": 52
+        },
+        {
+          "key": "color",
+          "label": "文字色",
+          "defaultValue": "#ffffff",
+          "type": "color"
+        }
+      ],
+      "nativePropertySchema": [
+        {
+          "key": "clinic",
+          "label": "院情報",
+          "defaultValue": "［院名］\n［確認済みアクセス］",
+          "type": "text"
+        },
+        {
+          "key": "caution",
+          "label": "注意文",
+          "defaultValue": "※効果には個人差があり全ての人に共通するものではありません",
+          "type": "text"
+        },
+        {
+          "key": "font",
+          "label": "明朝",
+          "defaultValue": "Noto Serif JP",
+          "type": "font"
+        },
+        {
+          "key": "footerFont",
+          "label": "注意文書体",
+          "defaultValue": "Noto Sans JP",
+          "type": "font"
+        },
+        {
+          "key": "size",
+          "label": "院情報サイズ",
+          "type": "number",
+          "defaultValue": 52
+        },
+        {
+          "key": "color",
+          "label": "文字色",
+          "defaultValue": "#ffffff",
+          "type": "color"
+        }
+      ],
+      "defaultPolicy": "Reusable property defaults match the approved first instance; always apply each saved cue/slot props. Native schema is retained separately as evidence."
+    },
+    "review": {
+      "entry": "assets/a12-approved/graphics/a12-review.tsx",
+      "runtime": "remotion",
+      "width": 600,
+      "height": 360,
+      "durationUs": 15000000,
+      "properties": [
+        {
+          "key": "author",
+          "label": "投稿者",
+          "defaultValue": "［確認済み投稿者］",
+          "type": "text"
+        },
+        {
+          "key": "date",
+          "label": "表示投稿日",
+          "defaultValue": "",
+          "type": "text"
+        },
+        {
+          "key": "excerpt",
+          "label": "原文抜粋",
+          "defaultValue": "［確認済み口コミ原文］",
+          "type": "text"
+        },
+        {
+          "key": "font",
+          "label": "書体",
+          "defaultValue": "Noto Sans JP",
+          "type": "font"
+        },
+        {
+          "key": "bodySize",
+          "label": "本文サイズ",
+          "type": "number",
+          "defaultValue": 36
+        },
+        {
+          "key": "avatarColor",
+          "label": "アイコン色",
+          "defaultValue": "#3374a9",
+          "type": "color"
+        },
+        {
+          "key": "layoutWidth",
+          "label": "カード幅",
+          "type": "number",
+          "defaultValue": 500
+        },
+        {
+          "key": "layoutHeight",
+          "label": "カード高さ",
+          "type": "number",
+          "defaultValue": 340
+        }
+      ],
+      "nativePropertySchema": [
+        {
+          "key": "author",
+          "label": "投稿者",
+          "defaultValue": "［確認済み投稿者］",
+          "type": "text"
+        },
+        {
+          "key": "date",
+          "label": "表示投稿日",
+          "defaultValue": "",
+          "type": "text"
+        },
+        {
+          "key": "excerpt",
+          "label": "原文抜粋",
+          "defaultValue": "［確認済み口コミ原文］",
+          "type": "text"
+        },
+        {
+          "key": "font",
+          "label": "書体",
+          "defaultValue": "Noto Sans JP",
+          "type": "font"
+        },
+        {
+          "key": "bodySize",
+          "label": "本文サイズ",
+          "type": "number",
+          "defaultValue": 30
+        },
+        {
+          "key": "avatarColor",
+          "label": "アイコン色",
+          "defaultValue": "#3374a9",
+          "type": "color"
+        },
+        {
+          "key": "layoutWidth",
+          "label": "カード幅",
+          "type": "number",
+          "defaultValue": 427
+        },
+        {
+          "key": "layoutHeight",
+          "label": "カード高さ",
+          "type": "number",
+          "defaultValue": 279
+        }
+      ],
+      "defaultPolicy": "Reusable property defaults match the approved first instance; always apply each saved cue/slot props. Native schema is retained separately as evidence."
+    }
+  },
+  "typography": {
+    "mainFamily": "Noto Serif JP",
+    "mainWeight": 900,
+    "horizontalSizePx": 100,
+    "verticalSizePx": 90,
+    "lineHeight": 1.15,
+    "verticalColumnGapFactor": 0.24,
+    "color": "#ffffff",
+    "shadow": "0px 2px 14px #000, 0px 2px 4px #000, 1px 0px 2px #000, -1px 0px 2px #000",
+    "horizontalTextBoxWidth": 1040,
+    "centerBox": {
+      "left": 0,
+      "topFormula": "centerY - 720",
+      "width": 1080,
+      "height": 1440
+    },
+    "fontVerification": {
+      "familyInNativePropertySchema": true,
+      "familyConfirmedByChatCutCatalog": true,
+      "originalRenderedFontBinaryRecovered": false,
+      "bundledNotoSerifJPBlackByteIdentityToOriginalRender": "unverified",
+      "portableAction": "Use exact canonical family and verify glyph appearance in the current renderer; do not describe an OTF candidate as the recovered source binary."
+    }
+  },
+  "clinicBanner": {
+    "placement": {
+      "startFrame": 0,
+      "durationFrames": 1650,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0
+    },
+    "props": {
+      "clinic": "［院名］\n［確認済みアクセス］",
+      "caution": "※効果には個人差があり全ての人に共通するものではありません",
+      "font": "Noto Serif JP",
+      "footerFont": "Noto Sans JP",
+      "size": 52,
+      "color": "#ffffff"
+    },
+    "rectangle": {
+      "left": 26,
+      "top": 82,
+      "width": 739,
+      "height": 172,
+      "backgroundColor": "rgba(0,0,0,0.66)",
+      "padding": "14px 20px",
+      "boxSizing": "border-box"
+    },
+    "fontSizePx": 52,
+    "fontWeight": 900,
+    "lineHeight": 1.12,
+    "textShadow": "0 2px 3px #000",
+    "footer": {
+      "left": 0,
+      "top": 1787,
+      "width": 1080,
+      "font": "Noto Sans JP",
+      "fontSizePx": 28,
+      "lineHeight": 1.3,
+      "textShadow": "0 1px 3px #000"
+    }
+  },
+  "fontAssets": {
+    "serifBlackRelativeToSkillRoot": "assets/a08-fonts/NotoSerifJP-Black.otf",
+    "licenseRelativeToSkillRoot": "assets/a08-fonts/NotoSerifJP-Black-LICENSE.txt",
+    "binaryRole": "Existing same-family weight-900 asset; exact binary identity to the original native render remains unverified.",
+    "duplicateFontCopyCreated": false
+  },
+  "defaultAudio": {
+    "file": "assets/a12-approved/audio/a12-approved-reference-mix.m4a",
+    "role": "unchanged_reference_full_mix",
+    "startFrame": 0,
+    "durationFrames": 1650,
+    "sourceInUs": 0,
+    "useWhen": "Reference script is unchanged. Preserve this exact exported full mix.",
+    "verification": "Copied AAC stream from the byte-identical approved reference; extraction and hash verification are recorded by the main task.",
+    "avoidDoublePlayback": "Use this mix alone; do not simultaneously place the auxiliary narration/BGM items."
+  },
+  "textCues": [
+    {
+      "cue": 1,
+      "startFrame": 0,
+      "durationFrames": 132,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "その場の改善に\nこだわるのを\nやめました。",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 2,
+      "startFrame": 132,
+      "durationFrames": 90,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "なぜなら、その場で\n結果を出すのは",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 3,
+      "startFrame": 222,
+      "durationFrames": 48,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "当たり前だからです",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 4,
+      "startFrame": 270,
+      "durationFrames": 69,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "私が目指す整体は",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 5,
+      "startFrame": 339,
+      "durationFrames": 87,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "好きなことを\n思いっきりできる体",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 6,
+      "startFrame": 426,
+      "durationFrames": 135,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "だから、その場の\n結果を出すためだけの\n施術、",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 7,
+      "startFrame": 561,
+      "durationFrames": 74,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "気持ちよければOKな\nマッサージを",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 8,
+      "startFrame": 635,
+      "durationFrames": 55,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "するのをやめました。",
+        "font": "Noto Serif JP",
+        "fontSize": 90,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": true,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 9,
+      "startFrame": 690,
+      "durationFrames": 102,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "その分、\nとにかく話を聞きます。",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 10,
+      "startFrame": 792,
+      "durationFrames": 71,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "痛い場所のみ\nじゃなく、",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 11,
+      "startFrame": 863,
+      "durationFrames": 136,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "全身から評価して\nあなたの原因を\n見つけ出します。",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 12,
+      "startFrame": 999,
+      "durationFrames": 120,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "もしあなたが\n脊柱管狭窄症、",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 13,
+      "startFrame": 1119,
+      "durationFrames": 36,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "側弯症で",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 14,
+      "startFrame": 1155,
+      "durationFrames": 81,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "もう手術しか\nないのかな…",
+        "font": "Noto Serif JP",
+        "fontSize": 90,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": true,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 15,
+      "startFrame": 1236,
+      "durationFrames": 99,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "と諦める前に",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 850,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 16,
+      "startFrame": 1335,
+      "durationFrames": 162,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "痛みに本気で向き合う、\n患者さんと本気で向き合う、",
+        "font": "Noto Serif JP",
+        "fontSize": 90,
+        "lineHeight": 1.15,
+        "centerY": 960,
+        "vertical": true,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 17,
+      "startFrame": 1497,
+      "durationFrames": 78,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "整体院に興味が\nある方は",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 1015,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    },
+    {
+      "cue": 18,
+      "startFrame": 1575,
+      "durationFrames": 75,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "text": "今すぐ下のリンクを\nクリック",
+        "font": "Noto Serif JP",
+        "fontSize": 100,
+        "lineHeight": 1.15,
+        "centerY": 1015,
+        "vertical": false,
+        "color": "#ffffff",
+        "shadowBlur": 14
+      }
+    }
+  ],
+  "reviewSlots": [
+    {
+      "slot": 1,
+      "startFrame": 1236,
+      "durationFrames": 99,
+      "transform": {
+        "height": 340,
+        "left": 30,
+        "top": 300,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#3374a9",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
+    },
+    {
+      "slot": 2,
+      "startFrame": 1236,
+      "durationFrames": 99,
+      "transform": {
+        "height": 340,
+        "left": 30,
+        "top": 1040,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#625383",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
+    },
+    {
+      "slot": 3,
+      "startFrame": 1245,
+      "durationFrames": 90,
+      "transform": {
+        "height": 340,
+        "left": 550,
+        "top": 300,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#c45d3a",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
+    },
+    {
+      "slot": 4,
+      "startFrame": 1246,
+      "durationFrames": 89,
+      "transform": {
+        "height": 340,
+        "left": 550,
+        "top": 1420,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#5b8b57",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
+    },
+    {
+      "slot": 5,
+      "startFrame": 1255,
+      "durationFrames": 80,
+      "transform": {
+        "height": 340,
+        "left": 550,
+        "top": 1040,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#876c91",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
+    },
+    {
+      "slot": 6,
+      "startFrame": 1255,
+      "durationFrames": 80,
+      "transform": {
+        "height": 340,
+        "left": 30,
+        "top": 1420,
+        "width": 500
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": false,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "props": {
+        "author": "［確認済み投稿者］",
+        "date": "",
+        "excerpt": "［確認済み口コミ原文］",
+        "font": "Noto Sans JP",
+        "bodySize": 36,
+        "avatarColor": "#cf982f",
+        "layoutWidth": 500,
+        "layoutHeight": 340
+      },
+      "verifiedFiveStarReviewRequired": true
+    }
+  ],
+  "cuts": [
+    {
+      "cut": 1,
+      "startFrame": 0,
+      "durationFrames": 132,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "role": "hook_treatment",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 200000,
+      "speed": {
+        "mode": "constant",
+        "rate": 1
+      },
+      "referenceColorGrade": {
+        "enabled": true,
+        "corrections": [
+          {
+            "basicEnabled": true,
+            "exposure": 0.5,
+            "highlights": -0.18,
+            "shadows": 0.24,
+            "enabled": true
+          }
+        ]
+      },
+      "referenceMosaic": [
+        {
+          "durationFrames": 132,
+          "startFrame": 0,
+          "propertyOverrides": {
+            "center_x": 0.12,
+            "center_y": 0.82,
+            "width_ratio": 0.3,
+            "height_ratio": 0.31,
+            "block_size": 44,
+            "feather": 2
+          },
+          "enabled": true
+        }
+      ],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "仰向けの患者の脚を保持し施術。顔はモザイク。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    },
+    {
+      "cut": 2,
+      "startFrame": 132,
+      "durationFrames": 138,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "role": "reason_explanation",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 1400000,
+      "speed": {
+        "mode": "constant",
+        "rate": 1
+      },
+      "referenceColorGrade": {
+        "enabled": true,
+        "corrections": [
+          {
+            "basicEnabled": true,
+            "exposure": 0.24,
+            "highlights": -0.12,
+            "shadows": 0.12,
+            "enabled": true
+          }
+        ]
+      },
+      "referenceMosaic": [],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "立位で前屈から後屈へ動く患者を後方から撮影。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    },
+    {
+      "cut": 3,
+      "startFrame": 270,
+      "durationFrames": 156,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "role": "treatment_goal",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 500000,
+      "speed": {
+        "mode": "constant",
+        "rate": 1
+      },
+      "referenceColorGrade": {
+        "enabled": true,
+        "corrections": [
+          {
+            "basicEnabled": true,
+            "exposure": 0.25,
+            "highlights": -0.12,
+            "shadows": 0.18,
+            "enabled": true
+          }
+        ]
+      },
+      "referenceMosaic": [
+        {
+          "durationFrames": 156,
+          "startFrame": 0,
+          "propertyOverrides": {
+            "center_x": 0.2,
+            "center_y": 0.75,
+            "width_ratio": 0.4,
+            "height_ratio": 0.25,
+            "block_size": 44,
+            "feather": 2
+          },
+          "enabled": true
+        }
+      ],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "横向きの患者の肩・上半身へ手を当てて施術。顔はモザイク。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    },
+    {
+      "cut": 4,
+      "startFrame": 426,
+      "durationFrames": 209,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "role": "treatment_explanation",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 500000,
+      "speed": {
+        "mode": "constant",
+        "rate": 1
+      },
+      "referenceColorGrade": {
+        "enabled": true,
+        "corrections": [
+          {
+            "basicEnabled": true,
+            "exposure": 0.44,
+            "highlights": -0.18,
+            "shadows": 0.24,
+            "enabled": true
+          }
+        ]
+      },
+      "referenceMosaic": [
+        {
+          "durationFrames": 209,
+          "startFrame": 0,
+          "propertyOverrides": {
+            "center_x": 0.88,
+            "center_y": 0.83,
+            "width_ratio": 0.3,
+            "height_ratio": 0.28,
+            "block_size": 44,
+            "feather": 2
+          },
+          "enabled": true
+        }
+      ],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "仰向けの患者の膝・股関節を曲げ伸ばしする施術。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    },
+    {
+      "cut": 5,
+      "startFrame": 635,
+      "durationFrames": 55,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 48,
+      "role": "monochrome_treatment_fade_to_black",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 7466666.6667,
+      "speed": {
+        "mode": "constant",
+        "rate": 1
+      },
+      "referenceColorGrade": {
+        "enabled": true,
+        "corrections": [
+          {
+            "basicEnabled": true,
+            "exposure": 0.44,
+            "highlights": -0.18,
+            "shadows": 0.24,
+            "saturation": 0,
+            "enabled": true
+          }
+        ]
+      },
+      "referenceMosaic": [
+        {
+          "durationFrames": 55,
+          "startFrame": 0,
+          "propertyOverrides": {
+            "center_x": 0.88,
+            "center_y": 0.83,
+            "width_ratio": 0.3,
+            "height_ratio": 0.28,
+            "block_size": 44,
+            "feather": 2
+          },
+          "enabled": true
+        }
+      ],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "直前の施術映像が白黒になり暗転。縦書き「するのをやめました。」。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    },
+    {
+      "cut": 6,
+      "startFrame": 708,
+      "durationFrames": 84,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "role": "listening_consultation",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 1000000,
+      "speed": {
+        "mode": "constant",
+        "rate": 1
+      },
+      "referenceMosaic": [
+        {
+          "durationFrames": 84,
+          "startFrame": 0,
+          "propertyOverrides": {
+            "center_x": 0.68,
+            "center_y": 0.34,
+            "width_ratio": 0.42,
+            "height_ratio": 0.3,
+            "block_size": 44,
+            "feather": 2
+          },
+          "enabled": true
+        }
+      ],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "ベッドに座る患者へ施術者が向き合う相談場面。顔はモザイク。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    },
+    {
+      "cut": 7,
+      "startFrame": 792,
+      "durationFrames": 71,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "role": "symptom_evaluation",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 500000,
+      "speed": {
+        "mode": "constant",
+        "rate": 1
+      },
+      "referenceColorGrade": {
+        "enabled": true,
+        "corrections": [
+          {
+            "basicEnabled": true,
+            "exposure": 0.22,
+            "highlights": -0.1,
+            "shadows": 0.12,
+            "enabled": true
+          }
+        ]
+      },
+      "referenceMosaic": [],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "立位の患者が腰に手を当てて身体を曲げる。後方からの画。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    },
+    {
+      "cut": 8,
+      "startFrame": 863,
+      "durationFrames": 136,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "role": "whole_body_evaluation",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 1000000,
+      "speed": {
+        "mode": "constant",
+        "rate": 1
+      },
+      "referenceColorGrade": {
+        "enabled": true,
+        "corrections": [
+          {
+            "basicEnabled": true,
+            "exposure": 0.16,
+            "highlights": -0.1,
+            "shadows": 0.1,
+            "enabled": true
+          }
+        ]
+      },
+      "referenceMosaic": [
+        {
+          "durationFrames": 136,
+          "startFrame": 0,
+          "propertyOverrides": {
+            "center_x": 0.01,
+            "center_y": 0.12,
+            "width_ratio": 0.16,
+            "height_ratio": 0.25,
+            "block_size": 44,
+            "feather": 2
+          },
+          "enabled": true
+        }
+      ],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "ベッドに座る患者の足・足首付近を施術者が低い位置で触れて確認。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    },
+    {
+      "cut": 9,
+      "startFrame": 1236,
+      "durationFrames": 99,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "role": "treatment_with_review_cards",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 1200000,
+      "speed": {
+        "mode": "constant",
+        "rate": 1
+      },
+      "referenceColorGrade": {
+        "enabled": true,
+        "corrections": [
+          {
+            "basicEnabled": true,
+            "exposure": 0.5,
+            "highlights": -0.18,
+            "shadows": 0.24,
+            "enabled": true
+          }
+        ]
+      },
+      "referenceMosaic": [
+        {
+          "durationFrames": 99,
+          "startFrame": 0,
+          "propertyOverrides": {
+            "center_x": 0.12,
+            "center_y": 0.82,
+            "width_ratio": 0.3,
+            "height_ratio": 0.31,
+            "block_size": 44,
+            "feather": 2
+          },
+          "enabled": true
+        }
+      ],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "冒頭と同系統の仰向け施術映像に口コミ6枚が4段階で現れる。中央は「と諦める前に」。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    },
+    {
+      "cut": 10,
+      "startFrame": 1335,
+      "durationFrames": 162,
+      "transform": {
+        "height": 1920,
+        "left": 0,
+        "top": 0,
+        "width": 1080
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "role": "treatment_commitment",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 1500000,
+      "speed": {
+        "mode": "constant",
+        "rate": 1
+      },
+      "referenceColorGrade": {
+        "enabled": true,
+        "corrections": [
+          {
+            "basicEnabled": true,
+            "exposure": 0.25,
+            "highlights": -0.12,
+            "shadows": 0.18,
+            "enabled": true
+          }
+        ]
+      },
+      "referenceMosaic": [
+        {
+          "durationFrames": 162,
+          "startFrame": 0,
+          "propertyOverrides": {
+            "center_x": 0.2,
+            "center_y": 0.75,
+            "width_ratio": 0.4,
+            "height_ratio": 0.25,
+            "block_size": 44,
+            "feather": 2
+          },
+          "enabled": true
+        }
+      ],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "横向きの患者への施術映像。画面中央に右列から読む縦書き2列。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    },
+    {
+      "cut": 11,
+      "startFrame": 1497,
+      "durationFrames": 153,
+      "transform": {
+        "height": 3840,
+        "left": -20,
+        "top": -600,
+        "width": 2160
+      },
+      "crop": {},
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "role": "clinic_call_to_action",
+      "roleEvidence": "Reference visual frames and matching native timeline inspected.",
+      "footage": "CURRENT_CLINIC_SOURCE_REQUIRED",
+      "referenceSourceInUs": 0,
+      "speed": {
+        "mode": "constant",
+        "rate": 0.55
+      },
+      "referenceColorGrade": {
+        "enabled": true,
+        "corrections": [
+          {
+            "basicEnabled": true,
+            "exposure": 0.12,
+            "highlights": -0.08,
+            "shadows": 0.12,
+            "enabled": true
+          }
+        ]
+      },
+      "referenceMosaic": [],
+      "mosaicReuseRule": "Reposition for the current person and framing; these coordinates describe only the reference.",
+      "visual": "白壁前の施術者が両手を開いて上げる。下指差しではない。CTAが2段階で切り替わる。",
+      "selectionRule": "Use current client footage showing this action. Reference sourceIn, crop, speed, brightness and face positions are baseline evidence; derive current source ranges and face tracking from the actual submitted footage."
+    }
+  ],
+  "illustrations": [
+    {
+      "startFrame": 999,
+      "durationFrames": 120,
+      "transform": {
+        "height": 1920,
+        "left": -0.2870813397129268,
+        "top": 0,
+        "width": 1080.5741626794259
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "file": "assets/a12-approved/images/spinal-stenosis-explanatory.png"
+    },
+    {
+      "startFrame": 1119,
+      "durationFrames": 36,
+      "transform": {
+        "height": 1920,
+        "left": -0.2870813397129268,
+        "top": 0,
+        "width": 1080.5741626794259
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "file": "assets/a12-approved/images/scoliosis-explanatory.png"
+    },
+    {
+      "startFrame": 1155,
+      "durationFrames": 81,
+      "transform": {
+        "height": 1920,
+        "left": -0.2870813397129268,
+        "top": 0,
+        "width": 1080.5741626794259
+      },
+      "crop": {
+        "enabled": false
+      },
+      "keepAspectRatio": true,
+      "fadeInDurationFrames": 0,
+      "fadeOutDurationFrames": 0,
+      "file": "assets/a12-approved/images/spinal-stenosis-explanatory.png"
+    }
+  ],
+  "audio": [
+    {
+      "startFrame": 0,
+      "durationFrames": 270,
+      "sourceIn": 0,
+      "volume": {},
+      "fadeInDurationFrames": 1,
+      "fadeOutDurationFrames": 2,
+      "file": "assets/a12-approved/audio/a12-narration-01.mp3",
+      "role": "narration",
+      "sourceInUnit": "microseconds",
+      "spokenInput": "その場の改善にこだわるのをやめました。なぜなら、その場で結果を出すのは当たり前だからです",
+      "voice": "Morgan",
+      "language": "ja",
+      "generationSpeedRatio": 1.1,
+      "performancePrompt": "落ち着いた低めの男性ナレーション。抑揚を控えめに、歯切れよく、自然な標準日本語で。大げさな演技をせず、短い句ごとに明瞭に読む。",
+      "savedTranscription": [
+        {
+          "startUs": 410000,
+          "endUs": 8620000,
+          "text": "その場の改善にこだわるのをやめました。なぜなら、その場で結果を出すのは当たり前だからです。"
+        }
+      ],
+      "containsClinicNameAccessOrPriceInInput": false,
+      "speechVerification": "Saved generation input and stored transcription compared; no new direct audition in this audit."
+    },
+    {
+      "startFrame": 270,
+      "durationFrames": 155,
+      "sourceIn": 0,
+      "volume": {},
+      "fadeInDurationFrames": 1,
+      "fadeOutDurationFrames": 2,
+      "file": "assets/a12-approved/audio/a12-narration-02.mp3",
+      "role": "narration",
+      "sourceInUnit": "microseconds",
+      "spokenInput": "私が目指す整体は好きなことを思いっきりできる体",
+      "voice": "Morgan",
+      "language": "ja",
+      "generationSpeedRatio": 1.1,
+      "performancePrompt": "落ち着いた低めの男性ナレーション。抑揚を控えめに、歯切れよく、自然な標準日本語で。大げさな演技をせず、短い句ごとに明瞭に読む。",
+      "savedTranscription": [
+        {
+          "startUs": 320000,
+          "endUs": 4920000,
+          "text": "私が目指す生態は、好きなことを思いっきりできる体。"
+        }
+      ],
+      "containsClinicNameAccessOrPriceInInput": false,
+      "speechVerification": "Saved generation input and stored transcription compared; no new direct audition in this audit."
+    },
+    {
+      "startFrame": 426,
+      "durationFrames": 246,
+      "sourceIn": 0,
+      "volume": {},
+      "fadeInDurationFrames": 1,
+      "fadeOutDurationFrames": 2,
+      "file": "assets/a12-approved/audio/a12-narration-03.mp3",
+      "role": "narration",
+      "sourceInUnit": "microseconds",
+      "spokenInput": "だから、その場の結果を出すためだけのせじゅつ、気持ちよければOKなマッサージをするのをやめました。",
+      "voice": "Morgan",
+      "language": "ja",
+      "generationSpeedRatio": 1.1,
+      "performancePrompt": "落ち着いた低めの男性ナレーション。抑揚を控えめに、歯切れよく、自然な標準日本語で。大げさな演技をせず、短い句ごとに明瞭に読む。",
+      "savedTranscription": [
+        {
+          "startUs": 0,
+          "endUs": 7960000,
+          "text": "だから、その場の結果を出すためだけの施術、気持ちよければ OK なマッサージをするのをやめました。"
+        }
+      ],
+      "containsClinicNameAccessOrPriceInInput": false,
+      "speechVerification": "Saved generation input and stored transcription compared; no new direct audition in this audit."
+    },
+    {
+      "startFrame": 690,
+      "durationFrames": 100,
+      "sourceIn": 0,
+      "volume": {},
+      "fadeInDurationFrames": 1,
+      "fadeOutDurationFrames": 2,
+      "file": "assets/a12-approved/audio/a12-narration-04.mp3",
+      "role": "narration",
+      "sourceInUnit": "microseconds",
+      "spokenInput": "その分、とにかく話を聞きます。",
+      "voice": "Morgan",
+      "language": "ja",
+      "generationSpeedRatio": 1.1,
+      "performancePrompt": "落ち着いた低めの男性ナレーション。抑揚を控えめに、歯切れよく、自然な標準日本語で。大げさな演技をせず、短い句ごとに明瞭に読む。",
+      "savedTranscription": [
+        {
+          "startUs": 390000,
+          "endUs": 2930000,
+          "text": "その分、とにかく話を聞きます。"
+        }
+      ],
+      "containsClinicNameAccessOrPriceInInput": false,
+      "speechVerification": "Saved generation input and stored transcription compared; no new direct audition in this audit."
+    },
+    {
+      "startFrame": 792,
+      "durationFrames": 193,
+      "sourceIn": 0,
+      "volume": {},
+      "fadeInDurationFrames": 1,
+      "fadeOutDurationFrames": 2,
+      "file": "assets/a12-approved/audio/a12-narration-05.mp3",
+      "role": "narration",
+      "sourceInUnit": "microseconds",
+      "spokenInput": "痛い場所のみじゃなく、全身から評価してあなたの原因を見つけ出します。",
+      "voice": "Morgan",
+      "language": "ja",
+      "generationSpeedRatio": 1.1,
+      "performancePrompt": "落ち着いた低めの男性ナレーション。抑揚を控えめに、歯切れよく、自然な標準日本語で。大げさな演技をせず、短い句ごとに明瞭に読む。",
+      "savedTranscription": [
+        {
+          "startUs": 390000,
+          "endUs": 6150000,
+          "text": "痛い場所のみじゃなく、全身から評価してあなたの原因を見つけ出します。"
+        }
+      ],
+      "containsClinicNameAccessOrPriceInInput": false,
+      "speechVerification": "Saved generation input and stored transcription compared; no new direct audition in this audit."
+    },
+    {
+      "startFrame": 999,
+      "durationFrames": 154,
+      "sourceIn": 0,
+      "volume": {},
+      "fadeInDurationFrames": 1,
+      "fadeOutDurationFrames": 2,
+      "file": "assets/a12-approved/audio/a12-narration-06.mp3",
+      "role": "narration",
+      "sourceInUnit": "microseconds",
+      "spokenInput": "もしあなたがせきちゅうかんきょうさくしょう、そくわんしょうで",
+      "voice": "Morgan",
+      "language": "ja",
+      "generationSpeedRatio": 1.1,
+      "performancePrompt": "落ち着いた低めの男性ナレーション。抑揚を控えめに、歯切れよく、自然な標準日本語で。大げさな演技をせず、短い句ごとに明瞭に読む。",
+      "savedTranscription": [
+        {
+          "startUs": 390000,
+          "endUs": 4880000,
+          "text": "もしあなたが脊柱管狭窄症、側弯症で。"
+        }
+      ],
+      "containsClinicNameAccessOrPriceInInput": false,
+      "speechVerification": "Saved generation input and stored transcription compared; no new direct audition in this audit."
+    },
+    {
+      "startFrame": 1155,
+      "durationFrames": 138,
+      "sourceIn": 0,
+      "volume": {},
+      "fadeInDurationFrames": 1,
+      "fadeOutDurationFrames": 2,
+      "file": "assets/a12-approved/audio/a12-narration-07.mp3",
+      "role": "narration",
+      "sourceInUnit": "microseconds",
+      "spokenInput": "もう手術しかないのかな…と諦める前に",
+      "voice": "Morgan",
+      "language": "ja",
+      "generationSpeedRatio": 1.1,
+      "performancePrompt": "落ち着いた低めの男性ナレーション。抑揚を控えめに、歯切れよく、自然な標準日本語で。大げさな演技をせず、短い句ごとに明瞭に読む。",
+      "savedTranscription": [
+        {
+          "startUs": 380000,
+          "endUs": 4400000,
+          "text": "もう手術しかないのかなと諦める前に。"
+        }
+      ],
+      "containsClinicNameAccessOrPriceInInput": false,
+      "speechVerification": "Saved generation input and stored transcription compared; no new direct audition in this audit."
+    },
+    {
+      "startFrame": 1335,
+      "durationFrames": 307,
+      "sourceIn": 0,
+      "volume": {},
+      "fadeInDurationFrames": 1,
+      "fadeOutDurationFrames": 2,
+      "file": "assets/a12-approved/audio/a12-narration-08.mp3",
+      "role": "narration",
+      "sourceInUnit": "microseconds",
+      "spokenInput": "痛みに本気で向き合う、患者さんと本気で向き合う、整体院に興味がある方は今すぐ下のリンクをクリック",
+      "voice": "Morgan",
+      "language": "ja",
+      "generationSpeedRatio": 1.1,
+      "performancePrompt": "落ち着いた低めの男性ナレーション。抑揚を控えめに、歯切れよく、自然な標準日本語で。大げさな演技をせず、短い句ごとに明瞭に読む。",
+      "savedTranscription": [
+        {
+          "startUs": 370000,
+          "endUs": 10000000,
+          "text": "痛みに本気で向き合う患者さんと本気で向き合う生態院に興味がある方は今すぐ下のリンクをクリック。"
+        }
+      ],
+      "containsClinicNameAccessOrPriceInInput": false,
+      "speechVerification": "Saved generation input and stored transcription compared; no new direct audition in this audit."
+    },
+    {
+      "startFrame": 0,
+      "durationFrames": 1055,
+      "sourceIn": 0,
+      "volume": {
+        "level": -2
+      },
+      "fadeInDurationFrames": 12,
+      "fadeOutDurationFrames": 30,
+      "file": "assets/a12-approved/audio/a12-separated-instrumental.wav",
+      "role": "bgm",
+      "sourceInUnit": "microseconds"
+    },
+    {
+      "startFrame": 1025,
+      "durationFrames": 625,
+      "sourceIn": 2000000,
+      "volume": {
+        "level": -2
+      },
+      "fadeInDurationFrames": 30,
+      "fadeOutDurationFrames": 45,
+      "file": "assets/a12-approved/audio/a12-separated-instrumental.wav",
+      "role": "bgm",
+      "sourceInUnit": "microseconds"
+    }
+  ],
+  "auxiliaryAudioUse": "Independent narration and instrumental placement recovered from native source; use only when a requested spoken-word edit requires separation, or for inspection.",
+  "referenceBlackInterval": {
+    "startFrame": 690,
+    "endFrameExclusive": 708,
+    "evidence": "No base video or image item occupies this interval; caption and clinic layers remain."
+  },
+  "reuseRules": {
+    "preserve": "Script, line breaks, vertical columns, sizes, placement, layer math, cue timing, narration and music timing unless explicitly changed.",
+    "replaceWithCurrentVerifiedFacts": [
+      "clinic name",
+      "access",
+      "initial price when requested",
+      "review author/date/excerpt and rating evidence",
+      "clinic-specific therapist/patient/location footage",
+      "current booking destination"
+    ],
+    "initialPriceInReference": null,
+    "initialPriceRule": "No initial-price item or spoken price occurs in the recovered native timeline. Treat any added price as an explicit requested variant, without silently rewriting fixed cues.",
+    "sourceAudio": "Use the approved complete mix as default; independent narration and separated instrumental are the auxiliary editing path. Mute replacement camera dialogue unless explicitly requested.",
+    "musicRights": "Recovered separated instrumental from the existing approved edit. Original track title and third-party reuse conditions are not established by source recovery.",
+    "newGeneration": "Not needed for unchanged narration. Changes to spoken wording need separate current supported voice/cost handling.",
+    "reviewData": "No original clinic reviews are included; source renderer displays five stars and requires verified five-star input."
+  },
+  "verificationLimits": [
+    "No new render or direct audition in this asset-recovery task.",
+    "All TSX copies are byte-identical and retain native editable props.",
+    "No exact font binary was present in the source project.",
+    "Exposure values describe the reference clips; adjust for new footage while preserving the approved appearance.",
+    "Source media overview and cue-boundary frame evidence are available. A fresh render with another client or another computer is not represented by these saved settings."
+  ],
+  "id": "A12",
+  "version": "0.17.0",
+  "executionRoute": "paradox_hook_treatment_story",
+  "pathBase": "skill_root",
+  "assetRoot": "assets/a12-approved",
+  "updatedAt": "2026-12-13",
+  "newClientVariables": {
+    "clinicName": {
+      "required": true,
+      "target": "clinicBanner.props.clinic line 1",
+      "source": "current LP or confirmed client information"
+    },
+    "access": {
+      "required": true,
+      "target": "clinicBanner.props.clinic line 2",
+      "source": "current LP or confirmed client information",
+      "unknownPolicy": "Ask only for the missing access information; do not reuse source clinic access."
+    },
+    "initialPrice": {
+      "displayedInReference": false,
+      "value": null,
+      "addOnlyWhenRequested": true,
+      "source": "confirmed client initial fee, tax status, offer conditions and validity",
+      "rule": "Do not insert the legacy price or invent a price slot. If price display is requested, show the proposed insertion with the script; keep other cues unchanged."
+    },
+    "reviews": {
+      "requiredForExactSixCardSequence": 6,
+      "source": "current clinic verified reviews with author/date/excerpt/rating/source",
+      "missingPolicy": "Report missing real review assets; never invent text or duplicate the source clinic reviews. Any reduced-card or omitted-card version is an explicit variation."
+    },
+    "currentClinicFootage": {
+      "required": true,
+      "countOfTimelineVideoItems": 11,
+      "source": "current submitted treatment, movement evaluation, consultation and presenter footage"
+    },
+    "bookingDestination": {
+      "source": "current client booking/LP destination",
+      "visibleReferenceText": "今すぐ下のリンクを\nクリック",
+      "literalUrlShown": false
+    }
+  }
+}
