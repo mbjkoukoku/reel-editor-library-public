@@ -1,6 +1,6 @@
 {
   "id": "A12",
-  "version": "0.17.0",
+  "version": "0.17.1",
   "kind": "approved_mix_and_recovered_audio_sources",
   "pathBase": "skill_root",
   "referenceSha256": "eb7aefc4b7dc403e76b95e6a6bec1ba0d1427d95fbdbac6574d43ffb7109ac8a",

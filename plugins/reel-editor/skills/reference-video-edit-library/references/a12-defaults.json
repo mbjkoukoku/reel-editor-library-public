@@ -1,24 +1,25 @@
 {
   "id": "A12",
-  "version": "0.17.0",
+  "version": "0.17.1",
   "name": "施術方針・明るさ調整版（白明朝・縦書き）",
   "executionRoute": "paradox_hook_treatment_story",
   "readFirst": [
     "a12-defaults.json",
     "a12-script-reference.json",
-    "a12-production-profile.json"
+    "a12-production-profile.json",
+    "a12-meo.md"
   ],
   "details": "a12.md",
   "analysis": "a12.json",
   "approvedWorkflow": "a12-approved-workflow.md",
   "workflow": {
     "default": "55秒の明るさ調整版の台本・文字・カット・音源を再利用し、院名・アクセスと今回の実写・口コミをクライアントに合わせる。本文をLPから新作しない。",
-    "scriptOnly": "まず台本だけの指定時は原文と店舗情報の差し替え表、必要素材一覧まで。素材が届いていても先に編集を始めない。",
+    "scriptOnly": "まず台本だけの指定時は原文と店舗情報の差し替え表、口コミ候補と出典、必要素材一覧まで。素材が届いていても先に編集を始めない。",
     "alreadyReady": "台本・素材・編集指示が既にそろっていれば重複承認不要。見本登録のみならLP不要。",
     "inputs": [
       "今回のLPまたは確認済み院名・アクセス",
       "今回の施術・動作確認・相談・本人案内の素材動画",
-      "今回の実際の口コミ6件（同じ6枚構成にする場合）"
+      "口コミを使う場合は今回の店舗のGoogleマップ共有リンク（MEOリンク）"
     ],
     "storyOrder": [
       "その場の改善にこだわるのをやめました",
@@ -26,12 +27,13 @@
       "白黒フェードと短い黒画面",
       "問診と全身評価",
       "脊柱管狭窄症・側弯症の説明画像",
-      "手術への不安と口コミ6枚",
+      "手術への不安と口コミ最大6枚",
       "痛みと患者への姿勢",
       "両手を開く本人映像と下のリンクへの案内"
     ],
     "changePolicy": "固定本文と見た目は変更指示がない限り維持。院名・アクセスは今回の確認情報へ差し替える。本文と今回の施術方針・症状に矛盾がある部分だけ先に示す。",
-    "initialPrice": "この見本に初回料金は表示されない。料金掲載の指定がある場合だけ今回の確認済み料金・条件と追加位置を示す。旧見本の価格は使わない。"
+    "initialPrice": "この見本に初回料金は表示されない。料金掲載の指定がある場合だけ今回の確認済み料金・条件と追加位置を示す。旧見本の価格は使わない。",
+    "reviewOnly": "既存A12の口コミだけを修正する場合は a12-review-update.txt と a12-meo.md を参照。候補0件や取得不能では元を保ち、確認できた場合のみ複製上の口コミレイヤーを更新する。"
   },
   "picture": {
     "canvas": {
@@ -104,8 +106,13 @@
     },
     "reviews": {
       "requiredForExactSixCardSequence": 6,
-      "source": "current clinic verified reviews with author/date/excerpt/rating/source",
-      "missingPolicy": "Report missing real review assets; never invent text or duplicate the source clinic reviews. Any reduced-card or omitted-card version is an explicit variation."
+      "minCount": 0,
+      "maxCount": 6,
+      "rating": 5,
+      "source": "Google Maps share link (MEO) for the same clinic and branch. Check individual review author, date, original text and rating. Use screenshot evidence if the link is inaccessible.",
+      "selection": "a12-meo.md",
+      "planner": "scripts/a12_reviews.py",
+      "missingPolicy": "Use only verified unique matches without padding or asking for more. No matches: omit cards in new edits, preserve originals on revisions. Unreadable is not zero: request link or screenshots only if needed."
     },
     "currentClinicFootage": {
       "required": true,
@@ -120,7 +127,7 @@
   },
   "perProductionChecks": [
     "本文18区間の文字・位置・改行・縦書き・タイミング",
-    "白黒フェード・18フレーム黒画面・画像3区間・口コミ4段階",
+    "白黒フェード・18フレーム黒画面・画像3区間・口コミの採用枚数と出現順（6枚なら4段階）",
     "院名・アクセス・実口コミ・予約先の新店舗との一致",
     "現在素材の顔モザイクと文字の読みやすさ",
     "完成ミックスの二重再生がないことと終端",

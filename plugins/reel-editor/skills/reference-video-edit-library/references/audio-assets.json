@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": "0.17.0",
+  "libraryVersion": "0.17.1",
   "purpose": "Public registered reference audio mixes for local reuse; no generation or authentication.",
   "assets": [
     {
@@ -38,7 +38,7 @@
       "bytes": 1370289,
       "role": "reference_audio_mix",
       "sourceSpecification": "a12-defaults.json#/audio",
-      "specificationVersion": "0.17.0",
+      "specificationVersion": "0.17.1",
       "independentMusic": false,
       "bundledPath": "assets/audio/a12-reference-audio.m4a",
       "conditions": "55-second approved reference mix with fixed generic narration and BGM. Reuse when the approved script is unchanged; clinic name/access are visual slots, no price is spoken. Independent narration and BGM are bundled in assets/a12-approved only for required audio changes. Do not layer them over this mix. Song identity and third-party terms are not inferred from asset recovery."

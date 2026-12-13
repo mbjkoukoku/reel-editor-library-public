@@ -1909,11 +1909,11 @@
     "Source media overview and cue-boundary frame evidence are available. A fresh render with another client or another computer is not represented by these saved settings."
   ],
   "id": "A12",
-  "version": "0.17.0",
+  "version": "0.17.1",
   "executionRoute": "paradox_hook_treatment_story",
   "pathBase": "skill_root",
   "assetRoot": "assets/a12-approved",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "newClientVariables": {
     "clinicName": {
       "required": true,
@@ -1935,8 +1935,13 @@
     },
     "reviews": {
       "requiredForExactSixCardSequence": 6,
-      "source": "current clinic verified reviews with author/date/excerpt/rating/source",
-      "missingPolicy": "Report missing real review assets; never invent text or duplicate the source clinic reviews. Any reduced-card or omitted-card version is an explicit variation."
+      "minCount": 0,
+      "maxCount": 6,
+      "rating": 5,
+      "source": "Google Maps share link (MEO) for the same clinic and branch. Check individual review author, date, original text and rating. Use screenshot evidence if the link is inaccessible.",
+      "selection": "a12-meo.md",
+      "planner": "scripts/a12_reviews.py",
+      "missingPolicy": "Use only verified unique matches without padding or asking for more. No matches: omit cards in new edits, preserve originals on revisions. Unreadable is not zero: request link or screenshots only if needed."
     },
     "currentClinicFootage": {
       "required": true,

@@ -1,6 +1,6 @@
 {
   "id": "A12",
-  "version": "0.17.0",
+  "version": "0.17.1",
   "kind": "approved_editable_review_slots",
   "canvas": {
     "width": 1080,
@@ -121,9 +121,9 @@
   "pathBase": "skill_root",
   "notes": [
     "Six cards in four arrival stages; source review claims/authors are not reusable across clinics.",
-    "Renderer draws exactly five stars. Use verified five-star reviews only, or explicitly adapt the rating drawing for the supplied genuine ratings.",
+    "Use verified five-star posts only. A clinic average is not an individual rating.",
     "Retain native 600x360 renderer / layoutWidth / layoutHeight / item transform math; changing only output bounds alters typography.",
-    "Missing real reviews require a stated change; do not invent reviews or silently fabricate six cards."
+    "Use only verified unique matches without padding or asking for more. No matches: omit cards in new edits, preserve originals on revisions. Unreadable is not zero: request link or screenshots only if needed."
   ],
   "cards": [
     {
@@ -300,5 +300,15 @@
     1245,
     1246,
     1255
-  ]
+  ],
+  "selection": {
+    "requiredForExactSixCardSequence": 6,
+    "minCount": 0,
+    "maxCount": 6,
+    "rating": 5,
+    "source": "Google Maps share link (MEO) for the same clinic and branch. Check individual review author, date, original text and rating. Use screenshot evidence if the link is inaccessible.",
+    "selection": "a12-meo.md",
+    "planner": "scripts/a12_reviews.py",
+    "missingPolicy": "Use only verified unique matches without padding or asking for more. No matches: omit cards in new edits, preserve originals on revisions. Unreadable is not zero: request link or screenshots only if needed."
+  }
 }

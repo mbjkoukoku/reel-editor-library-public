@@ -2,7 +2,7 @@
   "schema_version": 2,
   "id": "A12",
   "template_id": "A12",
-  "version": "0.17.0",
+  "version": "0.17.1",
   "kind": "approved_55_second_screen_text_and_native_properties",
   "time_domain": "30fps_timeline_frames_end_exclusive",
   "frame_timing_note": "All start/end frames are exact saved production timing. Render from native per-cue properties.",
