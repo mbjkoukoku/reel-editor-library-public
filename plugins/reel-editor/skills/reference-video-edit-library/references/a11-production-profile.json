@@ -78,8 +78,13 @@
   },
   "voice": {
     "assistantPreparesWhenNeeded": true,
-    "preferredService": "NoLang",
-    "preferredVoice": "カーラ",
+    "preferredService": "ChatCut",
+    "preferredVoice": null,
+    "preferUserSuppliedReplacementAudio": true,
+    "offerVoiceOptionsBeforeGeneration": true,
+    "requireVoiceChangeAndCostApprovalBeforeGeneration": true,
+    "requireOriginalIndependentBgmAndNeededSfxBeforeGeneration": true,
+    "noUnapprovedVoiceSubstitution": true,
     "referenceSpeedPercent": 131,
     "reuseUnchangedSpeech": true,
     "generateChangedPhrasesOnlyByDefault": true,
@@ -99,7 +104,6 @@
   },
   "bgm": {
     "originalSongIdentified": true,
-    "provider": "NoLang",
     "name": "ながれぼし",
     "independentSourceBundled": false,
     "retainReferenceMixWhenUnchanged": true,

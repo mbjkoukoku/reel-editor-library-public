@@ -1,6 +1,6 @@
 # A11 元書体・字幕設定
 
-源柔ゴシック Bold、Version 1.002.20150607 を同梱。元CapCut字幕の指定フォントと照合済み。NoLang動画の焼き込み文字に使われた書体とは別。
+源柔ゴシック Bold、Version 1.002.20150607 を同梱。元CapCut字幕の指定フォントと照合済み。見本の焼き込み文字に使われた書体とは別。
 
 - `GenJyuuGothic-Bold.ttf`：変更していない元フォント。
 - `A11OriginalGenJyuu-Bold.ttf`：同名フォントの競合がある環境向けに内部名だけ変更した互換版。字形・文字幅・cmap・GSUB・GPOSの同一性を検証。

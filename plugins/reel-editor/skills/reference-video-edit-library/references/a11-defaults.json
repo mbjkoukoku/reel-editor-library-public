@@ -88,11 +88,10 @@
     "referenceReuseAuthorizedForCurrentScope": true,
     "authorizationScope": "The reference author explicitly instructed reuse of this reference audio/design in the current A11 workflow; do not repeat a rights confirmation for this scope. This does not establish blanket redistribution rights for third-party font files.",
     "songIdentification": {
-      "provider": "NoLang",
       "name": "ながれぼし",
       "independentSourceBundled": false
     },
-    "voiceChangePolicy": "For requested clinic/content changes, assistant prepares necessary NoLang Carla phrases under current user authorization; reuse unchanged voice and retain original BGM/SFX."
+    "voiceChangePolicy": "Reuse the existing voice, BGM and SFX mix. Before replacing speech, secure the original independent BGM and required SFX. Prefer user-supplied replacement audio. Present ChatCut voice options and cost before any new generation. Generate only the approved phrases after the user approves the voice change and cost. Never substitute a voice or song without permission."
   },
   "reuse": {
     "fontSearchByDefault": false,

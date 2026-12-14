@@ -27,7 +27,7 @@
       "sourceSpecification": "a11-defaults.json#/audio",
       "specificationVersion": "0.13.4",
       "independentMusic": false,
-      "conditions": "Complete original voice/BGM/SFX mix. Preserve unchanged A11 source audio continuously and prevent duplicate playback. Changed clinic speech uses the A11 approved workflow; this file is not the independent NoLang music asset and does not supply separated voice. Reference author reuse instruction is recorded for A11; no blanket redistribution grant for independent third-party tracks."
+      "conditions": "Complete original voice/BGM/SFX mix. Preserve unchanged A11 source audio continuously and prevent duplicate playback. Changed clinic speech uses the A11 approved workflow; this file is not the independent music asset and does not supply separated voice. Reference author reuse instruction is recorded for A11; no blanket redistribution grant for independent third-party tracks."
     },
     {
       "id": "a12-reference-audio",
