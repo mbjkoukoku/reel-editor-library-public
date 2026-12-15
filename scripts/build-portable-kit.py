@@ -70,6 +70,8 @@ def group(path):
     value = path.as_posix()
     if '/assets/' not in value or path.suffix.lower() in ('.md', '.txt', '.json', '.tsx', '.jsx', '.py', '.html'):
         return 3
+    if '/assets/a13/' in value:
+        return 4
     if '/a12' in value:
         return 2
     if '/a02-hooks/' in value:
@@ -118,7 +120,10 @@ def build(repository: Path, output: Path) -> dict:
     with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as package:
         # Keep each group on separate part boundaries for small updates.
         files = [f for f in kit.rglob("*") if f.is_file()]
-        dirs = sorted(f for f in kit.rglob("*") if f.is_dir())
+        # The A13 directory is implicit in its members. Adding it before the
+        # older binary groups shifts their offsets and invalidates large parts.
+        dirs = sorted(f for f in kit.rglob("*") if f.is_dir()
+                      and not f.relative_to(kit).as_posix().endswith("/assets/a13"))
         for path in [kit, *dirs, *sorted(files, key=lambda f: (group(f.relative_to(kit)), f))]:
             relative = path.relative_to(output).as_posix()
             info = zipfile.ZipInfo(relative + ("/" if path.is_dir() else ""), FIXED_ZIP_TIME)
