@@ -150,9 +150,19 @@ def fit_animations(cue, fps, warnings):
     cue["appliedAnimations"] = applied
 
 
+def check_a13_route(document):
+    """Keep the documentary's mixed writing and simultaneous speakers together."""
+    if (document.get("executionRoute") == "treatment_documentary"
+            or str(document.get("pattern", document.get("id", ""))).upper() == "A13"):
+        raise ValueError("A13 は references/a13-workflow.md に沿って、"
+                         "scripts/a13_captions.py で縦書き・話者別の字幕を編集し、音声に同期してください。")
+
+
 def build_plan(request, spec=None):
+    check_a13_route(request)
     pattern = pattern_id(request.get("pattern", spec.get("id", "A01") if spec is not None else "A01"))
     spec = load_spec(pattern) if spec is None else spec
+    check_a13_route(spec)
     require(spec.get("executionRoute") != "paradox_hook_treatment_story" and pattern != "A12",
             "A12 requires independent mixed-writing story captions and grounded clinic audio; follow references/a12.md")
     require(spec.get("executionRoute") != "fixed_audio_semantic_treatment_swap" and pattern != "A11",

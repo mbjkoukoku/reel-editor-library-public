@@ -1,0 +1,868 @@
+{
+  "id": "A13",
+  "fps": 24,
+  "sourceDurationSec": 134.79997,
+  "contentEndSec": 131.875,
+  "method": "解析時のみ24fpsに正規化。全体の画素差・平均輝度・色差と近傍画像を照合。半開区間で、カット点と画角変化を含む再現用編集単位。連続撮影のズームや光・暗転の内側の境界は推定。",
+  "usage": "見本の人物・地域・症状・発言は分析用。新撮では実際の言葉と動作で伸縮し、施術前後を取り違えず、予告は本編で回収。末尾ロゴ・投稿画面を入れない。",
+  "shots": [
+    {
+      "id": "S01",
+      "phase": "予告",
+      "fromFrame": 0,
+      "toFrame": 19,
+      "start": 0.0,
+      "end": 0.7917,
+      "action": "患者が手元の資料を見せ施術者が身を乗り出す",
+      "transition": "開始",
+      "note": "中央縦の大見出し"
+    },
+    {
+      "id": "S02",
+      "phase": "予告",
+      "fromFrame": 19,
+      "toFrame": 61,
+      "start": 0.7917,
+      "end": 2.5417,
+      "action": "手のスマホ画面を上から追い画面いっぱいに寄る",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "左縦。個人情報は隠す"
+    },
+    {
+      "id": "S03",
+      "phase": "予告",
+      "fromFrame": 61,
+      "toFrame": 106,
+      "start": 2.5417,
+      "end": 4.4167,
+      "action": "患者が胸元を押さえ上を向く",
+      "transition": "色ずれ",
+      "note": "右縦・赤。軽い色ずれ"
+    },
+    {
+      "id": "S04",
+      "phase": "予告",
+      "fromFrame": 106,
+      "toFrame": 121,
+      "start": 4.4167,
+      "end": 5.0417,
+      "action": "立った施術者が手を胸にあてる",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "横短文"
+    },
+    {
+      "id": "S05",
+      "phase": "予告",
+      "fromFrame": 121,
+      "toFrame": 144,
+      "start": 5.0417,
+      "end": 6.0,
+      "action": "施術者の横顔へ一段寄る",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "右縦"
+    },
+    {
+      "id": "S06",
+      "phase": "予告",
+      "fromFrame": 144,
+      "toFrame": 174,
+      "start": 6.0,
+      "end": 7.25,
+      "action": "横向きの患者へ施術者が体重をかける",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "右縦"
+    },
+    {
+      "id": "S07",
+      "phase": "予告",
+      "fromFrame": 174,
+      "toFrame": 214,
+      "start": 7.25,
+      "end": 8.9167,
+      "action": "両者が向かい合い両手で支える",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "横大見出し"
+    },
+    {
+      "id": "S08",
+      "phase": "予告",
+      "fromFrame": 214,
+      "toFrame": 257,
+      "start": 8.9167,
+      "end": 10.7083,
+      "action": "座位の患者の背中へ手を添える",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "横小見出し。終わりで背中へ急接近"
+    },
+    {
+      "id": "S09",
+      "phase": "問診・資料",
+      "fromFrame": 257,
+      "toFrame": 305,
+      "start": 10.7083,
+      "end": 12.7083,
+      "action": "杖を持った患者がベッドに座って訴える",
+      "transition": "暗転",
+      "note": "白字黒縁"
+    },
+    {
+      "id": "S10",
+      "phase": "問診・資料",
+      "fromFrame": 305,
+      "toFrame": 355,
+      "start": 12.7083,
+      "end": 14.7917,
+      "action": "片手を胸元に置き感覚を説明する",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "パンチイン"
+    },
+    {
+      "id": "S11",
+      "phase": "問診・資料",
+      "fromFrame": 355,
+      "toFrame": 395,
+      "start": 14.7917,
+      "end": 16.4583,
+      "action": "同じ患者が言葉を強調する",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "表情と大きめの白字幕"
+    },
+    {
+      "id": "S12",
+      "phase": "問診・資料",
+      "fromFrame": 395,
+      "toFrame": 431,
+      "start": 16.4583,
+      "end": 17.9583,
+      "action": "両手を広げ施術者が声を掛ける",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "引きに戻し青縁の質問"
+    },
+    {
+      "id": "S13",
+      "phase": "問診・資料",
+      "fromFrame": 431,
+      "toFrame": 467,
+      "start": 17.9583,
+      "end": 19.4583,
+      "action": "杖に両手を置いて患者が返答する",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "再度寄り"
+    },
+    {
+      "id": "S14",
+      "phase": "問診・資料",
+      "fromFrame": 467,
+      "toFrame": 483,
+      "start": 19.4583,
+      "end": 20.125,
+      "action": "患者が施術者に端末を見せる",
+      "transition": "色ずれ",
+      "note": "冒頭の先出しを本編で回収"
+    },
+    {
+      "id": "S15",
+      "phase": "問診・資料",
+      "fromFrame": 483,
+      "toFrame": 524,
+      "start": 20.125,
+      "end": 21.8333,
+      "action": "手元と画面へ寄る",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "赤字幕。個人情報は隠す"
+    },
+    {
+      "id": "S16",
+      "phase": "施術前の歩行",
+      "fromFrame": 524,
+      "toFrame": 647,
+      "start": 21.8333,
+      "end": 26.9583,
+      "action": "立位で杖を持ち声掛けを受けて杖を離す",
+      "transition": "暗転",
+      "note": "施術前。患者の了承まで見せる"
+    },
+    {
+      "id": "S17",
+      "phase": "施術前の歩行",
+      "fromFrame": 647,
+      "toFrame": 684,
+      "start": 26.9583,
+      "end": 28.5,
+      "action": "支えを離して歩き出す",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "横向きで全身と足が入る"
+    },
+    {
+      "id": "S18",
+      "phase": "施術前の歩行",
+      "fromFrame": 684,
+      "toFrame": 710,
+      "start": 28.5,
+      "end": 29.5833,
+      "action": "足元に寄り踏み出しと接地を見せる",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "施術前足元"
+    },
+    {
+      "id": "S19",
+      "phase": "施術前の歩行",
+      "fromFrame": 710,
+      "toFrame": 746,
+      "start": 29.5833,
+      "end": 31.0833,
+      "action": "全身に戻して手を壁へ伸ばす様子を追う",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "訴えを同期"
+    },
+    {
+      "id": "S20",
+      "phase": "施術前の歩行",
+      "fromFrame": 746,
+      "toFrame": 832,
+      "start": 31.0833,
+      "end": 34.6667,
+      "action": "施術者から患者へ振って脚の状態の説明を追う",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "横移動しながら歩幅も残す"
+    },
+    {
+      "id": "S21",
+      "phase": "施術の確認",
+      "fromFrame": 832,
+      "toFrame": 910,
+      "start": 34.6667,
+      "end": 37.9167,
+      "action": "施術者が手で説明し右へ振って患者の返答に戻す",
+      "transition": "暗転",
+      "note": "青と白を上下に分ける"
+    },
+    {
+      "id": "S22",
+      "phase": "施術・目標",
+      "fromFrame": 910,
+      "toFrame": 940,
+      "start": 37.9167,
+      "end": 39.1667,
+      "action": "杖を横へ置きベッドへ腰を下ろす",
+      "transition": "色ずれ",
+      "note": "開始の章見出し"
+    },
+    {
+      "id": "S23",
+      "phase": "施術・目標",
+      "fromFrame": 940,
+      "toFrame": 988,
+      "start": 39.1667,
+      "end": 41.1667,
+      "action": "仰向けになった患者の足側へ移動し両手を差し入れる",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "見出しを短く持ち越す"
+    },
+    {
+      "id": "S24",
+      "phase": "施術・目標",
+      "fromFrame": 988,
+      "toFrame": 1019,
+      "start": 41.1667,
+      "end": 42.4583,
+      "action": "片脚を持ち上げて曲げる",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "動作の途中で切り過ぎない"
+    },
+    {
+      "id": "S25",
+      "phase": "施術・目標",
+      "fromFrame": 1019,
+      "toFrame": 1054,
+      "start": 42.4583,
+      "end": 43.9167,
+      "action": "横向きの患者と施術者の体幹を見せる",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "予告の場面"
+    },
+    {
+      "id": "S26",
+      "phase": "施術・目標",
+      "fromFrame": 1054,
+      "toFrame": 1096,
+      "start": 43.9167,
+      "end": 45.6667,
+      "action": "脚を支える手と施術者の表情を映し質問する",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "青縁2行"
+    },
+    {
+      "id": "S27",
+      "phase": "施術・目標",
+      "fromFrame": 1096,
+      "toFrame": 1159,
+      "start": 45.6667,
+      "end": 48.2917,
+      "action": "仰向けの患者が実現したいことを答える",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "金の強調"
+    },
+    {
+      "id": "S28",
+      "phase": "施術・目標",
+      "fromFrame": 1159,
+      "toFrame": 1278,
+      "start": 48.2917,
+      "end": 53.25,
+      "action": "患者へ再質問し返答を待つ",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "一段引いてからゆっくり寄る"
+    },
+    {
+      "id": "S29",
+      "phase": "施術・動作確認",
+      "fromFrame": 1278,
+      "toFrame": 1308,
+      "start": 53.25,
+      "end": 54.5,
+      "action": "脚を支えながら励ます",
+      "transition": "白フラッシュ",
+      "note": "光の中で施術者側へ"
+    },
+    {
+      "id": "S30",
+      "phase": "施術・動作確認",
+      "fromFrame": 1308,
+      "toFrame": 1365,
+      "start": 54.5,
+      "end": 56.875,
+      "action": "施術者の横顔と手元に寄り言葉を続ける",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "青縁から金強調"
+    },
+    {
+      "id": "S31",
+      "phase": "施術・動作確認",
+      "fromFrame": 1365,
+      "toFrame": 1448,
+      "start": 56.875,
+      "end": 60.3333,
+      "action": "股関節と膝を曲げた状態で下腿を支えて動かす",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "手と脚を同一画面"
+    },
+    {
+      "id": "S32",
+      "phase": "施術・動作確認",
+      "fromFrame": 1448,
+      "toFrame": 1560,
+      "start": 60.3333,
+      "end": 65.0,
+      "action": "脚を伸ばした患者の足側から歩行練習の説明へ",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "上へ振り施術者の身振りを見せる"
+    },
+    {
+      "id": "S33",
+      "phase": "施術・動作確認",
+      "fromFrame": 1560,
+      "toFrame": 1581,
+      "start": 65.0,
+      "end": 65.875,
+      "action": "立位の施術者が前を指し示す",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "青縁で話を継ぐ"
+    },
+    {
+      "id": "S34",
+      "phase": "施術・動作確認",
+      "fromFrame": 1581,
+      "toFrame": 1606,
+      "start": 65.875,
+      "end": 66.9167,
+      "action": "施術者の横顔へ寄り要点を強調する",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "金の発光"
+    },
+    {
+      "id": "S35",
+      "phase": "施術・動作確認",
+      "fromFrame": 1606,
+      "toFrame": 1675,
+      "start": 66.9167,
+      "end": 69.7917,
+      "action": "座り直した施術者が患者の膝を支え力の入り方を確認する",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "施術者の声と患者の反応"
+    },
+    {
+      "id": "S36",
+      "phase": "施術・動作確認",
+      "fromFrame": 1675,
+      "toFrame": 1704,
+      "start": 69.7917,
+      "end": 71.0,
+      "action": "施術者の反応と伸びた脚を見せる",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "少し引く"
+    },
+    {
+      "id": "S37",
+      "phase": "施術・動作確認",
+      "fromFrame": 1704,
+      "toFrame": 1724,
+      "start": 71.0,
+      "end": 71.8333,
+      "action": "手元から脚に沿って患者へ画角を振る",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "顔の出入りに追従"
+    },
+    {
+      "id": "S38",
+      "phase": "施術・動作確認",
+      "fromFrame": 1724,
+      "toFrame": 1778,
+      "start": 71.8333,
+      "end": 74.0833,
+      "action": "仰向けの患者が腕を動かし感覚を説明する",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "患者の反応"
+    },
+    {
+      "id": "S39",
+      "phase": "施術・動作確認",
+      "fromFrame": 1778,
+      "toFrame": 1864,
+      "start": 74.0833,
+      "end": 77.6667,
+      "action": "脚を押さえた手から上体へ振り力の入れ方を身振りで示す",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "青縁"
+    },
+    {
+      "id": "S40",
+      "phase": "施術・動作確認",
+      "fromFrame": 1864,
+      "toFrame": 1885,
+      "start": 77.6667,
+      "end": 78.5417,
+      "action": "壁の方向へ腕を伸ばす",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "身振りを切らない"
+    },
+    {
+      "id": "S41",
+      "phase": "施術・動作確認",
+      "fromFrame": 1885,
+      "toFrame": 1959,
+      "start": 78.5417,
+      "end": 81.625,
+      "action": "同じ動作の横顔と前腕へ寄り脱力を説明する",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "青縁2行"
+    },
+    {
+      "id": "S42",
+      "phase": "座位・反応",
+      "fromFrame": 1959,
+      "toFrame": 1989,
+      "start": 81.625,
+      "end": 82.875,
+      "action": "座位の背中に手を添える",
+      "transition": "白フラッシュ",
+      "note": "光の中で予告を回収"
+    },
+    {
+      "id": "S43",
+      "phase": "座位・反応",
+      "fromFrame": 1989,
+      "toFrame": 2030,
+      "start": 82.875,
+      "end": 84.5833,
+      "action": "背中を支えて患者が上を向き呼吸する",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "首の動きと追従マスク"
+    },
+    {
+      "id": "S44",
+      "phase": "座位・反応",
+      "fromFrame": 2030,
+      "toFrame": 2057,
+      "start": 84.5833,
+      "end": 85.7083,
+      "action": "肩と背中に手を添える手元を大きく見せる",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "接触位置"
+    },
+    {
+      "id": "S45",
+      "phase": "座位・反応",
+      "fromFrame": 2057,
+      "toFrame": 2105,
+      "start": 85.7083,
+      "end": 87.7083,
+      "action": "横から患者と施術者の顔・肩を見せ呼気を促す",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "患者のみ顔を隠す"
+    },
+    {
+      "id": "S46",
+      "phase": "座位・反応",
+      "fromFrame": 2105,
+      "toFrame": 2154,
+      "start": 87.7083,
+      "end": 89.75,
+      "action": "後ろ姿で患者が左右を見回す",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "感想の前の間"
+    },
+    {
+      "id": "S47",
+      "phase": "座位・反応",
+      "fromFrame": 2154,
+      "toFrame": 2211,
+      "start": 89.75,
+      "end": 92.125,
+      "action": "同じ背面で肩の反応を寄りで捉える",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "金強調の後は余韻"
+    },
+    {
+      "id": "S48",
+      "phase": "施術後の歩行",
+      "fromFrame": 2211,
+      "toFrame": 2258,
+      "start": 92.125,
+      "end": 94.0833,
+      "action": "ベッドから立ち上がり姿勢を起こす",
+      "transition": "暗転",
+      "note": "終了の章見出し"
+    },
+    {
+      "id": "S49",
+      "phase": "施術後の歩行",
+      "fromFrame": 2258,
+      "toFrame": 2290,
+      "start": 94.0833,
+      "end": 95.4167,
+      "action": "両手を取り足踏みを促す",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "予告の支えの回収"
+    },
+    {
+      "id": "S50",
+      "phase": "施術後の歩行",
+      "fromFrame": 2290,
+      "toFrame": 2303,
+      "start": 95.4167,
+      "end": 95.9583,
+      "action": "少し引いて両者の手と足踏みを捉える",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "患者の反応"
+    },
+    {
+      "id": "S51",
+      "phase": "施術後の歩行",
+      "fromFrame": 2303,
+      "toFrame": 2363,
+      "start": 95.9583,
+      "end": 98.4583,
+      "action": "さらに引いて膝を交互に上げる全身を見せる",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "後半で足元へズーム"
+    },
+    {
+      "id": "S52",
+      "phase": "施術後の歩行",
+      "fromFrame": 2363,
+      "toFrame": 2416,
+      "start": 98.4583,
+      "end": 100.6667,
+      "action": "全身へ戻して支えたまま数歩足踏みする",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "接地を見せる"
+    },
+    {
+      "id": "S53",
+      "phase": "施術後の歩行",
+      "fromFrame": 2416,
+      "toFrame": 2451,
+      "start": 100.6667,
+      "end": 102.125,
+      "action": "声掛けに合わせて両手を離す",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "支えがなくなる瞬間"
+    },
+    {
+      "id": "S54",
+      "phase": "施術後の歩行",
+      "fromFrame": 2451,
+      "toFrame": 2488,
+      "start": 102.125,
+      "end": 103.6667,
+      "action": "支えなしの第一歩を横から追う",
+      "transition": "高彩度フラッシュ",
+      "note": "高輝度の中の連続動作。独立カットとは限らない"
+    },
+    {
+      "id": "S55",
+      "phase": "施術後の歩行",
+      "fromFrame": 2488,
+      "toFrame": 2528,
+      "start": 103.6667,
+      "end": 105.3333,
+      "action": "歩き続ける横顔と全身を引きで捉える",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "感想を大きく"
+    },
+    {
+      "id": "S56",
+      "phase": "施術後の歩行",
+      "fromFrame": 2528,
+      "toFrame": 2608,
+      "start": 105.3333,
+      "end": 108.6667,
+      "action": "ふくらはぎと足元に寄って踏み出しを追う",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "施術前の足元と対"
+    },
+    {
+      "id": "S57",
+      "phase": "施術後の歩行",
+      "fromFrame": 2608,
+      "toFrame": 2662,
+      "start": 108.6667,
+      "end": 110.9167,
+      "action": "引いて立位で手振りを交えた患者の感想を聞く",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "発話の続き"
+    },
+    {
+      "id": "S58",
+      "phase": "表情・説明・一礼",
+      "fromFrame": 2662,
+      "toFrame": 2780,
+      "start": 110.9167,
+      "end": 115.8333,
+      "action": "施術者の横顔から笑顔にゆっくり寄る",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "白明朝で語り3段階"
+    },
+    {
+      "id": "S59",
+      "phase": "表情・説明・一礼",
+      "fromFrame": 2780,
+      "toFrame": 2871,
+      "start": 115.8333,
+      "end": 119.625,
+      "action": "施術者が患者へ説明を続ける",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "青縁へ戻す"
+    },
+    {
+      "id": "S60",
+      "phase": "表情・説明・一礼",
+      "fromFrame": 2871,
+      "toFrame": 2911,
+      "start": 119.625,
+      "end": 121.2917,
+      "action": "同じ施術者をやや引いて身振りまで見せる",
+      "transition": "カットまたは同素材内の画角変更",
+      "note": "言葉をつなぐ"
+    },
+    {
+      "id": "S61",
+      "phase": "表情・説明・一礼",
+      "fromFrame": 2911,
+      "toFrame": 2969,
+      "start": 121.2917,
+      "end": 123.7083,
+      "action": "右へ高速で振り患者がベッドに座る様子へ",
+      "transition": "横振り",
+      "note": "青縁下段"
+    },
+    {
+      "id": "S62",
+      "phase": "表情・説明・一礼",
+      "fromFrame": 2969,
+      "toFrame": 3017,
+      "start": 123.7083,
+      "end": 125.7083,
+      "action": "引きの二人が一礼して頭を上げる",
+      "transition": "短いディゾルブ",
+      "note": "動きの終点を残す"
+    },
+    {
+      "id": "S63",
+      "phase": "見送り",
+      "fromFrame": 3017,
+      "toFrame": 3078,
+      "start": 125.7083,
+      "end": 128.25,
+      "action": "施術者越しに患者の退室を見送る",
+      "transition": "光漏れ",
+      "note": "左縦の金文字"
+    },
+    {
+      "id": "S64",
+      "phase": "見送り",
+      "fromFrame": 3078,
+      "toFrame": 3165,
+      "start": 128.25,
+      "end": 131.875,
+      "action": "患者がこちらへ歩み寄り横を通過する",
+      "transition": "暖色フラッシュ",
+      "note": "右縦の金文字の後に暗転"
+    }
+  ],
+  "effects": [
+    {
+      "fromFrame": 55,
+      "toFrame": 68,
+      "start": 2.2917,
+      "end": 2.8333,
+      "effect": "短い色ずれ",
+      "peakFrame": 61
+    },
+    {
+      "fromFrame": 236,
+      "toFrame": 247,
+      "start": 9.8333,
+      "end": 10.2917,
+      "effect": "背中へ急ズーム",
+      "peakFrame": 242
+    },
+    {
+      "fromFrame": 247,
+      "toFrame": 267,
+      "start": 10.2917,
+      "end": 11.125,
+      "effect": "黒を挟む",
+      "peakFrame": 257
+    },
+    {
+      "fromFrame": 463,
+      "toFrame": 473,
+      "start": 19.2917,
+      "end": 19.7083,
+      "effect": "赤シアンの横ずれ",
+      "peakFrame": 467
+    },
+    {
+      "fromFrame": 513,
+      "toFrame": 536,
+      "start": 21.375,
+      "end": 22.3333,
+      "effect": "黒を挟む",
+      "peakFrame": 524
+    },
+    {
+      "fromFrame": 825,
+      "toFrame": 843,
+      "start": 34.375,
+      "end": 35.125,
+      "effect": "黒を挟む",
+      "peakFrame": 832
+    },
+    {
+      "fromFrame": 906,
+      "toFrame": 917,
+      "start": 37.75,
+      "end": 38.2083,
+      "effect": "赤シアンの横ずれ",
+      "peakFrame": 910
+    },
+    {
+      "fromFrame": 1272,
+      "toFrame": 1286,
+      "start": 53.0,
+      "end": 53.5833,
+      "effect": "橙色の光漏れから白、色が戻る",
+      "peakFrame": 1277
+    },
+    {
+      "fromFrame": 1955,
+      "toFrame": 1965,
+      "start": 81.4583,
+      "end": 81.875,
+      "effect": "暖色から白、色が戻る",
+      "peakFrame": 1959
+    },
+    {
+      "fromFrame": 2154,
+      "toFrame": 2161,
+      "start": 89.75,
+      "end": 90.0417,
+      "effect": "金文字の横ブラーから発光",
+      "peakFrame": 2156
+    },
+    {
+      "fromFrame": 2206,
+      "toFrame": 2217,
+      "start": 91.9167,
+      "end": 92.375,
+      "effect": "黒を挟む",
+      "peakFrame": 2210
+    },
+    {
+      "fromFrame": 2329,
+      "toFrame": 2343,
+      "start": 97.0417,
+      "end": 97.625,
+      "effect": "足先へズーム",
+      "peakFrame": 2336
+    },
+    {
+      "fromFrame": 2444,
+      "toFrame": 2463,
+      "start": 101.8333,
+      "end": 102.625,
+      "effect": "黄・橙の強い露出変化",
+      "peakFrame": 2451
+    },
+    {
+      "fromFrame": 2680,
+      "toFrame": 2717,
+      "start": 111.6667,
+      "end": 113.2083,
+      "effect": "笑顔へズーム",
+      "peakFrame": 2703
+    },
+    {
+      "fromFrame": 2911,
+      "toFrame": 2926,
+      "start": 121.2917,
+      "end": 121.9167,
+      "effect": "右へ振って静止",
+      "peakFrame": 2914
+    },
+    {
+      "fromFrame": 2967,
+      "toFrame": 2976,
+      "start": 123.625,
+      "end": 124.0,
+      "effect": "一礼へ短く重ねる",
+      "peakFrame": 2969
+    },
+    {
+      "fromFrame": 3014,
+      "toFrame": 3024,
+      "start": 125.5833,
+      "end": 126.0,
+      "effect": "黄緑の光漏れを重ねる",
+      "peakFrame": 3017
+    },
+    {
+      "fromFrame": 3070,
+      "toFrame": 3088,
+      "start": 127.9167,
+      "end": 128.6667,
+      "effect": "橙色の光から白、歩行へ戻す",
+      "peakFrame": 3078
+    },
+    {
+      "fromFrame": 3155,
+      "toFrame": 3165,
+      "start": 131.4583,
+      "end": 131.875,
+      "effect": "黒へフェード",
+      "peakFrame": 3165
+    }
+  ]
+}

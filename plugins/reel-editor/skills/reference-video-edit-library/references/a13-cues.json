@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "C01",
+    "start": 0.0,
+    "end": 0.7917,
+    "text": "この春は",
+    "style": "narration_mincho_vertical",
+    "speaker": "ナレーション",
+    "direction": "vertical",
+    "centerPx": [
+      147,
+      284
+    ],
+    "boxPx": [
+      79,
+      336
+    ],
+    "effect": "フェードイン",
+    "sample": 0.5,
+    "pitchPx": 79,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "01"
+  },
+  {
+    "id": "C02",
+    "start": 0.7917,
+    "end": 2.5417,
+    "text": "ふたりで桜を見に行きたい",
+    "style": "narration_mincho_vertical",
+    "speaker": "ナレーション",
+    "direction": "vertical",
+    "centerPx": [
+      61,
+      286
+    ],
+    "boxPx": [
+      44,
+      474
+    ],
+    "effect": "切替",
+    "sample": 1.5,
+    "pitchPx": 39.5,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "01"
+  },
+  {
+    "id": "C03",
+    "start": 2.5417,
+    "end": 4.4167,
+    "text": "遠のく散歩道",
+    "style": "narration_mincho_red_vertical",
+    "speaker": "ナレーション",
+    "direction": "vertical",
+    "centerPx": [
+      226,
+      373
+    ],
+    "boxPx": [
+      44,
+      305
+    ],
+    "effect": "暗赤・色ずれ",
+    "sample": 3.5,
+    "pitchPx": 43.57,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "01"
+  },
+  {
+    "id": "C04",
+    "start": 4.4167,
+    "end": 5.0417,
+    "text": "きょう",
+    "style": "narration_mincho_horizontal",
+    "speaker": "ナレーション",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      331
+    ],
+    "boxPx": [
+      139,
+      45
+    ],
+    "effect": "切替",
+    "sample": 5.0,
+    "pitchPx": 45.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "01"
+  },
+  {
+    "id": "C05",
+    "start": 5.0417,
+    "end": 6.0,
+    "text": "その一歩を",
+    "style": "narration_mincho_vertical",
+    "speaker": "ナレーション",
+    "direction": "vertical",
+    "centerPx": [
+      220,
+      285
+    ],
+    "boxPx": [
+      60,
+      250
+    ],
+    "effect": "切替",
+    "sample": 5.5,
+    "pitchPx": 60,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "01"
+  },
+  {
+    "id": "C06",
+    "start": 6.0,
+    "end": 7.25,
+    "text": "見つめる",
+    "style": "narration_mincho_vertical",
+    "speaker": "ナレーション",
+    "direction": "vertical",
+    "centerPx": [
+      211,
+      316
+    ],
+    "boxPx": [
+      64,
+      260
+    ],
+    "effect": "切替",
+    "sample": 6.5,
+    "pitchPx": 64,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "01"
+  },
+  {
+    "id": "C07",
+    "start": 7.2917,
+    "end": 8.9167,
+    "text": "ある日の記録",
+    "style": "narration_mincho_horizontal",
+    "speaker": "ナレーション",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      400
+    ],
+    "boxPx": [
+      196,
+      52
+    ],
+    "effect": "左から一文字ずつ光と横ブレで表示",
+    "sample": 8.5,
+    "pitchPx": 49.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "01"
+  },
+  {
+    "id": "C08",
+    "start": 8.9167,
+    "end": 10.75,
+    "text": "少し前に戻ります",
+    "style": "narration_mincho_horizontal",
+    "speaker": "ナレーション",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      460
+    ],
+    "boxPx": [
+      220,
+      34
+    ],
+    "effect": "映像と一緒に暗転",
+    "sample": 9.5,
+    "pitchPx": 31.43,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "01"
+  },
+  {
+    "id": "C09",
+    "start": 11.0,
+    "end": 12.7083,
+    "text": "駅までの道で",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      172,
+      27
+    ],
+    "effect": "切替",
+    "sample": 11.5,
+    "pitchPx": 24.57,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C10",
+    "start": 12.7083,
+    "end": 14.75,
+    "text": "いつもひと息",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      200,
+      27
+    ],
+    "effect": "切替",
+    "sample": 13.5,
+    "pitchPx": 25.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C11",
+    "start": 14.7917,
+    "end": 16.4583,
+    "text": "つくんです",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      207,
+      37
+    ],
+    "effect": "切替",
+    "sample": 15.5,
+    "pitchPx": 34.5,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C12",
+    "start": 16.4583,
+    "end": 17.1667,
+    "text": "どの辺りで",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      466
+    ],
+    "boxPx": [
+      180,
+      33
+    ],
+    "effect": "切替",
+    "sample": 16.5,
+    "pitchPx": 30.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C13",
+    "start": 17.1667,
+    "end": 17.9583,
+    "text": "休みますか？",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      472
+    ],
+    "boxPx": [
+      238,
+      34
+    ],
+    "effect": "切替",
+    "sample": 17.5,
+    "pitchPx": 29.75,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C14",
+    "start": 17.9583,
+    "end": 19.4583,
+    "text": "坂の手前です",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      148,
+      29
+    ],
+    "effect": "切替",
+    "sample": 18.5,
+    "pitchPx": 24.67,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C15",
+    "start": 19.6667,
+    "end": 21.875,
+    "text": "気になるのは上り坂",
+    "style": "narration_red_black",
+    "speaker": "ナレーション",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      453
+    ],
+    "boxPx": [
+      245,
+      34
+    ],
+    "effect": "赤文字がブレから出現、暗転",
+    "sample": 21.0,
+    "pitchPx": 27.22,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "02"
+  },
+  {
+    "id": "C16",
+    "start": 22.0833,
+    "end": 22.8333,
+    "text": "普段の歩き方を",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      449
+    ],
+    "boxPx": [
+      208,
+      39
+    ],
+    "effect": "暗転明けにフェードイン",
+    "sample": 22.5833,
+    "pitchPx": 34.67,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C17",
+    "start": 23.2917,
+    "end": 24.625,
+    "text": "ここで見せてもらえますか",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      427
+    ],
+    "boxPx": [
+      268,
+      25
+    ],
+    "effect": "切替",
+    "sample": 24.0,
+    "pitchPx": 22.33,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C18",
+    "start": 24.7917,
+    "end": 25.875,
+    "text": "いつもの速さで",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      429
+    ],
+    "boxPx": [
+      234,
+      33
+    ],
+    "effect": "切替",
+    "sample": 25.5,
+    "pitchPx": 29.25,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C19",
+    "start": 25.9583,
+    "end": 26.9583,
+    "text": "わかりました",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      147,
+      30
+    ],
+    "effect": "切替",
+    "sample": 26.5,
+    "pitchPx": 24.5,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C20",
+    "start": 29.6667,
+    "end": 31.0833,
+    "text": "この辺りから",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      201,
+      28
+    ],
+    "effect": "切替",
+    "sample": 30.5,
+    "pitchPx": 25.12,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C21",
+    "start": 31.125,
+    "end": 32.4583,
+    "text": "右と左で",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      116,
+      29
+    ],
+    "effect": "切替",
+    "sample": 31.7083,
+    "pitchPx": 23.2,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C22",
+    "start": 32.8333,
+    "end": 34.6667,
+    "text": "少し違います",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      232,
+      34
+    ],
+    "effect": "暗転",
+    "sample": 33.5,
+    "pitchPx": 29.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C23",
+    "start": 34.9583,
+    "end": 35.1667,
+    "text": "では",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      137,
+      205
+    ],
+    "boxPx": [
+      89,
+      51
+    ],
+    "effect": "斜めにポップイン",
+    "sample": 35.0833,
+    "pitchPx": 44.5,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C24",
+    "start": 35.1667,
+    "end": 36.5833,
+    "text": "そろそろ\n始めましょう",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      137,
+      218
+    ],
+    "boxPx": [
+      215,
+      59
+    ],
+    "effect": "切替",
+    "sample": 36.0,
+    "pitchPx": 26.88,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C25",
+    "start": 35.9583,
+    "end": 37.625,
+    "text": "お願いします",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      178,
+      398
+    ],
+    "boxPx": [
+      205,
+      30
+    ],
+    "effect": "終端で横ブレと透過",
+    "sample": 36.5,
+    "pitchPx": 25.62,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C26",
+    "start": 38.125,
+    "end": 39.9167,
+    "text": "施術開始",
+    "style": "chapter_black_white",
+    "speaker": "章見出し",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      436
+    ],
+    "boxPx": [
+      227,
+      61
+    ],
+    "effect": "RGB分離・横分割のグリッチで出現と消失",
+    "sample": 39.0,
+    "pitchPx": 56.75,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "03"
+  },
+  {
+    "id": "C27",
+    "start": 43.9167,
+    "end": 45.6667,
+    "text": "また歩きたい道は\nありますか？",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      261
+    ],
+    "boxPx": [
+      254,
+      45
+    ],
+    "effect": "横ブレから鮮明に",
+    "sample": 45.0,
+    "pitchPx": 19.54,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C28",
+    "start": 46.125,
+    "end": 47.75,
+    "text": "川沿いの桜並木",
+    "style": "patient_mincho_gold",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      151,
+      343
+    ],
+    "boxPx": [
+      239,
+      45
+    ],
+    "effect": "左から右へ金色光粒を伴う文字送り",
+    "sample": 47.0,
+    "pitchPx": 39.83,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C29",
+    "start": 48.2917,
+    "end": 49.6667,
+    "text": "あの遊歩道ですか",
+    "style": "practitioner_mincho_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      458
+    ],
+    "boxPx": [
+      217,
+      31
+    ],
+    "effect": "切替",
+    "sample": 49.0,
+    "pitchPx": 24.11,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C30",
+    "start": 49.6667,
+    "end": 50.625,
+    "text": "はい",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      85,
+      26
+    ],
+    "effect": "切替",
+    "sample": 50.0,
+    "pitchPx": 26.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C31",
+    "start": 50.625,
+    "end": 52.25,
+    "text": "春は毎年そこへ",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      308
+    ],
+    "boxPx": [
+      255,
+      31
+    ],
+    "effect": "切替",
+    "sample": 51.5,
+    "pitchPx": 28.33,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C32",
+    "start": 52.25,
+    "end": 53.2917,
+    "text": "ふたりで",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      81,
+      28
+    ],
+    "effect": "切替",
+    "sample": 52.5,
+    "pitchPx": 27.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C33",
+    "start": 53.5417,
+    "end": 54.5,
+    "text": "いつもの景色を",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      185
+    ],
+    "boxPx": [
+      250,
+      31
+    ],
+    "effect": "紫白の光線と横ブレ",
+    "sample": 54.0,
+    "pitchPx": 31.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C34",
+    "start": 54.5,
+    "end": 55.25,
+    "text": "思い浮かべて",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      239
+    ],
+    "boxPx": [
+      190,
+      33
+    ],
+    "effect": "切替",
+    "sample": 55.0,
+    "pitchPx": 31.67,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C35",
+    "start": 55.2917,
+    "end": 56.875,
+    "text": "その道を目標にしましょう",
+    "style": "practitioner_gold",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      239
+    ],
+    "boxPx": [
+      265,
+      27
+    ],
+    "effect": "金色光粒から鮮明に",
+    "sample": 56.5,
+    "pitchPx": 20.38,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C36",
+    "start": 60.3333,
+    "end": 60.9167,
+    "text": "では",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      167,
+      274
+    ],
+    "boxPx": [
+      160,
+      35
+    ],
+    "effect": "切替",
+    "sample": 60.5,
+    "pitchPx": 32.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C37",
+    "start": 60.9167,
+    "end": 62.6667,
+    "text": "普段の歩幅も\n見てみますね",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      207
+    ],
+    "boxPx": [
+      273,
+      66
+    ],
+    "effect": "切替",
+    "sample": 61.5,
+    "pitchPx": 30.33,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C38",
+    "start": 63.2917,
+    "end": 64.3333,
+    "text": "さっきの歩き方で",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      248
+    ],
+    "boxPx": [
+      255,
+      28
+    ],
+    "effect": "切替",
+    "sample": 63.5,
+    "pitchPx": 21.25,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C39",
+    "start": 64.3333,
+    "end": 65.0,
+    "text": "どちらから",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      248
+    ],
+    "boxPx": [
+      177,
+      35
+    ],
+    "effect": "切替",
+    "sample": 64.5,
+    "pitchPx": 29.5,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C40",
+    "start": 65.0,
+    "end": 65.875,
+    "text": "踏み出すか",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      248
+    ],
+    "boxPx": [
+      206,
+      35
+    ],
+    "effect": "切替",
+    "sample": 65.5,
+    "pitchPx": 29.43,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C41",
+    "start": 65.9583,
+    "end": 66.9167,
+    "text": "覚えてますか？",
+    "style": "practitioner_mincho_black_gold",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      248
+    ],
+    "boxPx": [
+      235,
+      35
+    ],
+    "effect": "金色発光から黒文字に金縁",
+    "sample": 66.5,
+    "pitchPx": 29.38,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C42",
+    "start": 67.0,
+    "end": 68.125,
+    "text": "おっ",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      163,
+      194
+    ],
+    "boxPx": [
+      165,
+      39
+    ],
+    "effect": "切替",
+    "sample": 67.5,
+    "pitchPx": 33.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C43",
+    "start": 68.125,
+    "end": 68.75,
+    "text": "右足からですね",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      153,
+      185
+    ],
+    "boxPx": [
+      208,
+      31
+    ],
+    "effect": "切替",
+    "sample": 68.5,
+    "pitchPx": 23.11,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C44",
+    "start": 68.75,
+    "end": 69.1667,
+    "text": "右です",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      103,
+      448
+    ],
+    "boxPx": [
+      164,
+      46
+    ],
+    "effect": "切替",
+    "sample": 69.0,
+    "pitchPx": 41.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C45",
+    "start": 69.7917,
+    "end": 70.625,
+    "text": "そうですね",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      167,
+      194
+    ],
+    "boxPx": [
+      185,
+      39
+    ],
+    "effect": "切替",
+    "sample": 70.0,
+    "pitchPx": 37.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C46",
+    "start": 70.625,
+    "end": 71.0,
+    "text": "いつも",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      80,
+      29
+    ],
+    "effect": "切替",
+    "sample": 70.7917,
+    "pitchPx": 26.67,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C47",
+    "start": 71.0,
+    "end": 71.8333,
+    "text": "なんとなく",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      78,
+      29
+    ],
+    "effect": "切替",
+    "sample": 71.5,
+    "pitchPx": 26.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C48",
+    "start": 71.875,
+    "end": 72.6667,
+    "text": "こっち",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      98,
+      47
+    ],
+    "effect": "拡大・フェードイン",
+    "sample": 72.5,
+    "pitchPx": 47.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C49",
+    "start": 72.6667,
+    "end": 73.4167,
+    "text": "こちらからですか？",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      170,
+      141
+    ],
+    "boxPx": [
+      231,
+      28
+    ],
+    "effect": "切替",
+    "sample": 73.0,
+    "pitchPx": 21.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C50",
+    "start": 74.0833,
+    "end": 74.7083,
+    "text": "今の",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      138
+    ],
+    "boxPx": [
+      130,
+      38
+    ],
+    "effect": "切替",
+    "sample": 74.5,
+    "pitchPx": 32.5,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C51",
+    "start": 74.7083,
+    "end": 75.5,
+    "text": "一歩目と",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      158
+    ],
+    "boxPx": [
+      137,
+      34
+    ],
+    "effect": "切替",
+    "sample": 75.0,
+    "pitchPx": 34.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C52",
+    "start": 75.5833,
+    "end": 76.5,
+    "text": "次の一歩を",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      194
+    ],
+    "boxPx": [
+      227,
+      28
+    ],
+    "effect": "切替",
+    "sample": 76.0,
+    "pitchPx": 25.22,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C53",
+    "start": 76.5,
+    "end": 77.6667,
+    "text": "見比べると",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      200
+    ],
+    "boxPx": [
+      247,
+      31
+    ],
+    "effect": "切替",
+    "sample": 77.0,
+    "pitchPx": 27.44,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C54",
+    "start": 77.6667,
+    "end": 78.5417,
+    "text": "左右で",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      200
+    ],
+    "boxPx": [
+      164,
+      30
+    ],
+    "effect": "切替",
+    "sample": 78.0,
+    "pitchPx": 27.33,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C55",
+    "start": 78.5417,
+    "end": 79.4583,
+    "text": "少しずつ",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      200
+    ],
+    "boxPx": [
+      195,
+      43
+    ],
+    "effect": "切替",
+    "sample": 79.0,
+    "pitchPx": 39.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C56",
+    "start": 79.4583,
+    "end": 81.0,
+    "text": "歩幅が違いますね",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      200
+    ],
+    "boxPx": [
+      258,
+      65
+    ],
+    "effect": "切替",
+    "sample": 80.0,
+    "pitchPx": 28.67,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C57",
+    "start": 81.0417,
+    "end": 81.6667,
+    "text": "ここです",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      200
+    ],
+    "boxPx": [
+      209,
+      31
+    ],
+    "effect": "光粒から鮮明に、白フラッシュに重ねて消失",
+    "sample": 81.5,
+    "pitchPx": 29.86,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C58",
+    "start": 82.875,
+    "end": 83.625,
+    "text": "それでは",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      140,
+      60
+    ],
+    "boxPx": [
+      128,
+      37
+    ],
+    "effect": "切替",
+    "sample": 83.5,
+    "pitchPx": 32.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C59",
+    "start": 83.625,
+    "end": 84.5833,
+    "text": "ゆっくり",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      175,
+      69
+    ],
+    "boxPx": [
+      174,
+      34
+    ],
+    "effect": "切替",
+    "sample": 84.0,
+    "pitchPx": 29.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C60",
+    "start": 85.7083,
+    "end": 86.7083,
+    "text": "息を吐いて",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      200,
+      29
+    ],
+    "effect": "切替",
+    "sample": 86.5,
+    "pitchPx": 28.57,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C61",
+    "start": 87.7083,
+    "end": 88.7083,
+    "text": "あれ？",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      102,
+      25
+    ],
+    "effect": "切替",
+    "sample": 88.5,
+    "pitchPx": 25.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C62",
+    "start": 89.7917,
+    "end": 90.7083,
+    "text": "気づきました",
+    "style": "patient_black_gold",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      237
+    ],
+    "boxPx": [
+      243,
+      39
+    ],
+    "effect": "RGBブレから金色に発光、黒文字に金縁",
+    "sample": 90.5,
+    "pitchPx": 34.71,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C63",
+    "start": 92.2083,
+    "end": 94.0833,
+    "text": "施術終了",
+    "style": "chapter_black_white",
+    "speaker": "章見出し",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      437
+    ],
+    "boxPx": [
+      218,
+      56
+    ],
+    "effect": "暗転明けにフェードイン",
+    "sample": 93.5,
+    "pitchPx": 54.5,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "04"
+  },
+  {
+    "id": "C64",
+    "start": 94.0833,
+    "end": 95.4167,
+    "text": "同じ場所に戻りましょう",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      231
+    ],
+    "boxPx": [
+      254,
+      28
+    ],
+    "effect": "切替",
+    "sample": 95.0,
+    "pitchPx": 21.17,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C65",
+    "start": 95.5417,
+    "end": 95.9583,
+    "text": "はい",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      188,
+      183
+    ],
+    "boxPx": [
+      135,
+      47
+    ],
+    "effect": "拡大状態から縮小・フェードイン",
+    "sample": 95.7917,
+    "pitchPx": 45.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C66",
+    "start": 95.9583,
+    "end": 97.3333,
+    "text": "ここからですね",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      274,
+      29
+    ],
+    "effect": "切替",
+    "sample": 96.5,
+    "pitchPx": 24.91,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C67",
+    "start": 100.6667,
+    "end": 102.0833,
+    "text": "もう一度歩いてみましょう",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      191
+    ],
+    "boxPx": [
+      271,
+      25
+    ],
+    "effect": "白フラッシュに重ねて消失",
+    "sample": 101.5,
+    "pitchPx": 20.85,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C68",
+    "start": 103.3333,
+    "end": 103.6667,
+    "text": "ああ",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      91,
+      120
+    ],
+    "boxPx": [
+      95,
+      45
+    ],
+    "effect": "切替",
+    "sample": 103.5,
+    "pitchPx": 45.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C69",
+    "start": 103.7083,
+    "end": 105.3333,
+    "text": "なるほど",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      122,
+      151
+    ],
+    "boxPx": [
+      175,
+      46
+    ],
+    "effect": "フェードイン",
+    "sample": 104.5,
+    "pitchPx": 43.75,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C70",
+    "start": 105.3333,
+    "end": 108.3333,
+    "text": "さっきはずっと\n足元ばかり",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      269,
+      52
+    ],
+    "effect": "切替",
+    "sample": 106.5,
+    "pitchPx": 24.45,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C71",
+    "start": 108.6667,
+    "end": 110.2083,
+    "text": "見てたんですね",
+    "style": "patient_white_black",
+    "speaker": "患者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      287
+    ],
+    "boxPx": [
+      273,
+      30
+    ],
+    "effect": "切替",
+    "sample": 109.5,
+    "pitchPx": 24.82,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C72",
+    "start": 111.0,
+    "end": 112.7083,
+    "text": "一歩を見守る",
+    "style": "narration_mincho_horizontal",
+    "speaker": "ナレーション",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      428
+    ],
+    "boxPx": [
+      222,
+      27
+    ],
+    "effect": "フェードイン",
+    "sample": 111.5,
+    "pitchPx": 24.67,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "05"
+  },
+  {
+    "id": "C73",
+    "start": 112.7083,
+    "end": 114.0417,
+    "text": "その表情に",
+    "style": "narration_mincho_horizontal",
+    "speaker": "ナレーション",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      428
+    ],
+    "boxPx": [
+      216,
+      36
+    ],
+    "effect": "切替",
+    "sample": 113.5,
+    "pitchPx": 36.0,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "05"
+  },
+  {
+    "id": "C74",
+    "start": 114.0833,
+    "end": 115.8333,
+    "text": "ふっと笑みが浮かぶ",
+    "style": "narration_mincho_gold_horizontal",
+    "speaker": "ナレーション",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      428
+    ],
+    "boxPx": [
+      258,
+      33
+    ],
+    "effect": "金色光粒から淡い金文字に黒影",
+    "sample": 115.0,
+    "pitchPx": 32.25,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "05"
+  },
+  {
+    "id": "C75",
+    "start": 115.8333,
+    "end": 117.7917,
+    "text": "今日の様子を\n振り返ります",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      326
+    ],
+    "boxPx": [
+      213,
+      77
+    ],
+    "effect": "切替",
+    "sample": 117.0,
+    "pitchPx": 35.5,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C76",
+    "start": 118.0,
+    "end": 118.8333,
+    "text": "今の",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      326
+    ],
+    "boxPx": [
+      237,
+      34
+    ],
+    "effect": "切替",
+    "sample": 118.0,
+    "pitchPx": 26.33,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C77",
+    "start": 118.8333,
+    "end": 119.625,
+    "text": "一歩目を",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      326
+    ],
+    "boxPx": [
+      219,
+      40
+    ],
+    "effect": "切替",
+    "sample": 119.0,
+    "pitchPx": 36.5,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C78",
+    "start": 119.625,
+    "end": 121.2917,
+    "text": "一緒に\n見てみましょう",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      326
+    ],
+    "boxPx": [
+      266,
+      54
+    ],
+    "effect": "切替",
+    "sample": 120.5,
+    "pitchPx": 24.18,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C79",
+    "start": 121.2917,
+    "end": 123.6667,
+    "text": "この映像です",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      410
+    ],
+    "boxPx": [
+      244,
+      25
+    ],
+    "effect": "切替",
+    "sample": 122.0,
+    "pitchPx": 22.18,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C80",
+    "start": 123.8333,
+    "end": 125.2083,
+    "text": "今日はここまでです\nありがとうございました",
+    "style": "practitioner_white_blue",
+    "speaker": "施術者",
+    "direction": "horizontal",
+    "centerPx": [
+      147,
+      449
+    ],
+    "boxPx": [
+      255,
+      52
+    ],
+    "effect": "ブレと発光から鮮明に、横ブレで消失",
+    "sample": 124.5,
+    "pitchPx": 23.18,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "on_location",
+    "recordingGroup": null
+  },
+  {
+    "id": "C81",
+    "start": 125.8333,
+    "end": 128.25,
+    "text": "いつかまたふたり並んで",
+    "style": "narration_mincho_gold_vertical",
+    "speaker": "ナレーション",
+    "direction": "vertical",
+    "centerPx": [
+      60,
+      282
+    ],
+    "boxPx": [
+      44,
+      453
+    ],
+    "effect": "金色光粒で上から下へ文字送り、暖色フラッシュへ",
+    "sample": 127.5,
+    "pitchPx": 37.75,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "06"
+  },
+  {
+    "id": "C82",
+    "start": 128.75,
+    "end": 131.5417,
+    "text": "満開の桜を見上げる日まで",
+    "style": "narration_mincho_gold_vertical",
+    "speaker": "ナレーション",
+    "direction": "vertical",
+    "centerPx": [
+      231,
+      282
+    ],
+    "boxPx": [
+      41,
+      477
+    ],
+    "effect": "虹色の縦ブレから金茶に発光、ブレて暗転",
+    "sample": 130.5,
+    "pitchPx": 34.07,
+    "textPurpose": "デザイン確認用の創作文。収録した原稿・会話に差し替える。",
+    "source": "client_read",
+    "recordingGroup": "06"
+  }
+]

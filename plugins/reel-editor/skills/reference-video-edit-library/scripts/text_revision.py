@@ -10,10 +10,11 @@ import json
 from pathlib import Path
 import sys
 from glyphs import extract, MissingGlyphsError
-from timeline_plan import caption_line_limit
+from timeline_plan import caption_line_limit, check_a13_route
 
 
 def prepare(plan, cue_key, text, font_path, font_number=0):
+    check_a13_route(plan)
     if (plan.get("executionRoute") == "paradox_hook_treatment_story"
             or plan.get("pattern", plan.get("id")) == "A12"):
         raise ValueError("A12 text revision must preserve vertical/horizontal layers and audio consistency; "

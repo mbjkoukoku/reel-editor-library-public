@@ -1,7 +1,7 @@
 フォルダ版を開いている場合は、その中の .agents/skills/reference-video-edit-library/SKILL.md を読み、ローカルの設定から始めてください。GitHub登録や同じスキルの追加導入は不要です。必要な編集・音声プラグインが未接続なら、名称・用途・本人が必要な操作を案内してください。
 
 動画編集ライブラリの A-02-1「逆説訴求」を使います。まず台本だけ作成してください。
-案内版：0.18.1。A02本体ではなく、選んだ派生パターンの設定を使ってください。
+案内版：0.19.0。A02本体ではなく、選んだ派生パターンの設定を使ってください。
 共有配布元：https://github.com/mbjkoukoku/reel-editor-library-public
 見本・使い方：https://seitai-reel-library.ryo60129109.chatgpt.site/?pattern=A-02-1
 

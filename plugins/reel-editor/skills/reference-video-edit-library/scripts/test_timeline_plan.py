@@ -55,6 +55,15 @@ def alternate_request():
 
 
 class PlanTests(unittest.TestCase):
+    def test_a13_routes_to_dedicated_script_before_loading_horizontal_spec(self):
+        for request, spec in (({"pattern": "a13"}, None), ({"id": "A13"}, None),
+                              ({"executionRoute": "treatment_documentary"}, None),
+                              ({}, {"id": "A13"}), ({}, {"executionRoute": "treatment_documentary"})):
+            with self.subTest(request=request, spec=spec), patch("timeline_plan.load_spec") as load:
+                with self.assertRaisesRegex(ValueError, r"references/a13-workflow\.md.*scripts/a13_captions\.py"):
+                    timeline_plan.build_plan(request, spec)
+                load.assert_not_called()
+
     def test_a12_does_not_retime_mixed_writing_as_horizontal_speech(self):
         for spec in ({"id": "A12"}, {"id": "A99", "executionRoute": "paradox_hook_treatment_story"}):
             with self.subTest(spec=spec), self.assertRaisesRegex(ValueError, "references/a12.md"):

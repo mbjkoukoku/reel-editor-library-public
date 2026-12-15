@@ -1,0 +1,28 @@
+{
+  "id": "A13",
+  "name": "施術ドキュメンタリー",
+  "version": "0.19.0",
+  "executionRoute": "treatment_documentary",
+  "readFirst": ["a13-workflow.md", "a13-recording.md", "a13-cuts.json", "a13-style.json", "a13-cues.json", "a13-audio.json"],
+  "preview": "https://seitai-reel-library.ryo60129109.chatgpt.site/?pattern=A13#a13-reference",
+  "referenceSeconds": 131.875,
+  "fpsAnalysis": 24,
+  "output": [1080, 1920],
+  "matchTimingToSpeechAndAction": true,
+  "illustrationAndDialogueExamplesOnly": true,
+  "includeSourceRecording": false,
+  "includeSourceAudio": false,
+  "includeSocialUI": false,
+  "useOriginalConversationOfCurrentClient": true,
+  "narration": "client_recorded",
+  "autoTTS": false,
+  "recordingGroups": ["01","02","03","04","05","06"],
+  "music": "../assets/a13/doorway.m4a",
+  "soundMap": "a13-audio.json",
+  "patientMask": "tracked_monochrome_circular_mosaic",
+  "workflow": {
+    "scriptOnly": "台本指定時は録音用原稿と必要なカットまで。",
+    "missingNarration": "今回の音声付き実写を確認して6枠の読み原稿を渡し、同じチャットでクライアント録音を受け取る。",
+    "ready": "収録済みならその声と今回の会話を基準に、不要な重複を避けて編集する。"
+  }
+}

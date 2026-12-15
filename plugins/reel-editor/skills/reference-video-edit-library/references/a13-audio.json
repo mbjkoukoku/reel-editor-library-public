@@ -1,0 +1,230 @@
+{
+  "id": "A13",
+  "duration": 131.875,
+  "audioPolicy": "クライアントの収録ナレーションと今回の現場会話を使う。見本の人声・収録映像・楽曲・分離音源は配布しない。AI音声の自動生成なし。",
+  "assets": [
+    {
+      "file": "chime.wav",
+      "bytes": 74132,
+      "sha256": "dfb47b04efbdce519e5692be214641d27e9121999b74960731dd4ffc7b6329a2"
+    },
+    {
+      "file": "doorway.m4a",
+      "bytes": 2671129,
+      "sha256": "00e7f129f1633d9d12e336d2867d73139b07540772c6c013f47927cb6f715f40"
+    },
+    {
+      "file": "hit.wav",
+      "bytes": 82952,
+      "sha256": "45f02153fc9a08f8fe0dc1ed1e13a5e3bb39301cf2af44b414ca58e1f869a9f5"
+    },
+    {
+      "file": "shutter.wav",
+      "bytes": 22446,
+      "sha256": "31847acffd44913b41b76fcb625e6132909216aa7c33f1b60d9b4af47160ab08"
+    },
+    {
+      "file": "sparkle.wav",
+      "bytes": 123964,
+      "sha256": "59ab2f9cd4ec32034cbac76c57cce2376f316ad64e7b99b0f659703eb0eca9f5"
+    },
+    {
+      "file": "whoosh.wav",
+      "bytes": 52524,
+      "sha256": "617e85681ed9c4ecbce408361b6c936df3131325ebc2af2e1eefcbdf48d264fc"
+    }
+  ],
+  "bgm": {
+    "file": "doorway.m4a",
+    "title": "扉の先へ / Doorway",
+    "original": true,
+    "integratedLUFS": -26.0,
+    "truePeakDb": -10.9,
+    "role": "本ライブラリー用に新規制作した声なし曲。別トラックで、声を妨げる区間だけさらに3〜6dB下げる。",
+    "parts": [
+      [
+        0,
+        10.58,
+        "低音の予告"
+      ],
+      [
+        10.58,
+        21.83,
+        "問診中は静かに"
+      ],
+      [
+        21.83,
+        53.13,
+        "歩行から希望へ、鍵盤"
+      ],
+      [
+        53.13,
+        92.29,
+        "施術中は弦を加える"
+      ],
+      [
+        92.29,
+        110.92,
+        "再確認で開く"
+      ],
+      [
+        110.92,
+        131.875,
+        "安堵と余韻"
+      ]
+    ]
+  },
+  "sfxNote": "効果音は全て新規合成。秒は参考。実際の映像・感情の変化点に移す。声の子音や現場音を消さない。",
+  "sfx": [
+    {
+      "at": 0,
+      "file": "hit.wav",
+      "gainDb": -5,
+      "action": "予告の最初の縦書き"
+    },
+    {
+      "at": 2.3,
+      "file": "shutter.wav",
+      "gainDb": -5,
+      "action": "赤字への色ずれ"
+    },
+    {
+      "at": 2.63,
+      "file": "chime.wav",
+      "gainDb": -8,
+      "action": "赤字の余韻"
+    },
+    {
+      "at": 6,
+      "file": "hit.wav",
+      "gainDb": -8,
+      "action": "予告の山"
+    },
+    {
+      "at": 7.29,
+      "file": "whoosh.wav",
+      "gainDb": -8,
+      "action": "横見出しの送り"
+    },
+    {
+      "at": 10.61,
+      "file": "chime.wav",
+      "gainDb": -5,
+      "action": "現場の会話に入る"
+    },
+    {
+      "at": 14.68,
+      "file": "shutter.wav",
+      "gainDb": -12,
+      "action": "答えの強調"
+    },
+    {
+      "at": 19.39,
+      "file": "shutter.wav",
+      "gainDb": -4,
+      "action": "ナレーションへ"
+    },
+    {
+      "at": 26.83,
+      "file": "whoosh.wav",
+      "gainDb": -6,
+      "action": "全身の歩行へ"
+    },
+    {
+      "at": 32.82,
+      "file": "sparkle.wav",
+      "gainDb": -11,
+      "action": "足元の言葉"
+    },
+    {
+      "at": 37.87,
+      "file": "shutter.wav",
+      "gainDb": -4,
+      "action": "施術開始"
+    },
+    {
+      "at": 39.28,
+      "file": "whoosh.wav",
+      "gainDb": -10,
+      "action": "章タイトルを抜ける"
+    },
+    {
+      "at": 46.07,
+      "file": "sparkle.wav",
+      "gainDb": -6,
+      "action": "本人の目標"
+    },
+    {
+      "at": 53.03,
+      "file": "whoosh.wav",
+      "gainDb": -8,
+      "action": "白フラッシュ"
+    },
+    {
+      "at": 55.29,
+      "file": "sparkle.wav",
+      "gainDb": -9,
+      "action": "金文字"
+    },
+    {
+      "at": 65.95,
+      "file": "sparkle.wav",
+      "gainDb": -8,
+      "action": "強調"
+    },
+    {
+      "at": 81.39,
+      "file": "whoosh.wav",
+      "gainDb": -4,
+      "action": "座位へ"
+    },
+    {
+      "at": 89.72,
+      "file": "sparkle.wav",
+      "gainDb": -5,
+      "action": "反応"
+    },
+    {
+      "at": 92.16,
+      "file": "hit.wav",
+      "gainDb": -10,
+      "action": "施術終了"
+    },
+    {
+      "at": 97.03,
+      "file": "whoosh.wav",
+      "gainDb": -10,
+      "action": "足元の寄り"
+    },
+    {
+      "at": 101.88,
+      "file": "whoosh.wav",
+      "gainDb": -6,
+      "action": "第一歩"
+    },
+    {
+      "at": 110.92,
+      "file": "hit.wav",
+      "gainDb": -10,
+      "action": "表情から締めへ"
+    },
+    {
+      "at": 114.02,
+      "file": "sparkle.wav",
+      "gainDb": -9,
+      "action": "淡い金色"
+    },
+    {
+      "at": 125.72,
+      "file": "sparkle.wav",
+      "gainDb": -9,
+      "action": "退室と縦文字"
+    },
+    {
+      "at": 127.94,
+      "file": "whoosh.wav",
+      "gainDb": -9,
+      "action": "暖色へ"
+    }
+  ]
+}

@@ -13,6 +13,13 @@ FONT = Path(__file__).resolve().parent.parent / "assets/fonts/NotoSerifCJKjp-Bla
 
 
 class TextRevisionTests(unittest.TestCase):
+    def test_a13_revision_preserves_mixed_writing_and_overlapping_speakers(self):
+        for plan in ({"id": "A13"}, {"pattern": "a13"}, {"executionRoute": "treatment_documentary"}):
+            with self.subTest(plan=plan), patch("text_revision.extract") as extract:
+                with self.assertRaisesRegex(ValueError, r"references/a13-workflow\.md.*scripts/a13_captions\.py"):
+                    text_revision.prepare(plan, "C25", "ここで確認します", FONT)
+                extract.assert_not_called()
+
     def test_a12_revision_routes_before_accessing_horizontal_cues_or_fonts(self):
         for plan in ({"id": "A12"}, {"executionRoute": "paradox_hook_treatment_story"}):
             with self.subTest(plan=plan), patch("text_revision.extract") as extract:

@@ -1,0 +1,869 @@
+{
+  "id": "A13",
+  "sourcePx": [
+    294,
+    640
+  ],
+  "coordinates": "左上原点。24fpsの標本から目視と色域抽出で位置・文字送りを近似。bboxApproxPxは左上x,yと右下x,y、字面中心を基準に、縁や影・圧縮ずれで数pxの差あり。",
+  "mapping": "initial1080は9:16へ組み直す時の仮の中心x,y,文字送り。基準は見本中央字幕(147,287)→(540,960)、倍率1080/294。映像のトリミング指示ではない。端では顔・手元・投稿UIに重ならないよう塊で再配置。",
+  "accuracy": "フォントの製品名、太さ、色、縁・影のパラメーターは再現開始値で元プロジェクト設定ではない。色は圧縮後の字の内側・縁・発光の代表画素から推定。各スタイルpxは原寸基準。フォントは利用可否を確認し、基準画像と字面を比較し実際の文字幅・影を微調整。",
+  "styles": {
+    "明朝白": {
+      "fontCandidate": "Noto Serif JP Medium / 游明朝",
+      "fill": "#FFFAFD",
+      "stroke": "#100B11",
+      "strokePx": 2.6,
+      "shadow": "#060208",
+      "blurPx": 4,
+      "dyPx": 3
+    },
+    "明朝赤": {
+      "fontCandidate": "Noto Serif JP Bold",
+      "fill": "#921023",
+      "stroke": "#070308",
+      "strokePx": 3.2,
+      "shadow": "#0D0207",
+      "blurPx": 4,
+      "dyPx": 2
+    },
+    "白黒縁": {
+      "fontCandidate": "Noto Sans JP Medium / ヒラギノ角ゴ W5",
+      "fill": "#FFFCFE",
+      "stroke": "#0C0810",
+      "strokePx": 2,
+      "shadow": "#0C0611",
+      "blurPx": 2.2,
+      "dyPx": 1
+    },
+    "青縁": {
+      "fontCandidate": "Noto Sans JP Medium / ヒラギノ角ゴ W5",
+      "fill": "#FFF9FF",
+      "stroke": "#2513A0",
+      "strokePx": 2,
+      "shadow": "#3F2DC4",
+      "blurPx": 2.8,
+      "dyPx": 1
+    },
+    "赤黒縁": {
+      "fontCandidate": "Noto Sans JP Bold",
+      "fill": "#98121D",
+      "stroke": "#09050B",
+      "strokePx": 2.3,
+      "shadow": "#16030B",
+      "blurPx": 2.4,
+      "dyPx": 1
+    },
+    "筆文字": {
+      "fontCandidate": "毛筆楷書 / Noto Serif JP Bold",
+      "fill": "#0E0A10",
+      "stroke": "#F2EFF2",
+      "strokePx": 4.8,
+      "shadow": "#0B080E",
+      "blurPx": 2.7,
+      "dyPx": 3
+    },
+    "金茶": {
+      "fontCandidate": "Noto Serif JP Medium / 游明朝",
+      "fill": "#FFD39F",
+      "stroke": "#693009",
+      "strokePx": 4,
+      "shadow": "#F9B637",
+      "blurPx": 7,
+      "dyPx": 1
+    },
+    "淡金": {
+      "fontCandidate": "Noto Serif JP Medium / 游明朝",
+      "fill": "#FFF59D",
+      "stroke": "#8A6726",
+      "strokePx": 1.3,
+      "shadow": "#FFEF98",
+      "blurPx": 6,
+      "dyPx": 1
+    },
+    "黄金": {
+      "fontCandidate": "Noto Sans JP Bold",
+      "fill": "#FFD85B",
+      "stroke": "#996619",
+      "strokePx": 1.8,
+      "shadow": "#FFDC52",
+      "blurPx": 6,
+      "dyPx": 1
+    }
+  },
+  "measuredStyles": [
+    {
+      "frame24": 6,
+      "time": 0.25,
+      "role": "予告・冒頭",
+      "style": "明朝白",
+      "direction": "縦",
+      "lines": 1,
+      "centerPx": [
+        147,
+        281
+      ],
+      "bboxApproxPx": [
+        112,
+        124,
+        181,
+        437
+      ],
+      "glyphPitchApproxPx": 82,
+      "initial1080": [
+        540,
+        938,
+        301
+      ]
+    },
+    {
+      "frame24": 24,
+      "time": 1.0,
+      "role": "予告・状況",
+      "style": "明朝白",
+      "direction": "縦",
+      "lines": 1,
+      "centerPx": [
+        61,
+        287
+      ],
+      "bboxApproxPx": [
+        44,
+        58,
+        77,
+        516
+      ],
+      "glyphPitchApproxPx": 39,
+      "initial1080": [
+        224,
+        960,
+        143
+      ]
+    },
+    {
+      "frame24": 72,
+      "time": 3.0,
+      "role": "予告・悩み",
+      "style": "明朝赤",
+      "direction": "縦",
+      "lines": 1,
+      "centerPx": [
+        228,
+        375
+      ],
+      "bboxApproxPx": [
+        208,
+        224,
+        245,
+        523
+      ],
+      "glyphPitchApproxPx": 43,
+      "initial1080": [
+        838,
+        1283,
+        158
+      ]
+    },
+    {
+      "frame24": 108,
+      "time": 4.5,
+      "role": "予告・転換",
+      "style": "明朝白",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        333
+      ],
+      "bboxApproxPx": [
+        84,
+        312,
+        210,
+        354
+      ],
+      "glyphPitchApproxPx": 48,
+      "initial1080": [
+        540,
+        1129,
+        176
+      ]
+    },
+    {
+      "frame24": 132,
+      "time": 5.5,
+      "role": "予告・人物",
+      "style": "明朝白",
+      "direction": "縦",
+      "lines": 1,
+      "centerPx": [
+        221,
+        286
+      ],
+      "bboxApproxPx": [
+        195,
+        169,
+        246,
+        404
+      ],
+      "glyphPitchApproxPx": 66,
+      "initial1080": [
+        812,
+        956,
+        242
+      ]
+    },
+    {
+      "frame24": 156,
+      "time": 6.5,
+      "role": "予告・動作",
+      "style": "明朝白",
+      "direction": "縦",
+      "lines": 1,
+      "centerPx": [
+        212,
+        316
+      ],
+      "bboxApproxPx": [
+        184,
+        194,
+        239,
+        440
+      ],
+      "glyphPitchApproxPx": 63,
+      "initial1080": [
+        779,
+        1067,
+        231
+      ]
+    },
+    {
+      "frame24": 192,
+      "time": 8.0,
+      "role": "予告・テーマ",
+      "style": "明朝白",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        398
+      ],
+      "bboxApproxPx": [
+        58,
+        376,
+        239,
+        420
+      ],
+      "glyphPitchApproxPx": 50,
+      "initial1080": [
+        540,
+        1368,
+        184
+      ]
+    },
+    {
+      "frame24": 228,
+      "time": 9.5,
+      "role": "予告・引き",
+      "style": "明朝白",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        461
+      ],
+      "bboxApproxPx": [
+        44,
+        448,
+        248,
+        474
+      ],
+      "glyphPitchApproxPx": 31,
+      "initial1080": [
+        540,
+        1599,
+        114
+      ]
+    },
+    {
+      "frame24": 288,
+      "time": 12.0,
+      "role": "患者・標準",
+      "style": "白黒縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        287
+      ],
+      "bboxApproxPx": [
+        63,
+        276,
+        231,
+        298
+      ],
+      "glyphPitchApproxPx": 25,
+      "initial1080": [
+        540,
+        960,
+        92
+      ]
+    },
+    {
+      "frame24": 372,
+      "time": 15.5,
+      "role": "患者・強調",
+      "style": "白黒縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        287
+      ],
+      "bboxApproxPx": [
+        48,
+        273,
+        244,
+        301
+      ],
+      "glyphPitchApproxPx": 34,
+      "initial1080": [
+        540,
+        960,
+        125
+      ]
+    },
+    {
+      "frame24": 408,
+      "time": 17.0,
+      "role": "施術者・画面外",
+      "style": "青縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        470
+      ],
+      "bboxApproxPx": [
+        62,
+        456,
+        224,
+        485
+      ],
+      "glyphPitchApproxPx": 29,
+      "initial1080": [
+        540,
+        1632,
+        107
+      ]
+    },
+    {
+      "frame24": 492,
+      "time": 20.5,
+      "role": "状況説明",
+      "style": "赤黒縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        454
+      ],
+      "bboxApproxPx": [
+        27,
+        440,
+        266,
+        465
+      ],
+      "glyphPitchApproxPx": 27,
+      "initial1080": [
+        540,
+        1573,
+        99
+      ]
+    },
+    {
+      "frame24": 864,
+      "time": 36.0,
+      "role": "施術者・対話",
+      "style": "青縁",
+      "direction": "横",
+      "lines": 2,
+      "centerPx": [
+        137,
+        220
+      ],
+      "bboxApproxPx": [
+        31,
+        194,
+        242,
+        245
+      ],
+      "glyphPitchApproxPx": 27,
+      "initial1080": [
+        503,
+        714,
+        99
+      ]
+    },
+    {
+      "frame24": 864,
+      "time": 36.0,
+      "role": "患者・同時応答",
+      "style": "白黒縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        178,
+        397
+      ],
+      "bboxApproxPx": [
+        79,
+        388,
+        276,
+        407
+      ],
+      "glyphPitchApproxPx": 23,
+      "initial1080": [
+        654,
+        1364,
+        84
+      ]
+    },
+    {
+      "frame24": 936,
+      "time": 39.0,
+      "role": "開始章",
+      "style": "筆文字",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        435
+      ],
+      "bboxApproxPx": [
+        42,
+        410,
+        253,
+        458
+      ],
+      "glyphPitchApproxPx": 55,
+      "initial1080": [
+        540,
+        1504,
+        202
+      ]
+    },
+    {
+      "frame24": 1080,
+      "time": 45.0,
+      "role": "施術者・質問",
+      "style": "青縁",
+      "direction": "横",
+      "lines": 2,
+      "centerPx": [
+        147,
+        261
+      ],
+      "bboxApproxPx": [
+        21,
+        243,
+        271,
+        280
+      ],
+      "glyphPitchApproxPx": 20,
+      "initial1080": [
+        540,
+        864,
+        73
+      ]
+    },
+    {
+      "frame24": 1128,
+      "time": 47.0,
+      "role": "患者・願い",
+      "style": "金茶",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        343
+      ],
+      "bboxApproxPx": [
+        34,
+        326,
+        268,
+        360
+      ],
+      "glyphPitchApproxPx": 40,
+      "initial1080": [
+        540,
+        1166,
+        147
+      ]
+    },
+    {
+      "frame24": 1320,
+      "time": 55.0,
+      "role": "施術者・説明",
+      "style": "青縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        237
+      ],
+      "bboxApproxPx": [
+        50,
+        222,
+        242,
+        250
+      ],
+      "glyphPitchApproxPx": 32,
+      "initial1080": [
+        540,
+        776,
+        118
+      ]
+    },
+    {
+      "frame24": 1344,
+      "time": 56.0,
+      "role": "施術者・強調",
+      "style": "金茶",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        237
+      ],
+      "bboxApproxPx": [
+        18,
+        229,
+        275,
+        245
+      ],
+      "glyphPitchApproxPx": 20,
+      "initial1080": [
+        540,
+        776,
+        73
+      ]
+    },
+    {
+      "frame24": 1584,
+      "time": 66.0,
+      "role": "施術者・可能性",
+      "style": "淡金",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        248
+      ],
+      "bboxApproxPx": [
+        37,
+        234,
+        256,
+        259
+      ],
+      "glyphPitchApproxPx": 28,
+      "initial1080": [
+        540,
+        817,
+        103
+      ]
+    },
+    {
+      "frame24": 1632,
+      "time": 68.0,
+      "role": "施術者・感嘆",
+      "style": "青縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        168,
+        194
+      ],
+      "bboxApproxPx": [
+        81,
+        178,
+        255,
+        210
+      ],
+      "glyphPitchApproxPx": 37,
+      "initial1080": [
+        617,
+        618,
+        136
+      ]
+    },
+    {
+      "frame24": 1656,
+      "time": 69.0,
+      "role": "患者・感嘆",
+      "style": "白黒縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        105,
+        448
+      ],
+      "bboxApproxPx": [
+        27,
+        430,
+        181,
+        466
+      ],
+      "glyphPitchApproxPx": 41,
+      "initial1080": [
+        386,
+        1551,
+        151
+      ]
+    },
+    {
+      "frame24": 2016,
+      "time": 84.0,
+      "role": "施術者・呼吸",
+      "style": "青縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        175,
+        68
+      ],
+      "bboxApproxPx": [
+        89,
+        55,
+        260,
+        81
+      ],
+      "glyphPitchApproxPx": 30,
+      "initial1080": [
+        643,
+        156,
+        110
+      ]
+    },
+    {
+      "frame24": 2160,
+      "time": 90.0,
+      "role": "患者・驚き",
+      "style": "黄金",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        237
+      ],
+      "bboxApproxPx": [
+        25,
+        222,
+        265,
+        252
+      ],
+      "glyphPitchApproxPx": 35,
+      "initial1080": [
+        540,
+        776,
+        129
+      ]
+    },
+    {
+      "frame24": 2232,
+      "time": 93.0,
+      "role": "終了章",
+      "style": "筆文字",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        435
+      ],
+      "bboxApproxPx": [
+        42,
+        410,
+        253,
+        458
+      ],
+      "glyphPitchApproxPx": 55,
+      "initial1080": [
+        540,
+        1504,
+        202
+      ]
+    },
+    {
+      "frame24": 2328,
+      "time": 97.0,
+      "role": "患者・歩行感想",
+      "style": "白黒縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        287
+      ],
+      "bboxApproxPx": [
+        13,
+        276,
+        280,
+        298
+      ],
+      "glyphPitchApproxPx": 25,
+      "initial1080": [
+        540,
+        960,
+        92
+      ]
+    },
+    {
+      "frame24": 2496,
+      "time": 104.0,
+      "role": "患者・感想強調",
+      "style": "白黒縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        124,
+        154
+      ],
+      "bboxApproxPx": [
+        39,
+        136,
+        208,
+        172
+      ],
+      "glyphPitchApproxPx": 43,
+      "initial1080": [
+        456,
+        471,
+        158
+      ]
+    },
+    {
+      "frame24": 2544,
+      "time": 106.0,
+      "role": "患者・対比",
+      "style": "白黒縁",
+      "direction": "横",
+      "lines": 2,
+      "centerPx": [
+        147,
+        287
+      ],
+      "bboxApproxPx": [
+        11,
+        264,
+        282,
+        310
+      ],
+      "glyphPitchApproxPx": 25,
+      "initial1080": [
+        540,
+        960,
+        92
+      ]
+    },
+    {
+      "frame24": 2712,
+      "time": 113.0,
+      "role": "施術者の表情・語り",
+      "style": "明朝白",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        431
+      ],
+      "bboxApproxPx": [
+        46,
+        416,
+        248,
+        446
+      ],
+      "glyphPitchApproxPx": 35,
+      "initial1080": [
+        540,
+        1489,
+        129
+      ]
+    },
+    {
+      "frame24": 2928,
+      "time": 122.0,
+      "role": "結びの質問",
+      "style": "青縁",
+      "direction": "横",
+      "lines": 1,
+      "centerPx": [
+        147,
+        410
+      ],
+      "bboxApproxPx": [
+        26,
+        401,
+        267,
+        420
+      ],
+      "glyphPitchApproxPx": 22,
+      "initial1080": [
+        540,
+        1412,
+        81
+      ]
+    },
+    {
+      "frame24": 3060,
+      "time": 127.5,
+      "role": "結び・左",
+      "style": "金茶",
+      "direction": "縦",
+      "lines": 1,
+      "centerPx": [
+        60,
+        287
+      ],
+      "bboxApproxPx": [
+        43,
+        65,
+        76,
+        511
+      ],
+      "glyphPitchApproxPx": 38,
+      "initial1080": [
+        220,
+        960,
+        140
+      ]
+    },
+    {
+      "frame24": 3144,
+      "time": 131.0,
+      "role": "結び・右",
+      "style": "金茶",
+      "direction": "縦",
+      "lines": 1,
+      "centerPx": [
+        230,
+        287
+      ],
+      "bboxApproxPx": [
+        216,
+        55,
+        246,
+        516
+      ],
+      "glyphPitchApproxPx": 34,
+      "initial1080": [
+        845,
+        960,
+        125
+      ]
+    }
+  ],
+  "layout": "明朝の縦文字は1列。字を横倒しにしない。対話は1〜2行を中央揃え、行送り約1.04〜1.1em。2人同時の返答は別レイヤー。施術者は白に青紫の縁、患者は白に黒縁、章見出しは黒に太い白縁。金強調は外側へ光を足す。",
+  "mosaic": {
+    "measured": "顔に合わせた円形の粗い白黒モザイク。見本の直径は遠景約25〜40px、会話時60〜85px、寄りで100〜120px。1辺に約7〜9ブロック。",
+    "policy": "患者の顔全域を覆い頭の動きと大きさを追う。顔が判別できるフレームを残さない。横顔、手の遮蔽、画面端、鏡、ズーム中、色ずれ・暗転の前後、予告再使用カットでも確認。見本で背面だけなら本人の顔が現れる前にマスクを復帰。端末に残る氏名・画像など個人情報も伏せる。"
+  },
+  "exclusions": "上端の時計・録画印、投稿者名、上下の操作バー、反応数、動く透かし、末尾ロゴは再現しない。"
+}
